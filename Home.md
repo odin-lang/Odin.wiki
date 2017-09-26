@@ -1,1 +1,39 @@
-Welcome to the Odin wiki!
+Welcome to the Odin wiki! Here you will be able to find a collection of information about the [Odin Programming Language](https://odin-lang.org/). 
+
+
+## Contributing ##
+
+
+Table of Contents
+=================
+
++ [Getting started with Odin](#getting-started-with-odin)
++ [Odin Features and Examples](#odin-features-and-examples)
++ [Community](#community)
++ [Compiler Demos](#compiler-demos)
++ [Community Libraries](#community-libraries)
++ [Platform Specific Information](#platform-specific-information)
++ [Version History](#version-history)
+
+
+## Getting started with Odin
+
+## Odin Features and Examples
+
+## Community
+
+- Handmade Network Forum
+- Handmade Network discord server
+- Programming discord server
+
+## Compiler Demos
+
+## Community Libraries
+
+## Platform Specific Information
+
+  - [Windows](Windows)
+  - [Linux](Linux)
+  - [Darwin](Darwin)
+
+## Version History
