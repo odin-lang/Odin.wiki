@@ -22,8 +22,8 @@ Table of Contents
 
 ## Community
 
-- Handmade Network Forum
-- Handmade Network discord server
+- [Handmade Network Forum](https://odin.handmade.network/forums)
+- [Handmade Network discord server](https://discord.gg/HXRCEZE)
 - Programming discord server
 
 ## Compiler Demos
