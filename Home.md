@@ -19,6 +19,7 @@ Table of Contents
 ## Getting started with Odin
 
 ## Odin Features and Examples
+- [Binding to C](Binding to C)
 
 ## Community
 
