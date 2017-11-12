@@ -11,7 +11,7 @@ foreign foo {
 * **@(link_prefix = \<string\>)**  
 This attribute can be attached to a `foreign` block to specify a prefix to all names. So if functions are prefixed with `ltb_` in the library is you can attach this and not specify that on the procedure on the odin side. Example;
 ```
-@(link_name = "ltb_")
+@(link_prefix = "ltb_")
 foreign foo {
     testbar :: proc(baz : int) ---; // This now refers to ltb_testbar
 }
