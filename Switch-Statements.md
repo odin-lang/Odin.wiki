@@ -1,5 +1,3 @@
-# Switch Statements
-
 Odin's `switch` statements are very useful. Unlike C, an explicit `break` is not needed for each case statement.
 
 ```go
