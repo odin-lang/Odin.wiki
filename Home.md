@@ -20,6 +20,9 @@ This wiki is open to editing by anyone with a GitHub account. Please open an iss
 
 ## Odin Features and Examples
 - [Binding to C](binding-to-c)
+- [Keywords and Operators](keywords-and-operators)
+- [Naming Convention](naming-convention)
+- [Switch Statements](switch-statements)
 
 ## Community
 
