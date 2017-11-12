@@ -41,6 +41,7 @@ This wiki is open to editing by anyone with a GitHub account. Please open an iss
 * [Bit Fields, i128 & u128, Syntax Changes](https://www.youtube.com/watch?v=NlTutcLyF64)
 
 ## Community Libraries
+* [Odin Libs](https://github.com/ThisDrunkDane/odin-libs)
 
 ## Platform Specific Information
 
