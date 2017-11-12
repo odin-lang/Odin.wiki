@@ -3,7 +3,7 @@ Welcome to the Odin wiki! Here you will be able to find a collection of informat
 
 ## Contributing
 
-This wiki is open to editing by anyone with a GitHub account. Please open an issue in the Odin issue tracker with the prefix `wiki` if you would like to add add, remove or rename any wiki page. 
+This wiki is open to editing by anyone with a GitHub account. Please open an issue in the Odin issue tracker with the prefix `wiki` if you would like to add, remove or rename any wiki page. 
 
 ## Table of Contents
 
