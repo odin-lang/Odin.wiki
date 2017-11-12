@@ -16,8 +16,14 @@ foreign foo {
     testbar :: proc(baz : int) ---; // This now refers to ltb_testbar
 }
 ```
-* **@(default_calling_convention = \<string\>)**
-This attribute can be attached to a `foreign` block to specify the default calling convention for all procedures in the block. 
+* **@(default_calling_convention = \<string\>)**  
+This attribute can be attached to a `foreign` block to specify the default calling convention for all procedures in the block. Example;
+```
+@(default_calling_convention = "std")
+foreign kernel32 {
+    @(link_name="LoadLibraryA") load_library_a  :: proc(c_str: ^u8) -> Hmodule ---;
+}
+```
 ## Tags
 * **#packed**
 * **#ordered**  
@@ -33,7 +39,15 @@ foo :: struct #ordered {
 * **#align**
 * **#alias #no_alias**
 * **#caller_location**
-* **#type**
+* **#type**  
+This tag doesn't serve a functional purpose in the compiler, this is for telling someone reading the code that this procedure without a body is a type and not just missing it's body, example;
+```
+foo :: #type proc(foo : string);
+
+bar :: struct {
+    gin : foo;
+}
+```
 * **#bounds_check**
 * **#no_bounds_check**
 * **#require_results**
