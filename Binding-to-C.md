@@ -24,7 +24,7 @@ cl -TC -c foo.c
 lib -nologo foo.obj -out:foo.lib
 ```
 And finally, to use it in Odin, you could do: 
-```rust
+```nim
 import "core:fmt.odin"
 
 when ODIN_OS=="windows" do foreign import foo "foo.lib";
@@ -49,13 +49,13 @@ Odin supports multiple ways of making binding to C easier.
 
 By default, the foreign block links to a function of the same name as the name you specify inside the `foreign` block. This can be explicitly changed by using the `@(link_name=<string>)` and `@(link_prefix=<string>)` [attributes](Attributes-and-Tags). The following are all equivalent:
 
-```rust
+```nim
 foreign foo {
     foo_add_int    :: proc(a, b: i32) -> i32 ---;
     foo_add_double :: proc(a, b: f64) -> f64 ---;
 }
 ```
-```rust
+```nim
 foreign foo {
     @(link_name="foo_add_int")
     add_int :: proc(a, b: i32) -> i32 ---;
@@ -63,7 +63,7 @@ foreign foo {
     add_double :: proc(a, b: f64) -> f64 ---;
 }
 ```
-```go
+```nim
 @(link_prefix="foo_");
 foreign foo {
     add_int    :: proc(a, b: i32) -> i32 ---;
@@ -71,7 +71,7 @@ foreign foo {
 }
 ```
 Note that you can also overload foreign function names:
-```rust
+```nim
 foreign foo {
     @(link_name="foo_add_int")
     add :: proc(a, b: i32) -> i32 ---;
@@ -104,12 +104,12 @@ foreign import foo "system:foo.lib" // system library (static or import) in wind
 
 C supports a plethora of calling conventions, most of them for Windows. Procedure calling conventions are added after the `proc` in the signature:
 
-```rust
+```nim
 foo :: proc "c" () {}
 bar :: proc "std" () {}
 ```
 Procedure declarations in `foreign` blocks default to the "c" calling convention, but this can be changed by adding the `@(default_calling_convention=<string>)` attribute prior to the `foreign` block. 
-```rust
+```nim
 @(default_calling_convention="std")
 foreign lib {
     ...
