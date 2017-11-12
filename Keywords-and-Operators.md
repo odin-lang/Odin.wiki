@@ -1,7 +1,7 @@
 ## Keywords
 [`import`](import)
 [`export`](export)
-[`foreign`](foreign)  
+[`foreign`](Binding-to-C)  
 [`when`](when)
 [`if`](if)
 [`else`](else)
