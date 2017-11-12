@@ -99,3 +99,18 @@ foreign import foo "foo.lib"        // static/import library in windows, links t
 foreign import foo "system:foo"     // system library (static or shared) in linux. Links to /usr/lib/libfoo.a
 foreign import foo "system:foo.lib" // system library (static or import) in windows. Links to foo.lib
 ```
+
+## Calling conventions
+
+C supports a plethora of calling conventions, most of them for Windows. Procedure calling conventions are added after the `proc` in the declaration:
+```
+foo :: proc"c"()
+bar :: proc"std"()
+```
+for regular procedures. Procedure declarations in `foreign` blocks default to the "c" calling convention, but this can be changed by adding the `@(default_calling_convention=<string>)` attribute prior to the `foreign` block. 
+
+Possible calling conventions are:
+ - "c"
+ - "std"
+ - ???
+
