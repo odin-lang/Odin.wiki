@@ -53,5 +53,4 @@ bar :: struct {
 * **#require_results**
 * **#file #line #procedure**
 * **#c_varags**
-* **#require_results**
 
