@@ -49,13 +49,13 @@ Odin supports multiple ways of making binding to C easier.
 
 By default, the foreign block links to a function of the same name as the name you specify inside the `foreign` block. This can be explicitly changed by using the `@(link_name=<string>)` and `@(link_prefix=<string>") [attributes](attributes). The following are all equivalent:
 
-```
+```go
 foreign foo {
     foo_add_int :: proc(a, b: i32) -> i32 ---;
     foo_add_double :: proc(a, b: f64) -> f64 ---;
 }
 ```
-```
+```go
 foreign foo {
     @(link_name="foo_add_int")
     add_int :: proc(a, b: i32) -> i32 ---;
@@ -63,7 +63,7 @@ foreign foo {
     add_double :: proc(a, b: f64) -> f64 ---;
 }
 ```
-```
+```go
 @(link_prefix="foo_");
 foreign foo {
     add_int :: proc(a, b: i32) -> i32 ---;
@@ -72,7 +72,7 @@ foreign foo {
 ```
 Note that you can also overload foreign function names:
 ```
-```
+```go
 foreign foo {
     @(link_name="foo_add_int")
     add :: proc(a, b: i32) -> i32 ---;
@@ -92,7 +92,8 @@ Dynamic/shared libraries are slightly different depending on which operating sys
 
 Not that for local libraries and for system libraries in Windows you need to specify the full filename, including file extension. For system libraries in Linux you can omit the extension, and it will link to the appropriate library file available in the system library search paths.
 
-To summarize, if the current file is `/path/too/file/foo.odin` ```
+To summarize, if the current file is `/path/too/file/foo.odin` 
+```go
 foreign import foo "foo.a"          // static lib in linux, links to /path/too/file/foo.a
 foreign import foo "foo.so"         // shared lib in linux links to /path/too/executable/foo.so
 foreign import foo "foo.lib"        // static/import library in windows, links to /path/to/file/foo.lib
