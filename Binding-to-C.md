@@ -71,7 +71,6 @@ foreign foo {
 }
 ```
 Note that you can also overload foreign function names:
-```
 ```go
 foreign foo {
     @(link_name="foo_add_int")
