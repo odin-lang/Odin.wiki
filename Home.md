@@ -27,7 +27,7 @@ Because renaming of pages in the wiki can break external links, please open an i
 
 - [Handmade Network Forum](https://odin.handmade.network/forums)
 - [Handmade Network discord server](https://discord.gg/HXRCEZE)
-- Programming discord server
+- [Programming discord server](https://discord.gg/010z0Kw1A9ql5c1Qe)
 
 ## Compiler Demos
 
