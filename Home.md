@@ -24,6 +24,16 @@ This wiki is open to editing by anyone with a GitHub account. Please open an iss
 - [Naming Convention](naming-convention)
 - [Switch Statements](switch-statements)
 
+## Roadmap
+All of this is subject to change at any time.  
+This is the overall theme or one of the biggest changing in the version, it most likely isn't the only change/new feature in the version
+* **v0.7** - Import system (coming soon)
+* **v0.8** - Debugging Symbols
+* **v0.9** - Custom Backend
+* **v0.10** - Compile Time Execution
+* **v0.11** - Core Library Improvements
+* **v0.12** - ???
+
 ## Community
 
 - [Handmade Network Forum](https://odin.handmade.network/forums)
