@@ -29,19 +29,32 @@ foreign kernel32 {
 This tag can be applied to struct. By doing so, the Odin compiler will omit padding and preserve the order of fields in a struct.
 * **#ordered**  
 This tag can be applied to struct. The Odin compiler can choose to rearragne fields in a struct to minimize padding, this tag tells the compiler to preserve the ordering, for example required when binding with C or the struct is mapped to same binary format. Example;
-```
+```d
 foo :: struct #ordered {
-    bar    : string,
-    foobar : int,
-    bill   : uint,
+    bar    : ^byte,
+    foobar : i32,
+    bill   : u32,
 }
+```
+is analogous to the C
+```c
+struct foo {
+    unsigned char *bar;
+    int foobar;
+    unsigned int bill;
+};
 ```
 * **#raw_union**    
 This tag can be applied to a struct. Struct's fields will share the same memory space which serves the same functionality as `union`s in C language. Useful when writing bindings especially.
-* **#align**   
+* **#align**    
 This tag can be applied to struct. This tag in form `#align N` specifies the struct's alignment to N bytes.
-* **#alias #no_alias**
-* **#caller_location**
+* **#alias #no_alias**    
+* **#caller_location**    
+This tag is used as a function's parameter value. In the following function signature,
+```swift
+alloc :: inline proc(size: int, alignment: int = DEFAULT_ALIGNMENT, loc := #caller_location) -> rawptr
+```
+`loc` is a variable of type `Source_Code_Location` (see `core/_preload.odin`) that is automatically filled with the location of the line of code calling the function (in this case, the line of code calling `alloc`).
 * **#type**  
 This tag doesn't serve a functional purpose in the compiler, this is for telling someone reading the code that this procedure without a body is a type and not just missing it's body, example;
 ```
@@ -52,8 +65,17 @@ bar :: struct {
 }
 ```
 * **#bounds_check**
-* **#no_bounds_check**
+* **#no_bounds_check**    
+`#bounds_check` and `#no_bounds_check` are flags that control Odin's built-in bounds checking of arrays and slices. Any statement, block, or function with one of these flags will have their bounds checking turned on or off, depending on the flag provided. Valid uses of these flags include:
+```erlang
+proc_without_bounds_check :: proc() #no_bounds_check {
+    #bounds_check {
+        #no_bounds_check fmt.println(os.args[1]);
+    }
+}
+```
 * **#require_results**
 * **#file #line #procedure**
+Return the current file path, line number, or procedure name, respectively. Used like a constant value. `file_name :: #file;`
 * **#c_varags**
 
