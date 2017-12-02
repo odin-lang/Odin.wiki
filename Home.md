@@ -18,6 +18,24 @@ This wiki is open to editing by anyone with a GitHub account. Please open an iss
 
 ## Getting started with Odin
 
+Odin is dead-simple to get started with!    
+Clone the repository (recommended, `git clone https://github.com/gingerBill/Odin`) or download [the latest release](https://github.com/gingerBill/Odin/releases/latest)
+
+#### For Windows...
+There's a couple prerequisites here. First, make sure you have Visual Studio installed; you have to compile Odin from source, and Odin also requires `link.exe` from VS anyway. Also, you'll need to download [a couple LLVM binaries](https://github.com/gingerBill/Odin/releases/download/llvm-4.0-windows/llvm-binaries.zip) and move the `bin` folder in that zip file into your Odin directory. These are used internally by the compiler.
+
+Now, it's time to build Odin and get started! Open the X64 Visual Studio command prompt ([if you don't typically use it, here's how to find it](https://docs.microsoft.com/en-us/dotnet/framework/tools/developer-command-prompt-for-vs)) and navigate to the directory where you downloaded Odin. Run the `build.bat` file, and you should have a successfully built Odin compiler!
+
+#### For Mac and *Nix...
+For Linux, make sure you have `llvm` and `clang` installed through your package managers.    
+For macOS, make sure you've installed the Xcode command-line tools (`xcode-select --install`), then install LLVM. If you use [Homebrew](https://brew.sh/), you can run `brew install llvm` to do this.
+
+Now navigate to the Odin directory in your terminal, use `make` or `./build.sh`, and you should have a newly-built, fresh Odin compiler!
+
+### Updating the compiler
+
+For a compiler that's in-development like Odin, things move fast. Make sure you keep your compiler up-to-date by running `git pull` and then rebuilding every now and then. (or, if you use releases, redownload and rebuild)
+
 ## Odin Features and Examples
 - [Binding to C](binding-to-c)
 - [Keywords and Operators](keywords-and-operators)
