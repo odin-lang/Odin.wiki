@@ -127,7 +127,7 @@ Possible calling conventions are:
 
 C types don't map directly to Odin types typically, even if they both have types with the same name! There's a file in the core library ([c.odin](https://github.com/gingerBill/Odin/blob/master/core/c.odin)) that you can import to get some Odin equivalents of some of the basic C types.
 
-Some types don't fit in this file, though. There are two big ones: strings, structs, and unions.
+Some types don't fit in this file, though. There are three big ones: strings, structs, and unions.
 
 #### Strings
 
