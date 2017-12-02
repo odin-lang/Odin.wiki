@@ -123,3 +123,22 @@ Possible calling conventions are:
 - `"std"`, `"stdcall"`
 - `"fast"`, `"fastcall"`
 
+## Types
+
+C types don't map directly to Odin types typically, even if they both have types with the same name! There's a file in the core library ([c.odin](https://github.com/gingerBill/Odin/blob/master/core/c.odin)) that you can import to get some Odin equivalents of some of the basic C types.
+
+Some types don't fit in this file, though. There are two big ones: strings, structs, and unions.
+
+#### Strings
+
+C strings are pointers to chars that act as null-terminated arrays. The Odin equivalent to this is `^byte`, which would be a pointer of unsigned 8-bit integers. To work with C strings in Odin, it's highly recommended that you convert them to an Odin string, which is a slice that has a pointer and a length.
+
+The easiest way to do this is to import `core:strings.odin`, and then use the `strings.to_odin_string(my_c_string)` function to get an Odin string without any allocations. Then, to go back to a C string, you can use `strings.new_c_string(my_odin_string)` to get a `^byte` again. Note that this *does* reallocate the string, so it must be freed after use.
+
+#### Structs
+
+Odin's structs are rearranged and packed in a different way than C compilers. In order to make an Odin struct that's compatible with C ABIs, you must add the `#ordered` flag to the struct. See [this](https://github.com/gingerBill/Odin/wiki/Attributes-and-Tags#tags) section of the [Attributes and Tags page](https://github.com/gingerBill/Odin/wiki/Attributes-and-Tags) for more information.
+
+#### Unions
+
+Unions in Odin are tagged with the `Type_Info` of whatever type is being used in the union. To get a C-style union, use a struct with the `#raw_union` tag. See [this](https://github.com/gingerBill/Odin/wiki/Attributes-and-Tags#tags) section of the [Attributes and Tags page](https://github.com/gingerBill/Odin/wiki/Attributes-and-Tags) for more information. 
