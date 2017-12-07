@@ -48,7 +48,16 @@ struct foo {
 This tag can be applied to a struct. Struct's fields will share the same memory space which serves the same functionality as `union`s in C language. Useful when writing bindings especially.
 * **#align**    
 This tag can be applied to struct. This tag in form `#align N` specifies the struct's alignment to N bytes.
-* **#alias #no_alias**    
+```
+Foo :: struct #align 4 { 
+    b: bool,
+}
+```
+* **#no_alias**
+This tag can be applied to a procedure parameter that is a pointer. This is a hint to the compiler that this parameter will not alias other parameters. This is equivalent to C's `__restrict`.
+```erlang
+foo :: proc(#no_alias a, b: ^int) {}
+```
 * **#caller_location**    
 This tag is used as a function's parameter value. In the following function signature,
 ```swift
@@ -63,6 +72,13 @@ foo :: #type proc(foo : string);
 bar :: struct {
     gin : foo;
 }
+```
+* **#alias**
+This tag can be used to create a type alias of a named type.
+```
+byte  :: #alias u8;
+c_int :: #alias i32;
+Foo   :: #alias Some_Really_Long_Name_For_A_Type;
 ```
 * **#bounds_check**
 * **#no_bounds_check**    
