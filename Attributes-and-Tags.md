@@ -27,23 +27,6 @@ foreign kernel32 {
 ## Tags
 * **#packed**   
 This tag can be applied to struct. By doing so, the Odin compiler will omit padding and preserve the order of fields in a struct.
-* **#ordered**  
-This tag can be applied to struct. The Odin compiler can choose to rearragne fields in a struct to minimize padding, this tag tells the compiler to preserve the ordering, for example required when binding with C or the struct is mapped to same binary format. Example;
-```d
-foo :: struct #ordered {
-    bar    : ^byte,
-    foobar : i32,
-    bill   : u32,
-}
-```
-is analogous to the C
-```c
-struct foo {
-    unsigned char *bar;
-    int foobar;
-    unsigned int bill;
-};
-```
 * **#raw_union**    
 This tag can be applied to a struct. Struct's fields will share the same memory space which serves the same functionality as `union`s in C language. Useful when writing bindings especially.
 * **#align**    
