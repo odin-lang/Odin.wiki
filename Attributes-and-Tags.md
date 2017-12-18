@@ -73,12 +73,12 @@ bar :: struct {
     gin : foo;
 }
 ```
-* **#alias**
+* **#type_alias**
 This tag can be used to create a type alias of a named type.
 ```
-byte  :: #alias u8;
-c_int :: #alias i32;
-Foo   :: #alias Some_Really_Long_Name_For_A_Type;
+byte  :: #type_alias u8;
+c_int :: #type_alias i32;
+Foo   :: #type_alias Some_Really_Long_Name_For_A_Type;
 ```
 * **#bounds_check**
 * **#no_bounds_check**    
