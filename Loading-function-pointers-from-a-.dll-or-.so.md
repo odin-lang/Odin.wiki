@@ -1,8 +1,8 @@
-## Introduction
+# Introduction
 
 In the following we will use the process of grabbing OpenGL functions from the graphics driver as an example, but the same process can be generalized to any other function pointer loading.
 
-##Summary
+# Summary
 
 We have three options on how to fetch an OpenGL function pointer from the driver. If I want to use the procedure `glfw.GetProcAddress` (from [odin-glfw](https://github.com/vassvik/odin-glfw)), then 
 ```go
@@ -22,7 +22,7 @@ set_proc_address :: proc(p: ^rawptr, string: name) {
 set_proc_address(cast(^rawptr)&CullFace, "glCullFace\x00");
 ```
 
-## Explanation
+# Explanation
 
 Modern OpenGL functions has to be loaded at runtime from the dynamic/shared library supplied by your driver (`opengl32.dll` in Windows and `libGL.so` in Linux). To use them we need to declare *all* OpenGL functions we want to use as function pointers, then we call the appropriate OS API to fetch the function pointers from driver at runtime. The last part is typically done by calling a function like `wglGetProcAddress` (in Windows), or `glXGetProcAddress` (in Linux), or an OS wrapper function like `glfwGetProcAddress` with the function name as a string for input. 
 
