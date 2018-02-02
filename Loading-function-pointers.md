@@ -1,6 +1,6 @@
 # Introduction
 
-In the following we will use the process of grabbing OpenGL functions from the graphics driver as an example, but the same process can be generalized to any other function pointer loading.
+In the following we will use the process of grabbing OpenGL functions from the graphics driver as an example, but the same process can be generalized to any other function (or, procedure) pointer loading.
 
 # Summary
 
