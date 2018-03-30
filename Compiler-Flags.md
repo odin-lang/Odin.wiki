@@ -9,7 +9,9 @@ Commands:
         docs      generate documentation for a .odin file
         version   print version
 ```
-As of right now, `docs` is disabled and reserved for generating docs in the future. In addition, there are several hidden compiler flags. Most flags are on the form `-foo=bar`.
+As of right now, `docs` is disabled and reserved for generating docs in the future. 
+
+In addition, there are several hidden compiler flags. Most flags are on the form `-foo=bar`.
 
 * `-out`: Explicitly specify the output file path. 
 * `-resource`: Specify a resource (.rc) file (Windows)
