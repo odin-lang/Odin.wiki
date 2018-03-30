@@ -18,7 +18,7 @@ In addition, there are several hidden compiler flags. Most flags are on the form
 * `-opt`: Specify the optimization level. Valid numbers are 0 through 3. 
 * `-show-timings`: Print detailed timings after the compilation stage.  
 * `-thread-count`: Specify number of threads available.
-* `-keep-temp-files`: Do not delete temporary files after compilation. Namely `.ll` and `.bc` files.
+* `-keep-temp-files`: Do not delete temporary files after compilation. Namely `.ll`, `.bc` and object files.
 * `-collection`: Specifies collection directories. Can be specified multiple times. In the form `-collection=foo=/path/to/foo`.
 * `-build-mode`: Specifies build mode. Can be `dll` or `exe`. `dll` will produce a shared object file in linux.
 * `-debug`: Compile in debug mode. Windows only at the moment most likely. Produces a `.pdb` file, or equivalent.
