@@ -7,6 +7,9 @@ The language borrows heavily from (in order of philosophy and impact): Pascal (i
 ## How is Odin licensed?
 The Odin compiler and the library are under the [BSD 2-Clause license](https://github.com/odin-lang/Odin/blob/master/LICENSE).
 
+## Does Odin have any third-party library?
+Check out a view selected libraries at https://github.com/odin-lang/odin-libs.
+
 # Design
 ## Why does Odin not have feature X?
 
