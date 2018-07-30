@@ -130,9 +130,13 @@ Semicolons are used to denote the termination of a statement. If semicolons wher
 
 # Implementation
 ## What does the compiler use?
+The compiler is written in C++ but in a very C style.
+For the current backend, LLVM is used to translate code to platform specific code. 
 
 # Changes from C/C++
 ## Why is the syntax so different from C?
+Other than the declaration syntax, the differences are minor. When designing the syntax, it had to feel right and light. A minimal amount of keywords and syntactic sugar. The syntax has been designed to be very easily to parse without a symbol table. This makes it easier to create build and analysis tools for Odin.
+
 ## Why are declarations backwards?
 Declarations are only backwards if you are used to C. In C, declarations follow the ["clockwise/spiral rule"](http://c-faq.com/decl/spiral.anderson.html) to reflect the usage of the declaration. This is can be confusing when reading.
 
@@ -177,5 +181,4 @@ if err != os.ERROR_NONE {
 defer os.close(f); // will be executed at the end of the scope
 
 ...
-
 ```
