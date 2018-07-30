@@ -52,6 +52,11 @@ foo :: proc[
 ];
 ```
 
+## What is the size of `int`?
+The sizes of `int` and `uint` are implementation-specific. For portability, code that relies on a particular size of value should use an explicitly sized type, like `i64`. `int` and `uint` are guaranteed to be big enough to represent a pointer however, please use `uintptr` to represent a pointer.
+
+For floating-point types and complex types, they are always sized because the programmer should be aware of precision.
+
 ## Why does Odin not have operator overloading?
 The design goals of Odin were explicitness and simplicity.  Operator overloading is very easily abused and can be used to do many magical things. A procedure is clearer and more explicit. 
 
@@ -83,7 +88,6 @@ proc "stdcall" ()
 ## When are procedure parameters passed by value?
 ## What is the difference between `new` and `make`?
 ## What is the difference between `free` and `delete`?
-## What is the size of `int`?
 
 # Packages
 ## How do I create a multiple file package?
