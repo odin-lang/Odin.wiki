@@ -1,3 +1,11 @@
+# General
+## What have been the major influences in the language's design?
+The language borrows heavily from (in order of philosophy and impact): Pascal (in general), C, Go, Oberon.
+
+[Niklaus Wirth](https://en.wikipedia.org/wiki/Niklaus_Wirth) has been the programming language design idol throughout the project.
+
+## How is Odin licensed?
+
 # Design
 ## Why does Odin not have feature X?
 ## Why does Odin not have exceptions?
@@ -6,12 +14,16 @@
 ## Is Odin an objective oriented language?
 ## Why does Odin have explicit procedure overloading rather than implicit procedure overloading?
 ## Why does Odin not have operator overloading?
+## What does `distinct` do?
 
 # Values
 ## Why does Odin not have implicit numeric type conversions?
 ## Why are slices, dynamic arrays, and maps references whilst arrays are values?
 
 # Procedures
+## Why is named `proc`?
+Procedure used to be the common term as opposed to a function or subroutine. A function is a mathematical entity that has no side effects. A subroutine is something that has side effects but does not return anything.
+
 ## Why does Odin not have any methods?
 ## How do I define a procedure with a different calling convention?
 
@@ -29,6 +41,7 @@
 ## Why isn't X in the core library?
 
 # Implementation
+## What does the compiler use?
 
 # Changes from C
 ## Why is the syntax so different from C?
