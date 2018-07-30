@@ -16,6 +16,8 @@ The Odin compiler and the library are under the [BSD 2-Clause license](https://g
 ## Why does Odin have explicit procedure overloading rather than implicit procedure overloading?
 ## Why does Odin not have operator overloading?
 ## What does `distinct` do?
+## Which of `f32` and `f64` should I prefer for floating-point mathematics?
+The choice is dependent on the purpose of the program. The default floating point type is `f64` so if in doubt, prefer `f64`.
 
 # Values
 ## Why does Odin not have implicit numeric type conversions?
@@ -50,6 +52,11 @@ Procedure used to be the common term as opposed to a function or subroutine. A f
 cast(type)value
 type(value) or (type)(value)
 ```
+## Why curly brackets?
+Curly brackets to denote a block is a common approach in many programming languages, and Odin's consistency is useful for people already familiar with the style. Curly brackets also allow for more flexible syntax styles for the programmer and it is easier to parse by the compiler because it is not white space sensitive.
+
+## Why semicolons?
+Semicolons are used to denote the termination of a statement. If semicolons where made optional, it would mean enforcing a coding style either through sensitive white space (Python-esque) or curly brace positioning (automatic semicolon insertion). With semicolons, the programmer is free to decide what style is best suited for his needs.
 
 # Implementation
 ## What does the compiler use?
@@ -59,3 +66,4 @@ type(value) or (type)(value)
 ## Why are declarations backwards?
 ## Why is there no pointer arithmetic?
 ## Why are there no `++` or `--` operators?
+Pre-increment and post-increment, and the decrement equivalents, look simple but are complex. They require knowledge of the evaluation order and lead to subtle bugs. `x += 1` is slightly longer but it is unambiguous.
