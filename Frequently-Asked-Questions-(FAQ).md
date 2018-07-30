@@ -73,7 +73,9 @@ The choice is dependent on the purpose of the program. The default floating poin
 
 # Procedures
 ## Why is it named `proc`?
-Procedure used to be the common term as opposed to a function or subroutine. A function is a mathematical entity that has no side effects. A subroutine is something that has side effects but does not return anything.
+_Procedure_ used to be the common term as opposed to a function or subroutine. A function is a mathematical entity that has no side effects. A subroutine is something that has side effects but does not return anything.
+
+A procedure is a subset of the two. A procedure may or may not return something. A procedure may or may not have side effects.
 
 ## Why does Odin not have any methods?
 We believe that data and code should be separate concepts; data should not have "behaviour". 
