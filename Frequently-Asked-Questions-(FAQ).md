@@ -16,6 +16,23 @@ Odin uses plain error handling through the use of multiple return values. This m
 
 # Types
 ## Is Odin an objective oriented language?
+No. Data structures as just data.
+
+Subtype polymorphism is possible through the use of `using` but Odin does offer methods.
+```
+Base :: struct {...};
+Derived :: struct {
+    using base: Base,
+}
+Derived_By_Ptr :: struct {
+    name: string,
+    // `using` can be applied anywhere and even to a pointer.
+    // This allows for a huge amount of control over the memory
+    // layout of the data structure.
+    using base: ^Base, 
+}
+```
+
 ## Why does Odin have explicit procedure overloading rather than implicit procedure overloading?
 The design goals of Odin were explicitness and simplicity. Implicit procedure overloading complicates the scoping system. In C++, you cannot nest procedures within procedures so all procedure look-ups are done at the global scope. In Odin, procedures can be nested within procedures and as a result, determining which procedure should be used in the case of implicit overloading is complex.
 
