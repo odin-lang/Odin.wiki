@@ -111,12 +111,36 @@ foo :: proc() {
 
 # Packages
 ## How do I create a multiple file package?
+Put all the `.odin` source files for a package in a directory. Source files must have the same `package` declaration. All source files within a package can refer to items from other files. There is no need for a forward declarations or a header file like in C.
+
+
 ## Why isn't X in the core library?
+The core library is not yet complete. However when it is complete, it will be small as its purpose is to support the runtime, operating system specific calls, formatted I/O, and other key functionality that most Odin programs require.
 
 
 # Syntax
 ## What does `:=` mean?
+This is two different operators `:` and `=`; is used for variable declarations. The following are all equivalent:
+```
+x : int = 123;
+x :     = 123;
+x := 123;
+x := int(123);
+```
+
 ## What does `::` mean?
+This is two different separate operators `:` and `:`; is used for constant value declarations.
+```
+X :: 123; 
+X :   : 123;
+
+Y : int : 123;
+Y :: int(123);
+
+Z :: proc() {};
+Z : proc() : proc() {}; // Redundant type declaration
+```
+
 ## Why are two ways to do type conversions?
 ```
 cast(type)value
