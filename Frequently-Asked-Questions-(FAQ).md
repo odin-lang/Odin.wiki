@@ -40,6 +40,16 @@ Procedure used to be the common term as opposed to a function or subroutine. A f
 ## How do I create a multiple file package?
 ## Why isn't X in the core library?
 
+
+# Syntax
+## What does `:=` mean?
+## What does `::` mean?
+## Why are two ways to do type conversions?
+```
+cast(type)value
+type(value) or (type)(value)
+```
+
 # Implementation
 ## What does the compiler use?
 
@@ -48,7 +58,3 @@ Procedure used to be the common term as opposed to a function or subroutine. A f
 ## Why are declarations backwards?
 ## Why is there no pointer arithmetic?
 ## Why are there no `++` or `--` operators?
-
-# Syntax
-## What does `:=` mean?
-## What does `::` mean?
