@@ -123,3 +123,16 @@ No. The philosophy for Odin is that the zero value should be useful. By default,
 x: int; // initialized to zero
 y: int = ---; // uninitialized memory
 ```
+
+## Does Odin have C++-style destructors?
+No. `defer` can be used to defer a statement till end of a scope. `defer` is explicit and much more flexible than a C++-style destructor in that it can be used for anything.
+```
+f, err := os.open(...);
+if err != os.ERROR_NONE {
+    // handle error
+}
+defer os.close(f); // will be executed at the end of the scope
+
+...
+
+```
