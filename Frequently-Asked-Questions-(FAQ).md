@@ -81,6 +81,18 @@ proc "c" ()
 proc "stdcall" ()
 ```
 
+## Does Odin have closures?
+Odin only has non-capturing lambda procedures.
+```
+foo :: proc() {
+    y: int;
+    x := proc() -> int {
+        // `y` is not available in this scope as it is in a different stack frame
+        return 123;
+    };
+}
+```
+
 # Context System
 ## What is the context system for?
 
@@ -127,6 +139,12 @@ No. The philosophy for Odin is that the zero value should be useful. By default,
 x: int; // initialized to zero
 y: int = ---; // uninitialized memory
 ```
+
+## Does Odin have C++-style copy constructors?
+No. All copies are byte-for-byte copies.
+
+## Does Odin have C++-style move constructors?
+No. There are no ownership semantics in Odin.
 
 ## Does Odin have C++-style destructors?
 No. `defer` can be used to defer a statement till end of a scope. `defer` is explicit and much more flexible than a C++-style destructor in that it can be used for anything.
