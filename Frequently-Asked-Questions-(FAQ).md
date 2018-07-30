@@ -2,7 +2,7 @@
 ## What have been the major influences in the language's design?
 The language borrows heavily from (in order of philosophy and impact): Pascal (in general), C, Go, Oberon.
 
-[Niklaus Wirth](https://en.wikipedia.org/wiki/Niklaus_Wirth) has been the programming language design idol throughout the project.
+[Niklaus Wirth](https://en.wikipedia.org/wiki/Niklaus_Wirth) and [Rob Pike](https://en.wikipedia.org/wiki/Rob_Pike) have been the programming language design idols throughout this project.
 
 ## How is Odin licensed?
 The Odin compiler and the library are under the [BSD 2-Clause license](https://github.com/odin-lang/Odin/blob/master/LICENSE).
