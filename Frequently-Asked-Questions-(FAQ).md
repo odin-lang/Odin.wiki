@@ -134,12 +134,25 @@ Semicolons are used to denote the termination of a statement. If semicolons wher
 # Changes from C/C++
 ## Why is the syntax so different from C?
 ## Why are declarations backwards?
+Declarations are only backwards if you are used to C. In C, declarations follow the ["clockwise/spiral rule"](http://c-faq.com/decl/spiral.anderson.html) to reflect the usage of the declaration. This is can be confusing when reading.
+
+In C, the declaration:
+```
+int *a, b;
+```
+declares `a` to be a "pointer to int" but b to be an "int"; in Odin
+```
+a, b: ^int;
+```
+declares both to be a "pointer to int". This is clearer and more regular. This syntax is borrowed from the Pascal family, along with using `^` to denote a pointer, as it is pointy.
 
 ## Why is there no pointer arithmetic?
 Type safety and simplicity. Due to slices being a first-class datatype, a lot of the need for pointer arithmetic is reduced. However, if you still require it, the `mem` package provides so utility functions: `mem.ptr_offset` and `mem.ptr_sub`. Odin will allow the programmer to do unsafe things if he wishes so.
 
 ## Why are there no `++` or `--` operators?
-Pre-increment and post-increment, and the decrement equivalents, look simple but are complex. They require knowledge of the evaluation order and lead to subtle bugs. `x += 1` is slightly longer but it is unambiguous.
+Pre-increment and post-increment, and the decrement equivalents, look simple but are complex. They require knowledge of the evaluation order and lead to subtle bugs. `f(i++)` or `a[++i] = b[i]` are both confusing. Removing this is a significant simplification
+
+`x += 1` is slightly longer but it is unambiguous.
 
 ## Does Odin have C++-style constructors?
 No. The philosophy for Odin is that the zero value should be useful. By default, all variables are initialized to zero unless told otherwise with the `---` value.
