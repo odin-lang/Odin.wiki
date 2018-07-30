@@ -118,10 +118,36 @@ TODO(bill)
 TODO(bill)
 
 ## What is the difference between `new` and `make`?
-TODO(bill)
+`new` allocates memory.
+```
+ptr: ^int = new(int);
+```
+
+`make` initializes the slice, dynamic array, and map types.
+```
+slice: []int = make([]int, 16);
+```
+
+See the relevant section of Effective Go for more details.
 
 ## What is the difference between `free` and `delete`?
-TODO(bill)
+`free` deallocates memory
+```
+ptr := new(int);
+free(ptr);
+```
+
+`delete` deinitializes the the slice, dynamic array, map, and string types.
+```
+slice := make([]int, 10);
+delete(slice);
+
+m := make(map[int]string);
+delete(m);
+
+str: string = ...;
+delete(str);
+```
 
 
 # Packages
