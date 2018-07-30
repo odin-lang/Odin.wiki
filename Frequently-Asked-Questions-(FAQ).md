@@ -150,6 +150,14 @@ a, b: ^int;
 ```
 declares both to be a "pointer to int". This is clearer and more regular. This syntax is borrowed from the Pascal family, along with using `^` to denote a pointer, as it is pointy.
 
+Due to the style of value declarations, the type can be omitted and inferred from the declaration. The follwoing are all equivalent:
+```
+a: int = 123;
+a :  = 123;
+a := 123; 
+a := int(123);
+```
+
 ## Why is there no pointer arithmetic?
 Type safety and simplicity. Due to slices being a first-class datatype, a lot of the need for pointer arithmetic is reduced. However, if you still require it, the `mem` package provides so utility functions: `mem.ptr_offset` and `mem.ptr_sub`. Odin will allow the programmer to do unsafe things if he wishes so.
 
