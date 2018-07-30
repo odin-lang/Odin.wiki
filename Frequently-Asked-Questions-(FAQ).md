@@ -1,6 +1,6 @@
 # General
 ## What have been the major influences in the language's design?
-The language borrows heavily from (in order of philosophy and impact): Pascal (in general), C, Go, Oberon.
+The language borrows heavily from (in order of philosophy and impact): Pascal, C, Go, Oberon.
 
 [Niklaus Wirth](https://en.wikipedia.org/wiki/Niklaus_Wirth) and [Rob Pike](https://en.wikipedia.org/wiki/Rob_Pike) have been the programming language design idols throughout this project.
 
