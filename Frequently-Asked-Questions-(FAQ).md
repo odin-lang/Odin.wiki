@@ -21,7 +21,7 @@ The language borrows heavily from (in order of philosophy and impact): Pascal (i
 ## Why are slices, dynamic arrays, and maps references whilst arrays are values?
 
 # Procedures
-## Why is named `proc`?
+## Why is it named `proc`?
 Procedure used to be the common term as opposed to a function or subroutine. A function is a mathematical entity that has no side effects. A subroutine is something that has side effects but does not return anything.
 
 ## Why does Odin not have any methods?
