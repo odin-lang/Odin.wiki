@@ -1,4 +1,8 @@
 # General
+
+## What is the history of the project?
+TODO(bill)
+
 ## What have been the major influences in the language's design?
 The language borrows heavily from (in order of philosophy and impact): Pascal, C, Go, Oberon.
 
