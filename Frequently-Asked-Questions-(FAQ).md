@@ -28,6 +28,7 @@ Subtype polymorphism is possible through the use of `using` but Odin does not of
 Base :: struct {...};
 Derived :: struct {
     using base: Base,
+    name: string,
 }
 Derived_By_Ptr :: struct {
     name: string,
