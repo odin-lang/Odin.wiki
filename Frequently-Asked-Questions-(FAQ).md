@@ -12,6 +12,7 @@ Check out a view selected libraries at https://github.com/odin-lang/odin-libs.
 
 # Design
 ## Why does Odin not have feature X?
+TODO(bill)
 
 ## Why does Odin not have exceptions?
 Coupling exceptions to a control structure, as in the try-catch-finally idiom, complicates the understanding of the program.
