@@ -61,6 +61,7 @@ The design goals of Odin were explicitness and simplicity.  Operator overloading
 Array programming is available in Odin; this removes some of the need for operator overloading when creating mathematical libraries.
 
 ## What does `distinct` do?
+TODO(bill)
 
 ## What is the size of `int`?
 The sizes of `int` and `uint` are implementation-specific. For portability, code that relies on a particular size of value should use an explicitly sized type, like `i64`. `int` and `uint` are guaranteed to be big enough to represent a pointer however, please use `uintptr` to represent a pointer.
@@ -72,7 +73,10 @@ The choice is dependent on the purpose of the program. The default floating poin
 
 # Values
 ## Why does Odin not have implicit numeric type conversions?
+TODO(bill)
+
 ## Why are slices, dynamic arrays, and maps references whilst arrays are values?
+TODO(bill)
 
 # Procedures
 ## Why is it named `proc`?
@@ -106,11 +110,18 @@ foo :: proc() {
 
 # Context System
 ## What is the context system for?
+TODO(bill)
 
 # Pointers and Allocation
 ## When are procedure parameters passed by value?
+TODO(bill)
+
 ## What is the difference between `new` and `make`?
+TODO(bill)
+
 ## What is the difference between `free` and `delete`?
+TODO(bill)
+
 
 # Packages
 ## How do I create a multiple file package?
