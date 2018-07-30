@@ -9,8 +9,9 @@ The Odin compiler and the library are under the [BSD 2-Clause license](https://g
 
 # Design
 ## Why does Odin not have feature X?
+
 ## Why does Odin not have exceptions?
-We believe that coupling exceptions to a control structure, as in the try-catch-finally idiom, results in convoluted and unclear code. 
+Coupling exceptions to a control structure, as in the try-catch-finally idiom, complicates understanding the problem.
 
 Odin uses plain error handling through the use of multiple return values. This means that it is clear which procedure the error value is from compared to a `try-catch` approach.
 
@@ -32,6 +33,8 @@ Derived_By_Ptr :: struct {
     using base: ^Base, 
 }
 ```
+
+This idiom allows the user to create a virtual procedure table if they do wish, akin to C, but in a nicer way by having more control over the memory layout.
 
 ## Why does Odin have explicit procedure overloading rather than implicit procedure overloading?
 The design goals of Odin were explicitness and simplicity. Implicit procedure overloading complicates the scoping system. In C++, you cannot nest procedures within procedures so all procedure look-ups are done at the global scope. In Odin, procedures can be nested within procedures and as a result, determining which procedure should be used in the case of implicit overloading is complex.
@@ -68,6 +71,10 @@ Procedure used to be the common term as opposed to a function or subroutine. A f
 
 ## Why does Odin not have any methods?
 ## How do I define a procedure with a different calling convention?
+```
+proc "c" ()
+proc "stdcall" ()
+```
 
 # Context System
 ## What is the context system for?
