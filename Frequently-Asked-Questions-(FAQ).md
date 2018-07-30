@@ -14,7 +14,26 @@ The Odin compiler and the library are under the [BSD 2-Clause license](https://g
 # Types
 ## Is Odin an objective oriented language?
 ## Why does Odin have explicit procedure overloading rather than implicit procedure overloading?
+The design goals of Odin were explicitness and simplicity. Implicit procedure overloading complicates the scoping system. In C++, you cannot nest procedures within procedures so all procedure look-ups are done at the global scope. In Odin, procedures can be nested within procedures and as a result, determining which procedure should be used in the case of implicit overloading is complex.
+
+Explicit overloading has many advantages:
+* Explicitness of what is overloaded
+* Able to refer to the specific procedure if needed
+* Clear which scope the entity name belongs to
+```
+foo :: proc[
+    foo_bar,
+    foo_baz,
+    foo_baz2,
+    another_thing_entirely,
+];
+```
+
 ## Why does Odin not have operator overloading?
+The design goals of Odin were explicitness and simplicity.  Operator overloading is very easily abused and can be used to do many magical things. A procedure is clearer and more explicit. 
+
+Array programming is available in Odin; this removes some of the need for operator overloading when creating mathematical libraries.
+
 ## What does `distinct` do?
 ## Which of `f32` and `f64` should I prefer for floating-point mathematics?
 The choice is dependent on the purpose of the program. The default floating point type is `f64` so if in doubt, prefer `f64`.
