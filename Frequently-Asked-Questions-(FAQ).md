@@ -153,7 +153,7 @@ declares both to be a "pointer to int". This is clearer and more regular. This s
 Due to the style of value declarations, the type can be omitted and inferred from the declaration. The follwoing are all equivalent:
 ```
 a: int = 123;
-a :  = 123;
+a :     = 123;
 a := 123; 
 a := int(123);
 ```
