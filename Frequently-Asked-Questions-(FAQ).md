@@ -65,5 +65,7 @@ Semicolons are used to denote the termination of a statement. If semicolons wher
 ## Why is the syntax so different from C?
 ## Why are declarations backwards?
 ## Why is there no pointer arithmetic?
+Type safety and simplicity. Due to slices being a first-class datatype, a lot of the need for pointer arithmetic is reduced. However, if you still require it, the `mem` package provides so utility functions: `mem.ptr_offset` and `mem.ptr_sub`.
+
 ## Why are there no `++` or `--` operators?
 Pre-increment and post-increment, and the decrement equivalents, look simple but are complex. They require knowledge of the evaluation order and lead to subtle bugs. `x += 1` is slightly longer but it is unambiguous.
