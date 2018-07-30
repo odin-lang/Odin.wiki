@@ -11,9 +11,9 @@ The Odin compiler and the library are under the [BSD 2-Clause license](https://g
 ## Why does Odin not have feature X?
 
 ## Why does Odin not have exceptions?
-Coupling exceptions to a control structure, as in the try-catch-finally idiom, complicates understanding the problem.
+Coupling exceptions to a control structure, as in the try-catch-finally idiom, complicates the understanding of the program.
 
-Odin uses plain error handling through the use of multiple return values. This means that it is clear which procedure the error value is from compared to a `try-catch` approach.
+Odin uses plain error handling through the use of multiple return values. It is clear which procedure the error value is from compared to a `try-catch` approach which is akin to the [COMEFROM](https://en.wikipedia.org/wiki/COMEFROM) statement.
 
 # Types
 ## Is Odin an objective oriented language?
@@ -34,10 +34,10 @@ Derived_By_Ptr :: struct {
 }
 ```
 
-This idiom allows the user to create a virtual procedure table if they do wish, akin to C, but in a nicer way by having more control over the memory layout.
+This idiom allows the user to create a virtual procedure table if they do wish, akin to C, but in a nicer way by having more control over the memory layout and field access.
 
-## Why does Odin have explicit procedure overloading rather than implicit procedure overloading?
-The design goals of Odin were explicitness and simplicity. Implicit procedure overloading complicates the scoping system. In C++, you cannot nest procedures within procedures so all procedure look-ups are done at the global scope. In Odin, procedures can be nested within procedures and as a result, determining which procedure should be used in the case of implicit overloading is complex.
+## Why does Odin have explicit procedure overloading but not implicit procedure overloading?
+The design goals of Odin were explicitness and simplicity. Implicit procedure overloading complicates the scoping system. In C++, you cannot nest procedures within procedures so all procedure look-ups are done at the global scope. In Odin, procedures can be nested within procedures and as a result, determining which procedure should be used, in the case of implicit overloading, is complex.
 
 Explicit overloading has many advantages:
 * Explicitness of what is overloaded
@@ -52,17 +52,18 @@ foo :: proc[
 ];
 ```
 
-## What is the size of `int`?
-The sizes of `int` and `uint` are implementation-specific. For portability, code that relies on a particular size of value should use an explicitly sized type, like `i64`. `int` and `uint` are guaranteed to be big enough to represent a pointer however, please use `uintptr` to represent a pointer.
-
-For floating-point types and complex types, they are always sized because the programmer should be aware of precision.
-
 ## Why does Odin not have operator overloading?
 The design goals of Odin were explicitness and simplicity.  Operator overloading is very easily abused and can be used to do many magical things. A procedure is clearer and more explicit. 
 
 Array programming is available in Odin; this removes some of the need for operator overloading when creating mathematical libraries.
 
 ## What does `distinct` do?
+
+## What is the size of `int`?
+The sizes of `int` and `uint` are implementation-specific. For portability, code that relies on a particular size of value should use an explicitly sized type, like `i64`. `int` and `uint` are guaranteed to be big enough to represent a pointer however, please use `uintptr` to represent a pointer.
+
+For floating-point types and complex types, they are always sized because the programmer should be aware of precision.
+
 ## Which of `f32` and `f64` should I prefer for floating-point mathematics?
 The choice is dependent on the purpose of the program. The default floating point type is `f64` so if in doubt, prefer `f64`.
 
@@ -75,6 +76,10 @@ The choice is dependent on the purpose of the program. The default floating poin
 Procedure used to be the common term as opposed to a function or subroutine. A function is a mathematical entity that has no side effects. A subroutine is something that has side effects but does not return anything.
 
 ## Why does Odin not have any methods?
+We believe that data and code should be separate concepts; data should not have "behaviour". 
+
+Use a procedure.
+
 ## How do I define a procedure with a different calling convention?
 ```
 proc "c" ()
@@ -82,7 +87,8 @@ proc "stdcall" ()
 ```
 
 ## Does Odin have closures?
-Odin only has non-capturing lambda procedures.
+Odin only has non-capturing lambda procedures. For closures to work correctly would require a form of automatic memory management which will never be implemented into Odin.
+
 ```
 foo :: proc() {
     y: int;
