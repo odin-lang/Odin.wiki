@@ -19,7 +19,7 @@ Odin uses plain error handling through the use of multiple return values. This m
 ## Is Odin an objective oriented language?
 No. Data structures as just data.
 
-Subtype polymorphism is possible through the use of `using` but Odin does offer methods.
+Subtype polymorphism is possible through the use of `using` but Odin does not offer methods.
 ```
 Base :: struct {...};
 Derived :: struct {
