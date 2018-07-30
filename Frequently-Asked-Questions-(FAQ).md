@@ -63,7 +63,14 @@ The design goals of Odin were explicitness and simplicity.  Operator overloading
 Array programming is available in Odin; this removes some of the need for operator overloading when creating mathematical libraries.
 
 ## What does `distinct` do?
-TODO(bill)
+`distinct` makes a type declaration distinct from its base type
+```
+Int_Alias :: int;
+#assert(Int_Alias == int);
+
+My_Int :: distinct int;
+#assert(My_Int != int);
+```
 
 ## What is the size of `int`?
 The sizes of `int` and `uint` are implementation-specific. For portability, code that relies on a particular size of value should use an explicitly sized type, like `i64`. `int` and `uint` are guaranteed to be big enough to represent a pointer however, please use `uintptr` to represent a pointer.
@@ -78,7 +85,7 @@ The choice is dependent on the purpose of the program. The default floating poin
 TODO(bill)
 
 ## Why are slices, dynamic arrays, and maps references whilst arrays are values?
-TODO(bill)
+This is mostly because it "felt" right and is very convenient. Having them as values would require many allocations and may even require automatic memory management to handle correctly.
 
 # Procedures
 ## Why is it named `proc`?
