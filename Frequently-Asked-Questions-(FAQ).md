@@ -10,6 +10,9 @@ The Odin compiler and the library are under the [BSD 2-Clause license](https://g
 # Design
 ## Why does Odin not have feature X?
 ## Why does Odin not have exceptions?
+We believe that coupling exceptions to a control structure, as in the try-catch-finally idiom, results in convoluted and unclear code. 
+
+Odin uses plain error handling through the use of multiple return values. This means that it is clear which procedure the error value is from compared to a `try-catch` approach.
 
 # Types
 ## Is Odin an objective oriented language?
