@@ -5,6 +5,7 @@ The language borrows heavily from (in order of philosophy and impact): Pascal (i
 [Niklaus Wirth](https://en.wikipedia.org/wiki/Niklaus_Wirth) has been the programming language design idol throughout the project.
 
 ## How is Odin licensed?
+The Odin compiler and the library are under the [BSD 2-Clause license](https://github.com/odin-lang/Odin/blob/master/LICENSE).
 
 # Design
 ## Why does Odin not have feature X?
