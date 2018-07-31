@@ -76,6 +76,22 @@ My_Int :: distinct int;
 #assert(My_Int != int);
 ```
 
+## What is the type of `x` in `x := 123;`?
+`123` is an untyped integer literal, if the type has not been specified in the declaration, the default type for the "untyped" type will be chosed. In this case, `x` will be of type `int`.
+
+| Untyped type | Default Type |
+|--------------|--------------|
+| boolean      | `bool`       |
+| integer      | `int`        |
+| float        | `f64`        |
+| complex      | `complex128` |
+| rune         | `rune`       |
+| string       | `string`     |
+| nil          | *            |
+| undef        | *            |
+
+\* if there is no default type for the untyped type, the type of the value cannot be inferred and this will cause an error.
+
 ## What is the size of `int`?
 The sizes of `int` and `uint` are implementation-specific. For portability, code that relies on a particular size of value should use an explicitly sized type, like `i64`. `int` and `uint` are guaranteed to be big enough to represent a pointer however, please use `uintptr` to represent a pointer.
 
