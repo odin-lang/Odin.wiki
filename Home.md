@@ -47,11 +47,11 @@ For a compiler that's in-development like Odin, things move fast. Make sure you 
 ## Roadmap
 All of this is subject to change at any time.  
 This is the overall theme or one of the biggest changing in the version, it most likely isn't the only change/new feature in the version
-* **v0.8** - Debugging Symbols **_(In Progress)_**
-* **v0.9** - Custom Backend
-* **v0.10** - Compile Time Execution
-* **v0.11** - Core Library Improvements
-* **v0.12** - ???
+* **v0.9**  - Package System **_(In Progress)_**
+* **v0.10** - Custom Backend
+* **v0.11** - Compile Time Execution
+* **v0.12** - Core Library Improvements
+* **v0.13** - ???
 
 ## Community
 
