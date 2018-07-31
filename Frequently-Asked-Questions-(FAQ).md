@@ -100,6 +100,12 @@ For floating-point types and complex types, they are always sized because the pr
 ## Which of `f32` and `f64` should I prefer for floating-point mathematics?
 The choice is dependent on the purpose of the program. The default floating point type is `f64` so if in doubt, prefer `f64`.
 
+## What is `rune`?
+A `rune` is a basic type that is used to represent individual Unicode code points. It is equivalent to an `i32` internally but they are not the same type.
+
+Character literals such as `'g'`, `'芋'`, and `'\u0123'` are all untyped runes, with the default type `rune`. Character literals can be used as numbers and can convert to any number type.
+
+
 # Values
 ## Why does Odin not have implicit numeric type conversions?
 TODO(bill)
