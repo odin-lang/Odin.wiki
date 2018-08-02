@@ -18,7 +18,10 @@ Check out a view selected libraries at https://github.com/odin-lang/odin-libs.
 
 # Design
 ## Why does Odin not have feature X?
-TODO(bill)
+
+Odin was designed with the ideas of simplicity, clarity, speed of compilation, orthogonality of concepts, and for high performance. Feature X may be missing because it does not meet these basic ideas.
+
+If you honestly believe that Odin is missing feature X, please investigate what features Odin does have and you may be able to find intriguing ways to solve your problem in the lack of feature X.
 
 ## Why does Odin not have exceptions?
 Coupling exceptions to a control structure, as in the try-catch-finally idiom, complicates the understanding of the program.
