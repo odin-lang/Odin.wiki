@@ -159,7 +159,9 @@ TODO(bill)
 
 # Pointers and Allocation
 ## When are procedure parameters passed by value?
-TODO(bill)
+Continuing the C family tradition, everything in Odin is passed by value. The procedure always gets a copy of the thing that has been passed, as if there was an assignment statement to the procedure parameter. 
+
+Passing a pointer value makes a copy of the pointer, not the data it points to it. Slices, dynamic arrays, and maps behave like pointers in this case (Internally they are structures that contain values, which include pointers and the "structure" is passed by value).
 
 ## What is the difference between `new` and `make`?
 `new` allocates memory.
