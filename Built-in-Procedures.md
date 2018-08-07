@@ -1,6 +1,5 @@
 * `len`
 * `cap`
-* `make`
 * `size_of`
 * `align_of`
 * `offset_of`
