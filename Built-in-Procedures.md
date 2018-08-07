@@ -1,4 +1,4 @@
-## Built-in (Compiler Defined)
+Compiler Defined
 * `len`
 * `cap`
 * `size_of`
@@ -20,7 +20,7 @@
 * `#assert`
 * `#location`
 
-## Global (Library Defined)
+Library Defined
 * `copy`
 * `pop`
 * `clear`
