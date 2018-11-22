@@ -56,11 +56,11 @@ TODO: ranges
 ```go
 digit_to_value :: proc(r: rune) -> int {
 	switch r {
-	case '0'...'9':
+	case '0'..'9':
 		return int(c - '0');
-	case 'a'...'f':
+	case 'a'..'f':
 		return int(c - 'a' + 10);
-	case 'A'...'F':
+	case 'A'..'F':
 		return int(c - 'A' + 10);
 	}
 	return 16;
