@@ -70,15 +70,6 @@ foreign foo {
     add_double :: proc(a, b: f64) -> f64 ---;
 }
 ```
-Note that you can also overload foreign function names:
-```nim
-foreign foo {
-    @(link_name="foo_add_int")
-    add :: proc(a, b: i32) -> i32 ---;
-    @(link_name="foo_add_double")
-    add :: proc(a, b: f64) -> f64 ---;
-}
-```
 
 ## Static vs shared libraries
 
