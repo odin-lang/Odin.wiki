@@ -10,16 +10,16 @@ We have three options on how to fetch an OpenGL function pointer from the driver
 CullFace = cast(proc"c"(u32))glfw.GetProcAddress("glCullFace");
 
 // passing a pointer to the procedure variable to a set_proc_address procedure, but interpreting it as a rawptr.
-set_proc_address :: proc(p: rawptr, string: name) {
-	(cast(^rawptr)p)^ = glfw.GetProcAddress(&name[0]);
+set_proc_address :: proc(p: rawptr, name: cstring) {
+	(cast(^rawptr)p)^ = glfw.GetProcAddress(name);
 }
-set_proc_address(&CullFace, "glCullFace\x00");
+set_proc_address(&CullFace, "glCullFace");
 
 // passing a pointer to the procedure variable to a set_proc_address procedure, but interpreting it as a ^rawptr
-set_proc_address :: proc(p: ^rawptr, string: name) {
-	p^ = glfw.GetProcAddress(&name[0]);
+set_proc_address :: proc(p: ^rawptr, name: cstring) {
+	p^ = glfw.GetProcAddress(name);
 }
-set_proc_address(cast(^rawptr)&CullFace, "glCullFace\x00");
+set_proc_address(cast(^rawptr)&CullFace, "glCullFace");
 ```
 
 # Explanation
@@ -39,19 +39,19 @@ CullFace = cast(proc"c"(u32))glfw.GetProcAddress("glCullFace");
 
 But this is a bit unwieldy to handle for a huge library such as gl.odin (a lot of extra typing for the explicit casting). Instead we can pass a pointer to the procedure variable as a parameter to a `set_proc_address` procedure that sets it for us
 ```go
-set_proc_address :: proc(p: rawptr, string: name) {
-	(cast(^rawptr)p)^ = glfw.GetProcAddress(&name[0]);
+set_proc_address :: proc(p: rawptr, name: cstring) {
+	(cast(^rawptr)p)^ = glfw.GetProcAddress(name);
 }
-set_proc_address(&CullFace, "glCullFace\x00");
+set_proc_address(&CullFace, "glCullFace");
 ```
 where the casting of `p` to a pointer reflects that the input to the `set_proc_address` is a *pointer to a function pointer*!
 
 The reason one makes the `p` parameter a `rawptr` instead of a pointer to a `rawptr` is that in that case one would have to cast upon calling `set_proc_address`, which looks worse. 
 ```go
-set_proc_address :: proc(p: ^rawptr, string: name) {
-	p^ = glfw.GetProcAddress(&name[0]);
+set_proc_address :: proc(p: ^rawptr, name: cstring) {
+	p^ = glfw.GetProcAddress(name);
 }
-set_proc_address(cast(^rawptr)&CullFace, "glCullFace\x00");
+set_proc_address(cast(^rawptr)&CullFace, "glCullFace");
 ```
 Every pointer type can be assigned to a `rawptr` variable, but not a `^rawptr` (which is *not* a `rawptr`!).
 
