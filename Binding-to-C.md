@@ -80,12 +80,12 @@ Dynamic/shared libraries are slightly different depending on which operating sys
  - In Windows you link to an import lib (.lib) relative to the file you're importing from, and the user have to make sure the corresponding .dll is visible to the exectutable. 
  - In Linux you link directly to the shared object (.so) that is visible to the executable. 
 
-Not that for local libraries and for system libraries in Windows you need to specify the full filename, including file extension. For system libraries in Linux you can omit the extension, and it will link to the appropriate library file available in the system library search paths.
+Note that for local libraries and for system libraries in Windows you need to specify the full filename, including file extension. For system libraries in Linux you can omit the extension, and it will link to the appropriate library file available in the system library search paths.
 
-To summarize, if the current file is `/path/too/file/foo.odin` 
+To summarize, if the current file is `/path/to/file/foo.odin` 
 ```go
-foreign import foo "foo.a"          // static lib in linux, links to /path/too/file/foo.a
-foreign import foo "foo.so"         // shared lib in linux links to /path/too/executable/foo.so
+foreign import foo "foo.a"          // static lib in linux, links to /path/to/file/foo.a
+foreign import foo "foo.so"         // shared lib in linux links to /path/to/executable/foo.so
 foreign import foo "foo.lib"        // static/import library in windows, links to /path/to/file/foo.lib
 foreign import foo "system:foo"     // system library (static or shared) in linux. Links to /usr/lib/libfoo.a
 foreign import foo "system:foo.lib" // system library (static or import) in windows. Links to foo.lib
@@ -116,7 +116,7 @@ Possible calling conventions are:
 
 ## Types
 
-C types don't map directly to Odin types typically, even if they both have types with the same name! There's a file in the core library ([c.odin](https://github.com/gingerBill/Odin/blob/master/core/c.odin)) that you can import to get some Odin equivalents of some of the basic C types.
+C types don't map directly to Odin types typically, even if they both have types with the same name! There's a file in the core library ([c.odin](https://github.com/odin-lang/Odin/blob/master/core/c/c.odin)) that you can import to get some Odin equivalents of some of the basic C types.
 
 Some types don't fit in this file, though. There are three big ones: strings, structs, and unions.
 
