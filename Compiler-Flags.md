@@ -25,3 +25,4 @@ In addition, there are several hidden compiler flags. Most flags are on the form
 * `-cross-compile`: For cross-compilation.  Currently only working for nakst's [essence](https://github.com/nakst/essence)
 * `-cross-lib-dir`: 
 * `-no-bounds-check`: make `#no_bounds_check` global.
+* `-vet`: log warnings for unused entities and variable shadowing
