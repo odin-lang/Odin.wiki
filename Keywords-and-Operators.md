@@ -36,6 +36,9 @@
 [`type_of`](type_of)
 [`type_info_of`](type_info_of)
 
+[`distinct`](distinct)
+[`opaque`](opaque)
+
 ### Reserved keywords
 `macro`
 `static`
