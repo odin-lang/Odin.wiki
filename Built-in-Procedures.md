@@ -4,9 +4,9 @@ Compiler Defined
 * `size_of`
 * `align_of`
 * `offset_of`
+* `typeid_of`
 * `type_of`
 * `type_info_of`
-* `compiler_assert`
 * `swizzle`
 * `complex`
 * `real`
@@ -21,12 +21,19 @@ Compiler Defined
 * `#location`
 
 Library Defined
+* `init_global_temporary_allocator`
 * `copy`
 * `pop`
+* `unordered_remove`
+* `ordered_remove`
 * `clear`
-    * `clear_dynamic_array`, `clear_map`
+    * `clear_dynamic_array`
+    * `clear_map`
 * `reserve`
-    * `reserve_dynamic_array`, `reserve_map`
+    * `reserve_dynamic_array`
+    * `reserve_map`
+* `resize`
+    * `resize_dynamic_array`
 * `new`
     * `mem.new`
 * `new_clone`
@@ -41,11 +48,25 @@ Library Defined
     * `mem.delete_map`
 * `make`
     * `mem.make_slice`
-    * `mem.make_dynamic_array_len`
     * `mem.make_dynamic_array`
+    * `mem.make_dynamic_array_len`
+    * `mem.make_dynamic_array_len_cap`
     * `mem.make_map`
 * `delete_key`
 * `append`
+    * `append_elem`
+    * `append_elems`
 * `append_string`
+* `incl`
+    * `incl_elem`
+    * `incl_elems`
+    * `incl_bit_set`
+* `excl`
+    * `excl_elem`
+    * `excl_elems`
+    * `excl_bit_set`
+* `card`
 * `assert`
 * `panic`
+* `unimplemented`
+* `unreachable`
