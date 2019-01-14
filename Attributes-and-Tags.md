@@ -24,6 +24,37 @@ foreign kernel32 {
     @(link_name="LoadLibraryA") load_library_a  :: proc(c_str: ^u8) -> Hmodule ---;
 }
 ```
+* **@(deferred_in=\<proc\>)**
+* **@(deferred_out=\<proc\>)**
+* **@(deferred_none=\<proc\>)**  
+These attributes can be attached to a procedure `X` which will be called at the end of the calling scope for `X`s caller.  
+`deferred_in` will receive the same parameters as the called proc. `deferred_out` will receive the result of the called proc. `deferred_none` will receive no parameters.
+```
+baz :: proc() {
+    fmt.println("In baz");
+}
+
+@(deferred_none=baz)
+bar :: proc() {
+    fmt.println("In bar");
+}
+
+foo :: proc() {
+    fmt.println("Entered foo");
+    bar();
+    fmt.println("Leaving foo");
+}
+// Prints:
+// Entered foo
+// In bar
+// Leaving foo
+// In baz
+```
+* **@(thread_local)**  
+Can be applied to a variable at file scope
+```
+@(thread_local) foo: int;
+```
 ## Tags
 * **#packed**   
 This tag can be applied to struct. By doing so, the Odin compiler will omit padding and preserve the order of fields in a struct.
@@ -46,7 +77,7 @@ This tag is used as a function's parameter value. In the following function sign
 ```swift
 alloc :: inline proc(size: int, alignment: int = DEFAULT_ALIGNMENT, loc := #caller_location) -> rawptr
 ```
-`loc` is a variable of type `Source_Code_Location` (see `core/_preload.odin`) that is automatically filled with the location of the line of code calling the function (in this case, the line of code calling `alloc`).
+`loc` is a variable of type `Source_Code_Location` (see `core/runtime/core.odin`) that is automatically filled with the location of the line of code calling the function (in this case, the line of code calling `alloc`).
 * **#type**  
 This tag doesn't serve a functional purpose in the compiler, this is for telling someone reading the code that this procedure without a body is a type and not just missing it's body, example;
 ```
@@ -55,13 +86,6 @@ foo :: #type proc(foo : string);
 bar :: struct {
     gin : foo;
 }
-```
-* **#type_alias**
-This tag can be used to create a type alias of a named type.
-```
-byte  :: #type_alias u8;
-c_int :: #type_alias i32;
-Foo   :: #type_alias Some_Really_Long_Name_For_A_Type;
 ```
 * **#bounds_check**
 * **#no_bounds_check**    
@@ -73,8 +97,45 @@ proc_without_bounds_check :: proc() #no_bounds_check {
     }
 }
 ```
-* **#require_results**
+* **#require_results**  
+Ensures procedure return values are acknowledged.
+```
+foo :: proc() -> bool #require_results {
+    return true;
+}
+
+main :: proc() {
+    foo(); // won't compile
+    _ = foo(); // Ok
+}
+```
+* **#assert**  
+Assert ran at compile time.
+* **#defined**  
+Checks if something is defined. Can be a type, variable, proc, constant
+```
+n: int;
+when #defined(n) { fmt.println("true"); }
+if #defined(int) { fmt.println("true"); }
+when #defined(nonexistant_proc) == false { fmt.println("proc was not defined"); }
+```
 * **#file #line #procedure**
 Return the current file path, line number, or procedure name, respectively. Used like a constant value. `file_name :: #file;`
-* **#c_varags**
+* **#location**  
+Returns a `Source_Code_Location` (see `core/runtime/core.odin`). Can be called with no parameters for current location, or with a parameter for the location of the variable/proc declaration
+```
+foo :: proc() {};
 
+main :: proc() {
+    n: int;
+    fmt.println(#location());
+    fmt.println(#location(foo));
+    fmt.println(#location(n));
+```
+* **#c_varags**  
+Used to interface with vararg functions in foreign procedures.
+```
+foreign foo {
+    bar :: proc(n: int, #c_vararg args: ..any) ---;
+}
+```
