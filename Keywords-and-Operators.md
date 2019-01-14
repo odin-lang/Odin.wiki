@@ -1,4 +1,5 @@
 ## Keywords
+[`package`](package)
 [`import`](import)
 [`export`](export)
 [`foreign`](Binding-to-C)  
@@ -11,22 +12,24 @@
 [`switch`](Switch-Statements)
 [`case`](Switch-Statements)
 [`in`](in)
+[`notin`](notin)
 [`do`](do)
 [`break`](break)
 [`continue`](continue)
 [`fallthrough`](Switch-Statements)  
-[`type`](type)
 [`proc`](proc)
 [`struct`](struct)
 [`union`](union)
 [`enum`](enum)
 [`bit_field`](bit_field)
+[`bit_set`](bit_set)
 [`map`](map)
-[`vector`](vector)
 [`dynamic`](dynamic)  
 [`cast`](cast)
+[`auto_cast`](auto_cast)
 [`transmute`](transmute)  
 [`using`](using)  
+[`static`](static)  
 [`inline`](inline)
 [`no_inline`](no_inline)  
 [`context`](context)  
@@ -34,14 +37,12 @@
 [`align_of`](align_of)
 [`offset_of`](offset_of)
 [`type_of`](type_of)
-[`type_info_of`](type_info_of)
 
 [`distinct`](distinct)
 [`opaque`](opaque)
 
 ### Reserved keywords
 `macro`
-`static`
 `asm`
 `yield`
 `await`
