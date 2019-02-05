@@ -174,8 +174,6 @@ ptr: ^int = new(int);
 slice: []int = make([]int, 16);
 ```
 
-See the relevant section of Effective Go for more details.
-
 ## What is the difference between `free` and `delete`?
 `free` deallocates memory
 ```
