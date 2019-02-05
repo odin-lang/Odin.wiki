@@ -82,7 +82,7 @@ My_Int :: distinct int;
 ```
 
 ## What is the type of `x` in `x := 123;`?
-`123` is an untyped integer literal, if the type has not been specified in the declaration, the default type for the "untyped" type will be chosed. In this case, `x` will be of type `int`.
+`123` is an untyped integer literal, if the type has not been specified in the declaration, the default type for the "untyped" type will be chosen. In this case, `x` will be of type `int`.
 
 | Untyped type | Default Type |
 |--------------|--------------|
