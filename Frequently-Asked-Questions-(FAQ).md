@@ -58,12 +58,12 @@ Explicit overloading has many advantages:
 * Able to refer to the specific procedure if needed
 * Clear which scope the entity name belongs to
 ```
-foo :: proc[
+foo :: proc{
     foo_bar,
     foo_baz,
     foo_baz2,
     another_thing_entirely,
-];
+};
 ```
 
 ## Why does Odin not have operator overloading?
