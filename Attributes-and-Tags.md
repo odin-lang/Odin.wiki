@@ -60,6 +60,32 @@ Can be applied to a variable at file scope
 This tag can be applied to struct. By doing so, the Odin compiler will omit padding and preserve the order of fields in a struct.
 * **#raw_union**    
 This tag can be applied to a struct. Struct's fields will share the same memory space which serves the same functionality as `union`s in C language. Useful when writing bindings especially.
+* **#complete**  
+This tag can be applied to a switch on an `enum` to ensure all `case`s are covered. Notably, it requires all `case`s to be tested individually, default case does not count.
+```c++
+Foo :: enum {
+    A,
+    B,
+    C,
+}
+
+test :: proc() {
+    bar := Foo.A;
+    // Ok
+    #complete switch bar {
+    case Foo.A:
+    case Foo.B:
+    case Foo.C:
+    }
+    
+    // Error
+    #complete switch bar {
+    case Foo.A:
+    case Foo.B:
+    case:
+    }
+}
+```
 * **#align**    
 This tag can be applied to struct. This tag in form `#align N` specifies the struct's alignment to N bytes.
 ```
