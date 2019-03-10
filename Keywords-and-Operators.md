@@ -1,7 +1,6 @@
 ## Keywords
 [`package`](package)
 [`import`](import)
-[`export`](export)
 [`foreign`](Binding-to-C)  
 [`when`](when)
 [`if`](if)
@@ -28,8 +27,7 @@
 [`cast`](cast)
 [`auto_cast`](auto_cast)
 [`transmute`](transmute)  
-[`using`](using)  
-[`static`](static)  
+[`using`](using)   
 [`inline`](inline)
 [`no_inline`](no_inline)  
 [`context`](context)  
