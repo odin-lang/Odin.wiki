@@ -16,6 +16,8 @@ foreign foo {
     testbar :: proc(baz : int) ---; // This now refers to ltb_testbar
 }
 ```
+* **@export** or **@(export=true/false)**
+
 * **@(default_calling_convention = \<string\>)**  
 This attribute can be attached to a `foreign` block to specify the default calling convention for all procedures in the block. Example;
 ```
@@ -50,11 +52,47 @@ foo :: proc() {
 // Leaving foo
 // In baz
 ```
+* **@(static)**  
+Can be applied to a variable to have it keep its' state even when going out of scope.
+Same as a static local variable in C.
+```
+test :: proc() -> int {
+    @static foo := 0;
+    foo += 1;
+    return foo;
+}
+
+main :: proc() {
+    fmt.println(test()); // prints 1
+    fmt.println(test()); // prints 2
+    fmt.println(test()); // prints 3
+}
+```
 * **@(thread_local)**  
 Can be applied to a variable at file scope
 ```
 @(thread_local) foo: int;
 ```
+* **@(private)**  
+Prevents a top level element from being exported with the package. In Odin elements beginning with '_' will not be exported. This attribute allows you to explicitly prevent something from being exported without naming it with an '_'.
+```
+package foo
+
+_this_is_private :: 0;
+this_is_not :: 1;
+@private
+this_is_also_private :: 2;
+```
+* **@(deprecated=\<string\>)**  
+Mark a procedure as deprecated. Running `odin build/run/check` will print out the message for each usage of the deprecated proc.
+```
+@(deprecated="'foo' deprecated, use 'bar' instead")
+foo :: proc() {
+    ...
+}
+```
+* **@builtin**  
+Marks builtin procs in Odin's "core:runtime" package. Cannot be used in user code.
 ## Tags
 * **#packed**   
 This tag can be applied to struct. By doing so, the Odin compiler will omit padding and preserve the order of fields in a struct.
