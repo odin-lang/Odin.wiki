@@ -74,7 +74,7 @@ Can be applied to a variable at file scope
 @(thread_local) foo: int;
 ```
 * **@(private)**  
-Prevents a top level element from being exported with the package. In Odin elements beginning with '_' will not be exported. This attribute allows you to explicitly prevent something from being exported without naming it with an '_'.
+Prevents a top level element from being exported with the package. In Odin elements beginning with '\_' will not be exported. This attribute allows you to explicitly prevent something from being exported without naming it with an '\_'.
 ```
 package foo
 
