@@ -41,9 +41,6 @@
 
 ### Reserved keywords
 `macro`
-`asm`
-`yield`
-`await`
 
 ## Operators
 `=` `!`
