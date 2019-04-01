@@ -40,7 +40,7 @@
 [`opaque`](opaque)
 
 ### Reserved keywords
-`macro`
+`macro` `const`
 
 ## Operators
 `=` `!`
