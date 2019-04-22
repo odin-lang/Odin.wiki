@@ -196,6 +196,13 @@ main :: proc() {
     fmt.println(#location(foo));
     fmt.println(#location(n));
 ```
+* **#load**  
+Returns a `[]u8` of file contents
+```
+foo := #load(#file);
+bar := #load("path/to/file");
+fmt.println(string(foo));
+```
 * **#c_varags**  
 Used to interface with vararg functions in foreign procedures.
 ```
