@@ -91,14 +91,29 @@ foo :: proc() {
     ...
 }
 ```
-* **@builtin**  
+* **@(builtin)**  
 Marks builtin procs in Odin's "core:runtime" package. Cannot be used in user code.
 
-## Tags
+## Directives
+
+### Record Memory Layout
 * **#packed**   
 This tag can be applied to struct. By doing so, the Odin compiler will omit padding and preserve the order of fields in a struct.
 * **#raw_union**    
 This tag can be applied to a struct. Struct's fields will share the same memory space which serves the same functionality as `union`s in C language. Useful when writing bindings especially.
+* **#align**    
+This tag can be applied to a struct or union. This tag in form `#align N` specifies the struct's alignment to N bytes.
+```
+Foo :: struct #align 4 { 
+    b: bool,
+}
+Bar :: union #align 4 {
+    i32,
+    u8,
+}
+```
+
+### Control Statements
 * **#complete**  
 This tag can be applied to a switch on an `enum` to ensure all `case`s are covered. Notably, it requires all `case`s to be tested individually, default case does not count.
 ```c++
@@ -125,13 +140,8 @@ test :: proc() {
     }
 }
 ```
-* **#align**    
-This tag can be applied to struct. This tag in form `#align N` specifies the struct's alignment to N bytes.
-```
-Foo :: struct #align 4 { 
-    b: bool,
-}
-```
+
+### Procedure Parameters
 * **#no_alias**
 This tag can be applied to a procedure parameter that is a pointer. This is a hint to the compiler that this parameter will not alias other parameters. This is equivalent to C's `__restrict`.
 ```erlang
@@ -143,8 +153,29 @@ This tag is used as a function's parameter value. In the following function sign
 alloc :: inline proc(size: int, alignment: int = DEFAULT_ALIGNMENT, loc := #caller_location) -> rawptr
 ```
 `loc` is a variable of type `Source_Code_Location` (see `core/runtime/core.odin`) that is automatically filled with the location of the line of code calling the function (in this case, the line of code calling `alloc`).
+* **#c_varags**  
+Used to interface with vararg functions in foreign procedures.
+```
+foreign foo {
+    bar :: proc(n: int, #c_vararg args: ..any) ---;
+}
+```
+* **#require_results**  
+Ensures procedure return values are acknowledged.
+```
+foo :: proc() -> bool #require_results {
+    return true;
+}
+
+main :: proc() {
+    foo(); // won't compile
+    _ = foo(); // Ok
+}
+```
+
+### Expressions
 * **#type**  
-This tag doesn't serve a functional purpose in the compiler, this is for telling someone reading the code that this procedure without a body is a type and not just missing it's body, example;
+This tag doesn't serve a functional purpose in the compiler, this is for telling someone reading the code that the expression is a type. The main case is for showing that a procedure signature without a body is a type and not just missing its body, for example:
 ```
 foo :: #type proc(foo : string);
 
@@ -162,18 +193,8 @@ proc_without_bounds_check :: proc() #no_bounds_check {
     }
 }
 ```
-* **#require_results**  
-Ensures procedure return values are acknowledged.
-```
-foo :: proc() -> bool #require_results {
-    return true;
-}
 
-main :: proc() {
-    foo(); // won't compile
-    _ = foo(); // Ok
-}
-```
+### Built-in Procedures
 * **#assert**  
 Assert ran at compile time.
 * **#defined**  
@@ -203,11 +224,4 @@ Returns a `[]u8` of file contents at compile time
 foo := #load("path/to/file");
 bar := #load(#file);
 fmt.println(string(foo));
-```
-* **#c_varags**  
-Used to interface with vararg functions in foreign procedures.
-```
-foreign foo {
-    bar :: proc(n: int, #c_vararg args: ..any) ---;
-}
 ```
