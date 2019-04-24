@@ -93,6 +93,7 @@ foo :: proc() {
 ```
 * **@builtin**  
 Marks builtin procs in Odin's "core:runtime" package. Cannot be used in user code.
+
 ## Tags
 * **#packed**   
 This tag can be applied to struct. By doing so, the Odin compiler will omit padding and preserve the order of fields in a struct.
@@ -176,17 +177,17 @@ main :: proc() {
 * **#assert**  
 Assert ran at compile time.
 * **#defined**  
-Checks if something is defined. Can be a type, variable, proc, constant
+Checks if an identifier is defined.
 ```
 n: int;
 when #defined(n) { fmt.println("true"); }
 if #defined(int) { fmt.println("true"); }
-when #defined(nonexistant_proc) == false { fmt.println("proc was not defined"); }
+when #defined(nonexistent_proc) == false { fmt.println("proc was not defined"); }
 ```
 * **#file #line #procedure**
 Return the current file path, line number, or procedure name, respectively. Used like a constant value. `file_name :: #file;`
 * **#location**  
-Returns a `Source_Code_Location` (see `core/runtime/core.odin`). Can be called with no parameters for current location, or with a parameter for the location of the variable/proc declaration
+Returns a `runtime.Source_Code_Location` (see `core/runtime/core.odin`). Can be called with no parameters for current location, or with a parameter for the location of the variable/proc declaration
 ```
 foo :: proc() {};
 
@@ -197,10 +198,10 @@ main :: proc() {
     fmt.println(#location(n));
 ```
 * **#load**  
-Returns a `[]u8` of file contents
+Returns a `[]u8` of file contents at compile time
 ```
-foo := #load(#file);
-bar := #load("path/to/file");
+foo := #load("path/to/file");
+bar := #load(#file);
 fmt.println(string(foo));
 ```
 * **#c_varags**  
