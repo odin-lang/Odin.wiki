@@ -112,6 +112,22 @@ Bar :: union #align 4 {
     u8,
 }
 ```
+* **#no_nil**  
+This tag can be applied to a union to not allow nil values.
+```c++
+A :: union {int, bool};
+B :: union #no_nil {int, bool};
+```
+```
+Possible states of A:
+{} // nil
+{int}
+{bool}
+
+Possible states of B:
+{int} // default state
+{bool}
+```
 
 ### Control Statements
 * **#complete**  
