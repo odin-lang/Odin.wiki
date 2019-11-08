@@ -21,7 +21,7 @@ In addition, there are several hidden compiler flags. Most flags are on the form
 * `-keep-temp-files`: Do not delete temporary files after compilation. Namely `.ll`, `.bc` and object files.
 * `-collection=COLLECTION_NAME=PATH_TO_COLLECTION`: Specifies collection directories. Can be specified multiple times. 
 * `-build-mode=MODE`: Specifies build mode. Can be `dll` or `exe`. `dll` will produce a shared object file in linux.
-* `-debug`: Compile in debug mode. Windows only at the moment most likely. Produces a `.pdb` file, or equivalent.
+* `-debug`: Compile in debug mode. Windows has better support than Linux at the moment, but neverless, does work _somewhat_ on Linux. Produces a `.pdb` file on Windows.
 * `-target=TARGET`: For cross-compilation, where TARGET is of the form `platform_arch`.  Currently only working for nakst's [essence](https://github.com/nakst/essence)
 * `-cross-lib-dir`: 
 * `-no-bounds-check`: globally disable bounds checks.
