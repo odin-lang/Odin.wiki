@@ -13,7 +13,7 @@ As of right now, `docs` is disabled and reserved for generating docs in the futu
 
 In addition, there are several hidden compiler flags. Most flags are on the form `-foo=bar`.
 
-* `-out=OUTPUT_FILE_NAME`: Explicitly specify the output file path. 
+* `-out=OUTPUT_FILE_NAME`: Explicitly specify the output file name in the current directory. 
 * `-resource`: Specify a resource (.rc) file (Windows)
 * `-opt=LEVEL`: Specify the optimization level. Valid numbers are 0 through 3. 
 * `-show-timings`: Print detailed timings after the compilation stage.  
