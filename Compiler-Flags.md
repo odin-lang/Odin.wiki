@@ -22,7 +22,7 @@ In addition, there are several hidden compiler flags. Most flags are on the form
 * `-collection`: Specifies collection directories. Can be specified multiple times. In the form `-collection=foo=/path/to/foo`.
 * `-build-mode`: Specifies build mode. Can be `dll` or `exe`. `dll` will produce a shared object file in linux.
 * `-debug`: Compile in debug mode. Windows only at the moment most likely. Produces a `.pdb` file, or equivalent.
-* `-cross-compile`: For cross-compilation.  Currently only working for nakst's [essence](https://github.com/nakst/essence)
+* `-target`: For cross-compilation.  Currently only working for nakst's [essence](https://github.com/nakst/essence)
 * `-cross-lib-dir`: 
 * `-no-bounds-check`: make `#no_bounds_check` global.
 * `-vet`: Log warnings for unused entities and variable shadowing
