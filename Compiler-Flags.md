@@ -24,7 +24,7 @@ In addition, there are several hidden compiler flags. Most flags are on the form
 * `-debug`: Compile in debug mode. Windows only at the moment most likely. Produces a `.pdb` file, or equivalent.
 * `-target=TARGET`: For cross-compilation, where TARGET is of the form `platform_arch`.  Currently only working for nakst's [essence](https://github.com/nakst/essence)
 * `-cross-lib-dir`: 
-* `-no-bounds-check`: make `#no_bounds_check` global.
+* `-no-bounds-check`: globally disable bounds checks.
 * `-vet`: Log warnings for unused entities and variable shadowing
 * `-lld`: Use `bin/lld-link.exe` to link instead of `msvc-link.exe` (Requires the Windows SDK for system libs in the LIB env variable.)
 * `-no-crt`: Do not link to the CRT. (Warning: Static linked libraries that rely on the CRT will become unusable)  
