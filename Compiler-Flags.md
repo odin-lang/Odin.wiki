@@ -13,16 +13,16 @@ As of right now, `docs` is disabled and reserved for generating docs in the futu
 
 In addition, there are several hidden compiler flags. Most flags are on the form `-foo=bar`.
 
-* `-out`: Explicitly specify the output file path. 
+* `-out=OUTPUT_FILE_NAME`: Explicitly specify the output file path. 
 * `-resource`: Specify a resource (.rc) file (Windows)
-* `-opt`: Specify the optimization level. Valid numbers are 0 through 3. 
+* `-opt=LEVEL`: Specify the optimization level. Valid numbers are 0 through 3. 
 * `-show-timings`: Print detailed timings after the compilation stage.  
-* `-thread-count`: Specify number of threads available.
+* `-thread-count=COUNT`: Specify number of threads available.
 * `-keep-temp-files`: Do not delete temporary files after compilation. Namely `.ll`, `.bc` and object files.
-* `-collection`: Specifies collection directories. Can be specified multiple times. In the form `-collection=foo=/path/to/foo`.
-* `-build-mode`: Specifies build mode. Can be `dll` or `exe`. `dll` will produce a shared object file in linux.
+* `-collection=COLLECTION_NAME=PATH_TO_COLLECTION`: Specifies collection directories. Can be specified multiple times. 
+* `-build-mode=MODE`: Specifies build mode. Can be `dll` or `exe`. `dll` will produce a shared object file in linux.
 * `-debug`: Compile in debug mode. Windows only at the moment most likely. Produces a `.pdb` file, or equivalent.
-* `-target`: For cross-compilation.  Currently only working for nakst's [essence](https://github.com/nakst/essence)
+* `-target=TARGET`: For cross-compilation, where TARGET is of the form `platform_arch`.  Currently only working for nakst's [essence](https://github.com/nakst/essence)
 * `-cross-lib-dir`: 
 * `-no-bounds-check`: make `#no_bounds_check` global.
 * `-vet`: Log warnings for unused entities and variable shadowing
