@@ -116,20 +116,35 @@ Possible calling conventions are:
 
 ## Types
 
-C types don't map directly to Odin types typically, even if they both have types with the same name! There's a file in the core library ([c.odin](https://github.com/odin-lang/Odin/blob/master/core/c/c.odin)) that you can import to get some Odin equivalents of some of the basic C types.
+C types don't map directly to Odin types typically, even if they both have types with the same name!  
+There's a package in the core library ([`core:c`](https://github.com/odin-lang/Odin/blob/master/core/c/c.odin)) that you can import to get some Odin equivalents of some of the basic C types.
 
 Some types don't fit in this file, though. There are three big ones: strings, structs, and unions.
 
 #### Strings
 
-C strings are pointers to chars that act as null-terminated arrays. The Odin equivalent to this is `^byte`, which would be a pointer of unsigned 8-bit integers. To work with C strings in Odin, it's highly recommended that you convert them to an Odin string, which is a slice that has a pointer and a length.
+C strings are pointers to the first byte in an array of bytes, who's last byte is zero, or NUL. (a.k.a "the null terminator.)  
+The Odin equivalent to this is `cstring`, which is just a `^u8`.
 
-The easiest way to do this is to import `core:strings.odin`, and then use the `strings.to_odin_string(my_c_string)` function to get an Odin string without any allocations. Then, to go back to a C string, you can use `strings.new_c_string(my_odin_string)` to get a `^byte` again. Note that this *does* reallocate the string, so it must be freed after use.
+To work with C strings in Odin, it's highly recommended that you use this type, and, as required, convert them to `string` with a cast: `string(my_cstring)` or `cast(string) my_cstring`, which creates a string that just points to the `cstring`'s data. No allocation or copy is performed.  
+Despite being just a cast, this takes `O(N)` time as it will scan the memory, looking for the null terminator, in order to determine the length of the string, since Odin strings keep track of the length.
+
+To go the other way, you may import `core:strings` and use `strings.clone_to_cstring(my_cstring)`, which makes a copy of the underlying string, and puts a null terminator on the end.
+The returned `cstring` is allocated and so therefore should be freed once you no longer need it.
+
+Rather than a dynamic allocation, you might alternatively want to use `strings.clone_to_cstring(my_cstring, context.temp_allocator)` to use temporary storage instead.
 
 #### Structs
 
-Odin's structs are rearranged and packed in a different way than C compilers. In order to make an Odin struct that's compatible with C ABIs, you must add the `#ordered` flag to the struct. See [this](https://github.com/gingerBill/Odin/wiki/Attributes-and-Tags#tags) section of the [Attributes and Tags page](https://github.com/gingerBill/Odin/wiki/Attributes-and-Tags) for more information.
+Odin structs with fields that are the same size as their C equivalents, (see [`core:c`](https://github.com/odin-lang/Odin/blob/master/core/c/c.odin)) Odin structs have the same layout as the equivalent C struct.
+
+Packed structs in Odin work the same as C, with the `#packed` tag: `S :: struct #packed { x: i64, y: u8 }` [1]
 
 #### Unions
 
-Unions in Odin are tagged with the `Type_Info` of whatever type is being used in the union. To get a C-style union, use a struct with the `#raw_union` tag. See [this](https://github.com/gingerBill/Odin/wiki/Attributes-and-Tags#tags) section of the [Attributes and Tags page](https://github.com/gingerBill/Odin/wiki/Attributes-and-Tags) for more information. 
+Unions in Odin do not have a compatible data layout to their equivalent C union.  
+You may still declare such a union however by using a struct with the `#raw_union` tag. [1]
+
+-----
+
+[1] See [this](https://github.com/gingerBill/Odin/wiki/Attributes-and-Tags#tags) section of the [Attributes and Tags page](https://github.com/gingerBill/Odin/wiki/Attributes-and-Tags) for more information.
