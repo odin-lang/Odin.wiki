@@ -25,7 +25,7 @@ lib -nologo foo.obj -out:foo.lib
 ```
 And finally, to use it in Odin, you could do: 
 ```nim
-import "core:fmt.odin"
+import "core:fmt"
 
 when ODIN_OS=="windows" do foreign import foo "foo.lib";
 when ODIN_OS=="linux" do foreign import foo "foo.a";
