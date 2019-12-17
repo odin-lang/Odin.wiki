@@ -20,6 +20,7 @@ In addition, there are several hidden compiler flags. Most flags are on the form
 * `-thread-count=COUNT`: Specify number of threads available.
 * `-keep-temp-files`: Do not delete temporary files after compilation. Namely `.ll`, `.bc` and object files.
 * `-collection:COLLECTION_NAME=PATH_TO_COLLECTION`: Specifies collection directories. Can be specified multiple times. Can be imported with `import "COLLECTION_NAME"`.
+* `-define:NAME=VALUE`: Defines a compile-time constant (like `NAME :: VALUE` in your code) which can be used with `when` statements. You can use `#defined(NAME)` as the condition to check if it was passed, or declared by source code.
 * `-build-mode=MODE`: Specifies build mode. Can be `dll` or `exe`. `dll` will produce a shared object file in linux.
 * `-debug`: Compile in debug mode. Windows has better support than Linux at the moment, but neverless, does work _somewhat_ on Linux. Produces a `.pdb` file on Windows.
 * `-target=TARGET`: For cross-compilation, where TARGET is of the form `platform_arch`.  Currently only working for nakst's [essence](https://github.com/nakst/essence)
