@@ -169,7 +169,7 @@ This tag is used as a function's parameter value. In the following function sign
 alloc :: inline proc(size: int, alignment: int = DEFAULT_ALIGNMENT, loc := #caller_location) -> rawptr
 ```
 `loc` is a variable of type `Source_Code_Location` (see `core/runtime/core.odin`) that is automatically filled with the location of the line of code calling the function (in this case, the line of code calling `alloc`).
-* **#c_varags**  
+* **#c_varag**  
 Used to interface with vararg functions in foreign procedures.
 ```
 foreign foo {
