@@ -41,6 +41,8 @@ Unicode identifiers | (Unknown)
 Zero is initialized | Default struct fields
 Built-in complex and quaternion types | (User-level type)
 `ptr: ^int; i := ptr^; x := &i;` | `ptr: *int; i := <<ptr; x:= *i;` 
+`proc(T) -> U` | `(T) -> U`
+`proc(a, b: int, c: string)` | `(a: int, b: int, c: string)`
 &mdash; | Arbitrary Compile Time Execution
 &mdash; | Compile Time AST modification
 &mdash; | Hygenic Macros
