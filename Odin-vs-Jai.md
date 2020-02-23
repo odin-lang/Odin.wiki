@@ -2,7 +2,7 @@
 
 Time of writing: February 2020 
 
-Similarities:
+### Similarities:
 
 * [Named-Focused Declaration Syntax](https://www.gingerbill.org/article/2018/03/12/on-the-aesthetics-of-the-syntax-of-declarations/)
 * [`using` statement](https://odin-lang.org/docs/overview/#using-statement)
@@ -13,7 +13,7 @@ Similarities:
 * `when` (Odin) statement / `#if` (Jai) statement
 * [Default procedure parameter values](https://odin-lang.org/docs/overview/#default-values)
 
-Differences:
+### Differences:
 
 Odin | Jai
 -----|------
