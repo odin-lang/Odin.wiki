@@ -9,9 +9,10 @@ Time of writing: February 2020
 * [`defer` statement](https://odin-lang.org/docs/overview/#defer-statement)
 * [Parametric Polymorphic name syntax with `$`](https://odin-lang.org/docs/overview/#parametric-polymorphism)
 * [Implicit `context` System](https://odin-lang.org/docs/overview/#implicit-context-system)
-* `any` (Odin) statement / `Any` (Jai) type
-* `when` (Odin) statement / `#if` (Jai) statement
+* [`any`](https://odin-lang.org/docs/overview/#any-type) (Odin) type / `Any` (Jai) type
+* [`when`](https://odin-lang.org/docs/overview/#when-statement) (Odin) statement / `#if` (Jai) statement
 * [Default procedure parameter values](https://odin-lang.org/docs/overview/#default-values)
+* [Named procedure results](https://odin-lang.org/docs/overview/#named-results)
 
 ### Differences:
 
@@ -19,15 +20,16 @@ Odin | Jai
 -----|------
 &mdash; | Arbitrary Compile Time Execution
 &mdash; | Compile Time AST modification
-Publicly Available | Private Beta Only
-Strong Typed with virtually no implicit conversions | Many implicit conversions similar to C++
-Modula/Go style directory-based package system | File-based library system
+Publicly Available | Private Beta Only (Currently)
+[Strong Typed with virtually no implicit conversions](https://odin-lang.org/docs/overview/#type-conversion) | Many implicit conversions similar to C++
+[Modula/Go style directory-based package system](https://odin-lang.org/docs/overview/#packages) | File-based library system
 [Discriminated `union` type](https://odin-lang.org/docs/overview/#unions) | &mdash;
 [`bit_set`](https://odin-lang.org/docs/overview/#bit-sets) | &mdash;
 [`bit_field` type](https://odin-lang.org/docs/overview/#bit-fields) | &mdash;
 `cstring` | `*u8` (not equivalent)
 [`distinct` type](https://odin-lang.org/docs/overview/#distinct-types) declarations | &mdash;
-Slicing notation with like Python/Go `[lo:hi]` | &mdash;
+Built-in [`map` type](https://odin-lang.org/docs/overview/#maps) | (User-level type)
+[Slicing notation](https://odin-lang.org/docs/overview/#slices) like Python/Go `[lo:hi]` | &mdash;
 [`where` clauses](https://odin-lang.org/docs/overview/#where-clauses) for procedure and record types | &mdash;
 [`switch` statements](https://odin-lang.org/docs/overview/#switch-statement) which allow for multiple cases, ranges, and `any`/`union` types | `if cond=={ case x:`
 Explicit parameter declaration with `for val, idx in array{}` | Implicit parameter declaration with `for array { val, idx := it, it_index; }`
