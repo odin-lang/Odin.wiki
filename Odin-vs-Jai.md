@@ -49,7 +49,7 @@ Built-in complex and quaternion types | (User-level type)
 [Iterators through procedures](https://github.com/odin-lang/Odin/blob/15f5c8537942e85d25819c7799991fab73b2564a/examples/demo/demo.odin#L1699) | Iterators through macros
 [Ranged Fields for array compounds literals](https://github.com/odin-lang/Odin/blob/15f5c8537942e85d25819c7799991fab73b2564a/examples/demo/demo.odin#L1641) | &mdash;
 [Implicit Selector Expressions](https://github.com/odin-lang/Odin/blob/15f5c8537942e85d25819c7799991fab73b2564a/examples/demo/demo.odin#L1235) `.A`
-[`#partial` switch`](https://github.com/odin-lang/Odin/blob/15f5c8537942e85d25819c7799991fab73b2564a/examples/demo/demo.odin#L1265) | (Unknown)
+[`#partial switch`](https://github.com/odin-lang/Odin/blob/15f5c8537942e85d25819c7799991fab73b2564a/examples/demo/demo.odin#L1265) | (Unknown)
 &mdash; | Arbitrary Compile Time Execution
 &mdash; | Compile Time AST modification
 &mdash; | Hygenic Macros
