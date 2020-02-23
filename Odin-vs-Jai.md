@@ -5,7 +5,7 @@ Time of writing: February 2020
 
 Similarities:
 
-* Named-Focused Declaration Syntax
+* [Named-Focused Declaration Syntax](https://www.gingerbill.org/article/2018/03/12/on-the-aesthetics-of-the-syntax-of-declarations/)
 * `using` statement
 * `defer` statement
 * Parametric Polymorphic name syntax with `$`
