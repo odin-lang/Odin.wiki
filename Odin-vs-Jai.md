@@ -43,6 +43,12 @@ Built-in complex and quaternion types | (User-level type)
 `ptr: ^int; i := ptr^; x := &i;` | `ptr: *int; i := <<ptr; x:= *i;` 
 `proc(T) -> U` | `(T) -> U`
 `proc(a, b: int, c: string)` | `(a: int, b: int, c: string)`
+[`#soa` arrays](https://github.com/odin-lang/Odin/blob/15f5c8537942e85d25819c7799991fab73b2564a/examples/demo/demo.odin#L1745) | (User-level type through metaprogramming and operator overloading)
+[Enumerated arrays](https://github.com/odin-lang/Odin/blob/15f5c8537942e85d25819c7799991fab73b2564a/examples/demo/demo.odin#L1878) | &mdash;
+[Iterators through procedures](https://github.com/odin-lang/Odin/blob/15f5c8537942e85d25819c7799991fab73b2564a/examples/demo/demo.odin#L1699) | Iterators through macros
+[Ranged Fields for array compounds literals](https://github.com/odin-lang/Odin/blob/15f5c8537942e85d25819c7799991fab73b2564a/examples/demo/demo.odin#L1641) | &mdash;
+[Implicit Selector Expressions](https://github.com/odin-lang/Odin/blob/15f5c8537942e85d25819c7799991fab73b2564a/examples/demo/demo.odin#L1235) `.A`
+[`#partial` switch`](https://github.com/odin-lang/Odin/blob/15f5c8537942e85d25819c7799991fab73b2564a/examples/demo/demo.odin#L1265) | (Unknown)
 &mdash; | Arbitrary Compile Time Execution
 &mdash; | Compile Time AST modification
 &mdash; | Hygenic Macros
