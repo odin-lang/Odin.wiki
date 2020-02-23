@@ -11,6 +11,7 @@ Time of writing: February 2020
 * [Implicit `context` System](https://odin-lang.org/docs/overview/#implicit-context-system)
 * [`any`](https://odin-lang.org/docs/overview/#any-type) (Odin) type / `Any` (Jai) type
 * [`when`](https://odin-lang.org/docs/overview/#when-statement) (Odin) statement / `#if` (Jai) statement
+` [`typeid`](https://odin-lang.org/docs/overview/#typeid-type) type (Odin) | `Type` type (Jai)
 * [Default procedure parameter values](https://odin-lang.org/docs/overview/#default-values)
 * [Named procedure results](https://odin-lang.org/docs/overview/#named-results)
 
