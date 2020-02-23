@@ -34,7 +34,7 @@ Built-in [`map` type](https://odin-lang.org/docs/overview/#maps) | (User-level t
 [`where` clauses](https://odin-lang.org/docs/overview/#where-clauses) for procedure and record types | &mdash;
 [`switch` statements](https://odin-lang.org/docs/overview/#switch-statement) which allow for multiple cases, ranges, and `any`/`union` types | `if cond=={ case x:`
 Explicit parameter declaration with `for val, idx in array{}` | Implicit parameter declaration with `for array { val, idx := it, it_index; }`
-Extensive constant system which "just works" | Basic constant system
+Extensive constant system which "just works" reducing the need for implicit conversions | Basic constant system
 `rune` type for Unicode Codepoints | `s32` (signed 32-bit integer) 
 Unicode identifiers | (Unknown)
 [Array programming](https://en.wikipedia.org/wiki/Array_programming) | Available explicitly through operator overloading
