@@ -18,8 +18,6 @@ Time of writing: February 2020
 
 Odin | Jai
 -----|------
-&mdash; | Arbitrary Compile Time Execution
-&mdash; | Compile Time AST modification
 Publicly Available | Private Beta Only (Currently)
 [Strong Typed with virtually no implicit conversions](https://odin-lang.org/docs/overview/#type-conversion) | Many implicit conversions similar to C++
 Pascal-family Type System | C-family Type System
@@ -27,7 +25,7 @@ Pascal-family Type System | C-family Type System
 [Discriminated `union` type](https://odin-lang.org/docs/overview/#unions) | &mdash;
 [`bit_set`](https://odin-lang.org/docs/overview/#bit-sets) | &mdash;
 [`bit_field` type](https://odin-lang.org/docs/overview/#bit-fields) | &mdash;
-`cstring` | `*u8` (not equivalent)
+[`cstring`](https://odin-lang.org/docs/overview/#cstring-type) | `*u8` (not equivalent)
 [`distinct` type](https://odin-lang.org/docs/overview/#distinct-types) declarations | &mdash;
 Built-in [`map` type](https://odin-lang.org/docs/overview/#maps) | (User-level type)
 [Slicing notation](https://odin-lang.org/docs/overview/#slices) like Python/Go `[lo:hi]` | &mdash;
@@ -39,6 +37,10 @@ Extensive constant system which "just works" reducing the need for implicit conv
 Unicode identifiers | (Unknown)
 [Array programming](https://en.wikipedia.org/wiki/Array_programming) | Available explicitly through operator overloading
 &mdash; | Operator overloading
-[Explicit procedure overloading](Explicit procedure overloading) | Implicit procedure overloading
+[Explicit procedure overloading](https://odin-lang.org/docs/overview/#explicit-procedure-overloading) | Implicit procedure overloading
 Zero is initialized | Default struct fields
 Built-in complex and quaternion types | (User-level type)
+`ptr: ^int; i := ptr^; x := &i;` | `ptr: *int; i := <<ptr; x:= *i;` 
+&mdash; | Arbitrary Compile Time Execution
+&mdash; | Compile Time AST modification
+&mdash; | Hygenic Macros
