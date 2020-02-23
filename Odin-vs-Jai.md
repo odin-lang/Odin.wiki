@@ -22,6 +22,7 @@ Odin | Jai
 &mdash; | Compile Time AST modification
 Publicly Available | Private Beta Only (Currently)
 [Strong Typed with virtually no implicit conversions](https://odin-lang.org/docs/overview/#type-conversion) | Many implicit conversions similar to C++
+Pascal-family Type System | C-family Type System
 [Modula/Go style directory-based package system](https://odin-lang.org/docs/overview/#packages) | File-based library system
 [Discriminated `union` type](https://odin-lang.org/docs/overview/#unions) | &mdash;
 [`bit_set`](https://odin-lang.org/docs/overview/#bit-sets) | &mdash;
