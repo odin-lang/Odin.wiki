@@ -41,6 +41,7 @@ Unicode identifiers | (Unknown)
 [Explicit procedure overloading](https://odin-lang.org/docs/overview/#explicit-procedure-overloading) | Implicit procedure overloading
 Zero is initialized | Default struct fields
 Built-in complex and quaternion types | (User-level type)
+`rawptr` | `*void`
 `ptr: ^int; i := ptr^; x := &i;` | `ptr: *int; i := <<ptr; x:= *i;` 
 `proc(T) -> U` | `(T) -> U`
 `proc(a, b: int, c: string)` | `(a: int, b: int, c: string)`
