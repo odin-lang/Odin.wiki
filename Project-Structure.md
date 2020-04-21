@@ -7,7 +7,7 @@ For larger projects, you can have this structure:
 project/
   src/
     stuff.odin
-    main.odin # has entry point
+    main.odin # has your `main` procedure
 ```
 
 You can then build with:
