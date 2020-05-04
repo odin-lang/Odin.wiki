@@ -21,6 +21,7 @@ Time of writing: February 2020
 
 Odin | Jai
 -----|------
+Publicly Available | Private Beta Only (Currently)
 &mdash; | [Arbitrary Compile Time Execution](https://youtu.be/UTqZNujQOlA?t=2821)
 &mdash; | Compile Time AST modification (Outdated video: https://www.youtube.com/watch?v=59lKAlb6cRg)
 [Strong Typed with virtually no implicit conversions](https://odin-lang.org/docs/overview/#type-conversion) | Many implicit conversions similar to C++
