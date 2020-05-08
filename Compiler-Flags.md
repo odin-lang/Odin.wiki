@@ -30,3 +30,4 @@ In addition, there are several hidden compiler flags. Most flags are on the form
 * `-vet`: Log warnings for unused entities and variable shadowing
 * `-lld`: Use `bin/lld-link.exe` to link instead of `msvc-link.exe` (Requires the Windows SDK for system libs in the LIB env variable.)
 * `-no-crt`: Do not link to the CRT. (Warning: Static linked libraries that rely on the CRT will become unusable)  
+* `-subsystem=SUBSYSTEM`: Pick the subsystem used for the application. Can be `console` or `windows`. (Windows)
