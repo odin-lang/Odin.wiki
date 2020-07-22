@@ -12,4 +12,5 @@ General goals:
     * Windows: 386
     * FreeBSD: 386, amd64
     * Linux: 386, arm, arm64, ppc64le, s390x,
+    * Darwin: arm, arm64
 
