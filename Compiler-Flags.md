@@ -21,7 +21,7 @@ In addition, there are several hidden compiler flags. Most flags are on the form
 * `-keep-temp-files`: Do not delete temporary files after compilation. Namely `.ll`, `.bc` and object files.
 * `-collection:COLLECTION_NAME=PATH_TO_COLLECTION`: Specifies collection directories. Can be specified multiple times. Can be imported with `import "COLLECTION_NAME"`.
 * `-define:NAME=VALUE`: Defines a compile-time constant, as if by `::`, which can be used like a normal constant can, such as with `when` statements.
-  You can use `#defined(NAME)` as the condition to check if it was passed, or declared by source code.
+  You can use `#config(NAME, default_value)` as the condition to check if it was passed, or declared by source code.
 * `-build-mode:MODE`: Specifies build mode. Can be `dll` or `exe`. `dll` will produce a shared object file in linux.
 * `-debug`: Compile in debug mode. Windows has better support than Linux at the moment, but neverless, does work _somewhat_ on Linux. Produces a `.pdb` file on Windows.
 * `-target:TARGET`: For cross-compilation, where TARGET is of the form `platform_arch`.
