@@ -93,9 +93,9 @@ Useful if you want to indicate that the `u8` is being used as data instead of a 
 ### `quaternion256`
 
 ### `int`
-Distinct alias for `i64`.
+Word-sized signed integer.
 ### `uint`
-Distinct alias for `u64`.
+Word-sized unsigned integer.
 ### `uintptr`
 ### `rawptr`
 Pointer to memory address. Same function as `void *` in c. Prefer `^T` where possible in odin.
