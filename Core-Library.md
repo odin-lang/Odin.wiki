@@ -42,7 +42,7 @@ A boolean indicating whether debug information was requested on the command line
 ### `byte`
 Alias for [`u8`](#u8).
 
-Useful if you want to indicate the the `u8` is being used as data instead of a number.
+Useful if you want to indicate that the `u8` is being used as data instead of a number.
 
 ## Boolean
 ### `bool`
