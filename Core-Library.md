@@ -36,6 +36,7 @@ The endianness of the target system. `"little"` or `"big"`.
 ### `ODIN_VERSION` 
 ### `ODIN_ROOT`   
 ### `ODIN_DEBUG`
+A boolean indicating whether debug information was requested on the command line. (`-debug` was passed.)
 
 ## Types
 ### `byte`
