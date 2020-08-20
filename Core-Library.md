@@ -75,6 +75,8 @@ Current compiler platform os. `windows` `darwin` (MacOS) `linux`
 
 ### `rawptr`
 Pointer to memory address. Same function as `void *` in c. Prefer `^T` where possible in odin.
+
+Any other pointer type will implicitly cast to 'rawptr'
 ### `string`
 ### `cstring`
 C style string with null terminator `\0`
