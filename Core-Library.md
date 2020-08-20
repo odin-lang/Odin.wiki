@@ -28,9 +28,10 @@ Index
 Core Odin procs that are available to use without any imports.
 ## Platform constants
 ### `ODIN_OS`
-Current compiler platform os. `windows` `darwin` (MacOS) `linux`    
+Current compiler platform os. `"windows"` `"darwin"` (MacOS) `"linux"`    
 ### `ODIN_ARCH`    
-### `ODIN_ENDIAN`  
+### `ODIN_ENDIAN`
+The endianness of the target system. `"little"` or `"big"`.
 ### `ODIN_VENDOR`  
 ### `ODIN_VERSION` 
 ### `ODIN_ROOT`   
@@ -41,7 +42,7 @@ Current compiler platform os. `windows` `darwin` (MacOS) `linux`
 ## Boolean
 ### `bool`
 ### `b8`
-### `b16
+### `b16`
 ### `b32`
 ### `b64`
 ## Integer
