@@ -95,8 +95,12 @@ C style string with null terminator `\0`
 ### `u16le`
 ### `i32le`
 ### `u32le`
+### `f32le`
+### `f32be`
 ### `i64le`
 ### `u64le`
+### `f64le`
+### `f64be`
 ### `i128le`
 ### `u128le`
 
