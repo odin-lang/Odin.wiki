@@ -94,8 +94,12 @@ Useful if you want to indicate that the `u8` is being used as data instead of a 
 
 ### `int`
 Word-sized signed integer.
+
+Not to be confused with C's [`int`](#int-1).
 ### `uint`
 Word-sized unsigned integer.
+
+Not to be confused with C's [`unsigned int`](#uint-1).
 ### `uintptr`
 ### `rawptr`
 Pointer to memory address. Same function as `void *` in c. Prefer `^T` where possible in odin.
