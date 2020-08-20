@@ -7,7 +7,7 @@ Make a file called `foo.c` containing the following:
 foo.c:
 ```cpp
 int foo_add_int(int a, int b) {
-    return a + b;
+    return a + b;``
 }
 
 int foo_add_double(double a, double b) {
