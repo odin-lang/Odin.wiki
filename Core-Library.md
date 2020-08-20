@@ -46,26 +46,43 @@ Useful if you want to indicate that the `u8` is being used as data instead of a 
 
 ## Boolean
 ### `bool`
+8-bit boolean type.
 ### `b8`
+8-bit boolean type.
 ### `b16`
+16-bit boolean type.
 ### `b32`
+32-bit boolean type.
 ### `b64`
+64-bit boolean type.
 ## Integer
 ### `i8`
+8-bit signed integer.
 ### `u8`
+8-bit unsigned integer.
 ### `i16`
+16-bit signed integer.
 ### `u16` 
-### `i32` 
+16-bit unsigned integer.
+### `i32`
+32-bit signed integer. 
 ### `u32`
+32-bit unsigned integer.
 ### `i64` 
+64-bit signed integer.
 ### `u64` 
+64-bit unsigned integer.
 ### `i128` 
+128-bit signed integer.
 ### `u128`  
+128-bit unsigned integer.
 ### `rune` 
+32-bit unicode codepoint.
 ## Floating Point
-### `f16` 
 ### `f32` 
+32-bit floating point number.
 ### `f64` 
+64-bit floating point number.
 
 ## Complex
 ### `complex32`
@@ -76,19 +93,22 @@ Useful if you want to indicate that the `u8` is being used as data instead of a 
 ### `quaternion256`
 
 ### `int`
+Distinct alias for `i64`.
 ### `uint`
+Distinct alias for `u64`.
 ### `uintptr`
-
 ### `rawptr`
 Pointer to memory address. Same function as `void *` in c. Prefer `^T` where possible in odin.
 
 Any other pointer type will implicitly cast to `rawptr`.
 ### `string`
+UTF-8 encoded string.
 ### `cstring`
 C style string with null terminator `\0`
 ### `any`
-
+Contains a pointer and a `typeid` describing the type of the thing it is pointing to.
 ### `typeid`
+A unique ID for a type.
 
 ## Endian Specific Types
 ### `i16le`
