@@ -1,6 +1,6 @@
 Index
 * [builtin](#builtin)
-* c
+* [c](#c)
 * container
 * dynlib
 * encoding
@@ -128,3 +128,45 @@ C style string with null terminator `\0`
 ### max   :: proc(values: ..T) -> T ---
 ### abs   :: proc(value: T) -> T ---
 ### clamp :: proc(value, minimum, maximum: T) -> T ---
+
+# C
+Types for interfacing for foreign c functions
+
+### CHAR_BIT
+
+### bool
+### char
+### byte
+### schar 
+### uchar 
+### short  
+### ushort
+### int   
+### uint 
+
+### long
+ i32 on all windows systems or when platform is 32 bit
+
+ i64 on all other 64 bit platforms
+### ulong
+ u32 on all windows systems or when platform is 32 bit
+
+ u64 on all other 64 bit platforms
+### longlong
+### ulonglong
+### float
+### double
+### complex_float
+### complex_double
+
+
+### size_t
+### ssize_t
+### ptrdiff_t
+### uintptr_t
+### intptr_t
+
+### wchar_t
+ u16 on windows
+
+ u32 on all other platforms
