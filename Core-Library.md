@@ -40,6 +40,10 @@ A boolean indicating whether debug information was requested on the command line
 
 ## Types
 ### `byte`
+Alias for [`u8`](#u8).
+
+Useful if you want to indicate the the `u8` is being used as data instead of a number.
+
 ## Boolean
 ### `bool`
 ### `b8`
