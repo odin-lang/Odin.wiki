@@ -82,7 +82,7 @@ Useful if you want to indicate the the `u8` is being used as data instead of a n
 ### `rawptr`
 Pointer to memory address. Same function as `void *` in c. Prefer `^T` where possible in odin.
 
-Any other pointer type will implicitly cast to 'rawptr'
+Any other pointer type will implicitly cast to `rawptr`.
 ### `string`
 ### `cstring`
 C style string with null terminator `\0`
