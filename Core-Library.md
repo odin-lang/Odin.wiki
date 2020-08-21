@@ -77,7 +77,7 @@ Useful if you want to indicate that the `u8` is being used as data instead of a 
 ### `u128`  
 128-bit unsigned integer.
 ### `rune` 
-32-bit unicode codepoint.
+UTF-32 codepoint.
 ## Floating Point
 ### `f32` 
 32-bit floating point number.
@@ -113,7 +113,9 @@ C style string with null terminator `\0`
 ### `any`
 Contains a pointer and a `typeid` describing the type of the thing it is pointing to.
 ### `typeid`
-A unique ID for a type.
+A value that uniquely represents a type.
+
+Can be used as a runtime value (like in `make`), or a constant. 
 
 ## Endian Specific Types
 ### `i16le`
