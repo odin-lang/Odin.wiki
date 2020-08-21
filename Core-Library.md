@@ -101,6 +101,7 @@ Word-sized unsigned integer.
 
 Not to be confused with C's [`unsigned int`](#uint-1).
 ### `uintptr`
+Unsigned integer of pointer size.
 ### `rawptr`
 Pointer to memory address. Same function as `void *` in c. Prefer `^T` where possible in odin.
 
