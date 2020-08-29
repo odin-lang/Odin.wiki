@@ -53,9 +53,8 @@ All of this is subject to change at any time.
 This is the overall theme or one of the biggest changing in the version, it most likely isn't the only change/new feature in the version
 
 ## Community
-
+- [Odin discord server](https://discord.gg/sVBPHEv)
 - [Handmade Network Forum](https://odin.handmade.network/forums)
-- [Handmade Network discord server](https://discord.gg/HXRCEZE)
 - [Programming discord server](https://discord.gg/010z0Kw1A9ql5c1Qe)
 
 ## Compiler Demos
