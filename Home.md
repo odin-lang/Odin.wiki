@@ -12,7 +12,7 @@ This wiki is open to editing by anyone with a GitHub account. Please open an iss
 + [Community](#community)
 + [Compiler Demos](#compiler-demos)
 + [Community Libraries](#community-libraries)
-+ [Platform Specific Information](#platform-specific-information)
++ [Platform-Specific Information](#platform-specific-information)
 + [Version History](#version-history)
 
 
@@ -22,11 +22,11 @@ Odin is dead-simple to get started with!
 Clone the repository (recommended, `git clone https://github.com/odin-lang/Odin`) or download [the latest release](https://github.com/odin-lang/Odin/releases/latest)
 
 #### For Windows...
-There's a couple prerequisites here. First, make sure you have Visual Studio installed; you have to compile Odin from source, and Odin also requires `link.exe` from VS anyway. Also, you'll need to download [a couple LLVM binaries](https://github.com/odin-lang/Odin/releases/tag/llvm-windows) and unpack it inside the `bin` folder in your Odin directory. These are used internally by the compiler.
+There's a couple of prerequisites here. First, make sure you have Visual Studio installed; you have to compile Odin from source, and Odin also requires `link.exe` from VS anyway. Also, you'll need to download [a couple of LLVM binaries](https://github.com/odin-lang/Odin/releases/tag/llvm-windows) and unpack it inside the `bin` folder in your Odin directory. These are used internally by the compiler.
 
 Now, it's time to build Odin and get started! Open the X64 Visual Studio command prompt ([if you don't typically use it, here's how to find it](https://docs.microsoft.com/en-us/dotnet/framework/tools/developer-command-prompt-for-vs)) and navigate to the directory where you downloaded Odin. Run the `build.bat` file, and you should have a successfully built Odin compiler!
 
-To use Odin `link.exe` is required to be in the PATH of the callee as mentioned, this can either be achieved but calling Odin from the X64 Visual Studio command prompt or by calling the vcvarsall.bat (with x64 as an argument) script either in your shell or in your build script.
+To use Odin `link.exe` is required to be in the PATH of the callee as mentioned, this can either be achieved by calling Odin from the X64 Visual Studio command prompt or by calling the vcvarsall.bat (with x64 as an argument) script either in your shell or in your build script.
 
 #### For Mac and *Nix...
 For Linux, make sure you have `llvm` and `clang` installed through your package managers.    
@@ -50,7 +50,7 @@ For a compiler that's in-development like Odin, things move fast. Make sure you 
 
 ## Roadmap
 All of this is subject to change at any time.  
-This is the overall theme or one of the biggest changing in the version, it most likely isn't the only change/new feature in the version
+This is the overall theme or one of the biggest changes in the version, it most likely isn't the only change/new feature in the version
 
 ## Community
 - [Odin discord server](https://discord.gg/sVBPHEv)
@@ -73,7 +73,7 @@ This is the overall theme or one of the biggest changing in the version, it most
 ## Community Libraries
 * [Odin Libs](https://github.com/ThisDrunkDane/odin-libs)
 
-## Platform Specific Information
+## Platform-Specific Information
 
   - [Windows](Windows)
   - [Linux](Linux)
