@@ -11,7 +11,7 @@ Commands:
 ```
 As of right now, `docs` is disabled and reserved for generating docs in the future. 
 
-In addition, there are several hidden compiler flags. Most flags are on the form `-foo=bar`.
+In addition, there are several hidden compiler flags. Most flags are on the form `-foo:BAR`.
 
 * `-out=OUTPUT_FILE_OR_PATH`: Explicitly specify the output file name or path.  Cannot use backslashes or Windows-style drive names; must be `/in/this/form`, `./in/this/form`, or `in/this/form`.  The destination directory must already exist.
 * `-resource`: Specify a resource (.rc) file (Windows)
