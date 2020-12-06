@@ -1,8 +1,5 @@
 A list of Odin projects, libraries, wrappers and bindings.
 
-If you want a project listed here, make an issue stating the name, description and link or a pull request.
-It does not have to be on github.
-
 ### Categories:
   - [Editor Support](#editor-support)
   - [Libraries](#libraries)
