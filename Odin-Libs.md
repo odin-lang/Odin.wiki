@@ -23,6 +23,8 @@ A list of Odin projects, libraries, wrappers and bindings.
 | [bindgen](https://github.com/Breush/odin-binding-generator) | An Odin library to convert a C header file into an Odin binding file. | [![MIT](https://img.shields.io/github/license/Breush/odin-binding-generator.svg)](https://github.com/Breush/odin-binding-generator/blob/master/license.txt)
 | [odin-unittest](https://github.com/zhibog/odin-unittest) | An Odin unit testing library. | [![MIT](https://img.shields.io/github/license/zhibog/odin-unittest.svg)](https://github.com/zhibog/odin-unittest/blob/master/license.txt)
 | [odin-flagparse](https://github.com/grufwub/odin-flagparse) | An Odin command-line flag parsing library. | [![MIT](https://img.shields.io/github/license/grufwub/odin-flagparse.svg)](https://github.com/grufwub/odin-flagparse/blob/master/LICENSE)
+| [microui-odin](https://github.com/oskarnp/microui-odin) | A tiny immediate-mode UI library for Odin (based on [rxi/microui](https://github.com/rxi/microui)) | [MIT](https://github.com/oskarnp/microui-odin/blob/master/LICENSE) |
+
 
 # Bindings
 | Name                                                        | Description                                             | License                    
