@@ -1,4 +1,3 @@
-# Odin Libs
 A list of Odin projects, libraries, wrappers and bindings.
 
 If you want a project listed here, make an issue stating the name, description and link or a pull request.
