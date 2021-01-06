@@ -6,7 +6,7 @@ Usage:
 Commands:
         build     compile .odin file as executable
         run       compile and run .odin file
-        docs      generate documentation for a .odin file
+        doc       generate documentation for a .odin file
         version   print version
 ```
 As of right now, `docs` is disabled and reserved for generating docs in the future. 
