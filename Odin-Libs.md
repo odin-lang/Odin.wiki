@@ -48,7 +48,7 @@ A list of Odin projects, libraries, wrappers and bindings.
 | [odin-WinMM](https://github.com/ReneHSZ/odin-WinMM)         | A binding to the Windows Multimedia API   | [![BSD-2-Clause](https://img.shields.io/github/license/ReneHSZ/odin-WinMM.svg)](https://github.com/ReneHSZ/odin-WinMM/blob/master/LICENSE) 
 | [odin-lua](https://github.com/SrMordred/odin-lua)           | A binding for [Lua](https://www.lua.org/)               | [![MIT](https://img.shields.io/github/license/srmordred/odin-lua)](https://github.com/SrMordred/odin-lua/blob/master/LICENSE) 
 | [odin_cgltf](https://github.com/sumofat/odin_cgltf)           | A binding for [cgltf](https://github.com/jkuhlmann/cgltf)               | [![Unlicense](https://img.shields.io/github/license/jkuhlmann/cgltf)](https://github.com/jkuhlmann/cgltf/blob/master/LICENSE)
-| [spirv.odin](https://github.com/Vironacorus/spirv.odin/blob/main/spirv.odin) | A binding for spirv.h from [SPIRV Headers](https://github.com/KhronosGroup/SPIRV-Headers/blob/master/include/spirv/1.0/spirv.h)| ![Unlicense](https://img.shields.io/github/license/KhronosGroup/SPIRV-Headers)
+| [spirv.odin](https://github.com/Vironacorus/spirv.odin/blob/main/spirv.odin) | A binding for [spirv.h](https://github.com/KhronosGroup/SPIRV-Headers/blob/master/include/spirv/1.0/spirv.h) from [SPIRV Headers](https://github.com/KhronosGroup/SPIRV-Headers/)| ![Unlicense](https://img.shields.io/github/license/KhronosGroup/SPIRV-Headers)
 
 # Wrappers 
 | Name                                                      | Description                                                                                                      | License        
