@@ -71,7 +71,7 @@ This is the overall theme or one of the biggest changes in the version, it most 
 * [Bit Fields, i128 & u128, Syntax Changes](https://www.youtube.com/watch?v=NlTutcLyF64)
 
 ## Community Libraries
-* [Odin Libs](https://github.com/ThisDrunkDane/odin-libs)
+* [Odin Libs](https://github.com/odin-lang/Odin/wiki)
 
 ## Platform-Specific Information
 
