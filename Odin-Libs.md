@@ -51,6 +51,7 @@ A list of Odin projects, libraries, wrappers and bindings.
 | [spirv.odin](https://github.com/Vironacorus/spirv.odin/blob/main/spirv.odin) | A binding for [spirv.h](https://github.com/KhronosGroup/SPIRV-Headers/blob/master/include/spirv/1.0/spirv.h) from [SPIRV Headers](https://github.com/KhronosGroup/SPIRV-Headers/)| ![Unlicense](https://img.shields.io/github/license/KhronosGroup/SPIRV-Headers)
 | [glslang.odin](https://github.com/Vironacorus/glslang.odin/blob/main/glslang.odin) | A binding for [glslang](https://github.com/KhronosGroup/glslang/)| ![Unlicense](https://img.shields.io/github/license/KhronosGroup/glslang)
 | [odin-objc](https://github.com/Platin21/odin-objc) | Bindings for the objc 2.0 runtime | ![MIT](https://img.shields.io/badge/license-MIT-green)
+| [odin-tracy](https://github.com/oskarnp/odin-tracy) | Bindings for the Tracy profiler | [![BSD-2-Clause](https://img.shields.io/github/license/oskarnp/odin-tracy.svg)](https://github.com/oskarnp/odin-tracy/blob/master/LICENSE) 
 
 # Wrappers 
 | Name                                                      | Description                                                                                                      | License        
