@@ -1,6 +1,6 @@
 ## Odin vs Jai
 
-Time of writing: February 2020 
+Time of writing: March 2021 (previously February 2020)
 
 ### Similarities:
 
@@ -29,7 +29,6 @@ Pascal-family Type System | C-family Type System
 [Modula/Go style directory-based package system](https://odin-lang.org/docs/overview/#packages) | File-based library system
 [Discriminated `union` type](https://odin-lang.org/docs/overview/#unions) | &mdash;
 [`bit_set`](https://odin-lang.org/docs/overview/#bit-sets) | &mdash;
-[`bit_field` type](https://odin-lang.org/docs/overview/#bit-fields) | &mdash;
 [`cstring`](https://odin-lang.org/docs/overview/#cstring-type) | `*u8` (not equivalent)
 [`distinct` type](https://odin-lang.org/docs/overview/#distinct-types) declarations | &mdash;
 Built-in [`map` type](https://odin-lang.org/docs/overview/#maps) | (User-level type)
@@ -39,7 +38,7 @@ Built-in [`map` type](https://odin-lang.org/docs/overview/#maps) | (User-level t
 Explicit parameter declaration with `for val, idx in array{}` | Implicit parameter declaration with `for array { val, idx := it, it_index; }`,<br>as well as explicit `for val, index : array {}`
 Extensive constant system which "just works" reducing the need for implicit conversions | Basic constant system which can be extended with the compile time execution features
 `rune` type for Unicode Codepoints | `s32` (signed 32-bit integer) (No default character type)
-Unicode identifiers | (Unknown)
+Unicode identifiers | ASCII identifiers (currently)
 [Array programming](https://en.wikipedia.org/wiki/Array_programming) | Available explicitly through [operator overloading](https://www.youtube.com/watch?v=cpPsfcxP4lg)
 &mdash; | [Operator overloading](https://www.youtube.com/watch?v=cpPsfcxP4lg)
 [Explicit procedure overloading](https://odin-lang.org/docs/overview/#explicit-procedure-overloading) | Implicit procedure overloading ([Implicit Poylmorphism](https://www.youtube.com/watch?v=MXNkQ5L4pLo))
