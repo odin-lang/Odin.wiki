@@ -1,6 +1,6 @@
 Odin's `switch` statements are very useful. Unlike C, an explicit `break` is not needed for each case statement.
 
-```go
+```odin
 switch i {
 case 0:
 	r = 'A';
@@ -19,7 +19,7 @@ case: // default case
 
 Switches work on any type that can be comparable type, not just integers.
 
-```go
+```odin
 switch msg {
 case "hello":
 	// handle
@@ -34,7 +34,7 @@ case:
 
 TODO: omitted expression
 
-```go
+```odin
 digit_to_value :: proc(r: rune) -> int {
 	switch {
 	case '0' <= r && r <= '9':
@@ -53,7 +53,7 @@ digit_to_value :: proc(r: rune) -> int {
 
 TODO: ranges
 
-```go
+```odin
 digit_to_value :: proc(r: rune) -> int {
 	switch r {
 	case '0'..'9':
@@ -84,7 +84,7 @@ TODO: multiple cases
 
 TODO: Unions and value by pointer
 
-```go
+```odin
 type_name :: proc(value: any) -> string {
 	switch in value {
 	case bool:
@@ -98,7 +98,7 @@ type_name :: proc(value: any) -> string {
 }
 ```
 
-```go
+```odin
 log_value :: proc(value: any) {
 	switch v in value {
 	case bool:
