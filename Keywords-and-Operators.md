@@ -4,7 +4,7 @@
 [`foreign`](Binding-to-C)  
 [`when`](when)
 [`if`](if),
-['do'](do)
+[`do`](do)
 [`else`](else)
 [`for`](for)
 [`defer`](defer)
