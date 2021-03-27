@@ -3,7 +3,7 @@
 [`import`](import)
 [`foreign`](Binding-to-C)  
 [`when`](when)
-[`if`](if),
+[`if`](if)
 [`do`](do)
 [`else`](else)
 [`for`](for)
