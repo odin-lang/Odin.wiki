@@ -52,6 +52,7 @@ A list of Odin projects, libraries, wrappers and bindings.
 | [glslang.odin](https://github.com/Vironacorus/glslang.odin/blob/main/glslang.odin) | A binding for [glslang](https://github.com/KhronosGroup/glslang/)| ![Unlicense](https://img.shields.io/github/license/KhronosGroup/glslang)
 | [odin-objc](https://github.com/Platin21/odin-objc) | Bindings for the objc 2.0 runtime | ![MIT](https://img.shields.io/badge/license-MIT-green)
 | [odin-tracy](https://github.com/oskarnp/odin-tracy) | Bindings for the Tracy profiler | [![BSD-2-Clause](https://img.shields.io/github/license/oskarnp/odin-tracy.svg)](https://github.com/oskarnp/odin-tracy/blob/master/LICENSE) 
+| [odinvk](https://github.com/atkurtul/odinvk)               | Vulkan Bindings| [![MIT](https://img.shields.io/github/license/thebirk/odin-al.svg)](https://github.com/atkurtul/odinvk/blob/master/LICENSE) 
 
 # Wrappers 
 | Name                                                      | Description                                                                                                      | License        
