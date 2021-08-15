@@ -16,7 +16,9 @@ In addition, there are several hidden compiler flags. Most flags are of the form
 * `-out=OUTPUT_FILE_OR_PATH`: Explicitly specify the output file name or path.  Cannot use backslashes or Windows-style drive names; must be `/in/this/form`, `./in/this/form`, or `in/this/form`.  The destination directory must already exist.
 * `-resource`: Specify a resource (.rc) file (Windows)
 * `-opt:LEVEL`: Specify the optimization level. Valid numbers are 0 through 3. 
+* `-o:minimal`: Set the optimization mode for compilation. Valid strings are `minimal`, `size`, `speed` 
 * `-show-timings`: Print detailed timings after the compilation stage.  
+* `-show-more-timings`: like the above, but more detailed and verbose
 * `-thread-count:COUNT`: Specify number of threads available.
 * `-keep-temp-files`: Do not delete temporary files after compilation. Namely `.ll`, `.bc` and object files.
 * `-collection:COLLECTION_NAME=PATH_TO_COLLECTION`: Specifies collection directories. Can be specified multiple times. Can be imported with `import "COLLECTION_NAME"`.
@@ -33,3 +35,4 @@ In addition, there are several hidden compiler flags. Most flags are of the form
 * `-no-crt`: Do not link to the CRT. (Warning: Static linked libraries that rely on the CRT will become unusable)  
 * `-subsystem:SUBSYSTEM`: Pick the subsystem used for the application. Can be `console` or `windows`. (Windows)
 * `-extra-linker-flags:FLAGS`: Pass flags through to the linker. Surround multiple flags `"with quotes"`.
+* `-use-separate-modules`: (EXPERIMENTAL) Generates object code in parallel for each of the referenced modules.
