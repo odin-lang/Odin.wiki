@@ -95,6 +95,20 @@ foo :: proc() {
 * **@(builtin)**  
 Marks builtin procs in Odin's "core:runtime" package. Cannot be used in user code.
 
+* **@(require_results)**  
+Ensures procedure return values are acknowledged.
+```
+@(require_results)
+foo :: proc() -> bool {
+    return true;
+}
+
+main :: proc() {
+    foo(); // won't compile
+    _ = foo(); // Ok
+}
+```
+
 ## Directives
 
 ### Record Memory Layout
@@ -131,9 +145,9 @@ Possible states of B:
 ```
 
 ### Control Statements
-* **#complete**  
-This tag can be applied to a switch on an `enum` to ensure all `case`s are covered. Notably, it requires all `case`s to be tested individually, default case does not count.
-```c++
+* **#partial**  
+By default all `case`s in an `enum` have to be covered. This tag allows to use wanted `case`s
+```swift
 Foo :: enum {
     A,
     B,
@@ -142,18 +156,18 @@ Foo :: enum {
 
 test :: proc() {
     bar := Foo.A;
-    // Ok
-    #complete switch bar {
-    case Foo.A:
-    case Foo.B:
-    case Foo.C:
+    
+    // All cases required, removing any would result in an error
+    switch bar {
+        case .A:
+        case .B:
+        case .C:
     }
     
-    // Error
-    #complete switch bar {
-    case Foo.A:
-    case Foo.B:
-    case:
+    // Partially state wanted cases
+    #partial switch bar {
+        case .A:
+        case .B:
     }
 }
 ```
@@ -170,23 +184,11 @@ This tag is used as a function's parameter value. In the following function sign
 alloc :: inline proc(size: int, alignment: int = DEFAULT_ALIGNMENT, loc := #caller_location) -> rawptr
 ```
 `loc` is a variable of type `Source_Code_Location` (see `core/runtime/core.odin`) that is automatically filled with the location of the line of code calling the function (in this case, the line of code calling `alloc`).
-* **#c_varag**  
+* **#c_vararg**  
 Used to interface with vararg functions in foreign procedures.
 ```
 foreign foo {
     bar :: proc(n: int, #c_vararg args: ..any) ---;
-}
-```
-* **#require_results**  
-Ensures procedure return values are acknowledged.
-```
-foo :: proc() -> bool #require_results {
-    return true;
-}
-
-main :: proc() {
-    foo(); // won't compile
-    _ = foo(); // Ok
 }
 ```
 
