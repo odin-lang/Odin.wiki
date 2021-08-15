@@ -2,7 +2,7 @@
 * **@(link_name = \<string\>)**  
 This attribute can be attached to variable and procedure declarations inside a `foreign` block. This specifies what the variable/proc is called in the library.  
 Example;  
-```
+```swift
 foreign foo {
     @(link_name = "bar")
     testbar :: proc(baz : int) ---;
@@ -10,7 +10,7 @@ foreign foo {
 ```
 * **@(link_prefix = \<string\>)**  
 This attribute can be attached to a `foreign` block to specify a prefix to all names. So if functions are prefixed with `ltb_` in the library is you can attach this and not specify that on the procedure on the odin side. Example;
-```
+```swift
 @(link_prefix = "ltb_")
 foreign foo {
     testbar :: proc(baz : int) ---; // This now refers to ltb_testbar
@@ -20,7 +20,7 @@ foreign foo {
 
 * **@(default_calling_convention = \<string\>)**  
 This attribute can be attached to a `foreign` block to specify the default calling convention for all procedures in the block. Example;
-```
+```swift
 @(default_calling_convention = "std")
 foreign kernel32 {
     @(link_name="LoadLibraryA") load_library_a  :: proc(c_str: ^u8) -> Hmodule ---;
@@ -32,7 +32,7 @@ foreign kernel32 {
 * **@(deferred_none=\<proc\>)**  
 These attributes can be attached to a procedure `X` which will be called at the end of the calling scope for `X`s caller.  
 `deferred_in` will receive the same parameters as the called proc. `deferred_out` will receive the result of the called proc. `deferred_in_out` will receive both. `deferred_none` will receive no parameters.
-```
+```go
 baz :: proc() {
     fmt.println("In baz");
 }
@@ -56,7 +56,7 @@ foo :: proc() {
 * **@(static)**  
 Can be applied to a variable to have it keep its' state even when going out of scope.
 Same as a static local variable in C.
-```
+```go
 test :: proc() -> int {
     @static foo := 0;
     foo += 1;
@@ -76,7 +76,7 @@ Can be applied to a variable at file scope
 ```
 * **@(private)**  
 Prevents a top level element from being exported with the package. In Odin elements beginning with '\_' will not be exported. This attribute allows you to explicitly prevent something from being exported without naming it with an '\_'.
-```
+```go
 package foo
 
 _this_is_private :: 0;
@@ -86,7 +86,7 @@ this_is_also_private :: 2;
 ```
 * **@(deprecated=\<string\>)**  
 Mark a procedure as deprecated. Running `odin build/run/check` will print out the message for each usage of the deprecated proc.
-```
+```go
 @(deprecated="'foo' deprecated, use 'bar' instead")
 foo :: proc() {
     ...
@@ -97,7 +97,7 @@ Marks builtin procs in Odin's "core:runtime" package. Cannot be used in user cod
 
 * **@(require_results)**  
 Ensures procedure return values are acknowledged.
-```
+```go
 @(require_results)
 foo :: proc() -> bool {
     return true;
@@ -118,7 +118,7 @@ This tag can be applied to struct. By doing so, the Odin compiler will omit padd
 This tag can be applied to a struct. Struct's fields will share the same memory space which serves the same functionality as `union`s in C language. Useful when writing bindings especially.
 * **#align**    
 This tag can be applied to a struct or union. This tag in form `#align N` specifies the struct's alignment to N bytes.
-```
+```swift
 Foo :: struct #align 4 { 
     b: bool,
 }
@@ -195,7 +195,7 @@ foreign foo {
 ### Expressions
 * **#type**  
 This tag doesn't serve a functional purpose in the compiler, this is for telling someone reading the code that the expression is a type. The main case is for showing that a procedure signature without a body is a type and not just missing its body, for example:
-```
+```go
 foo :: #type proc(foo : string);
 
 bar :: struct {
@@ -205,7 +205,7 @@ bar :: struct {
 * **#bounds_check**
 * **#no_bounds_check**    
 `#bounds_check` and `#no_bounds_check` are flags that control Odin's built-in bounds checking of arrays and slices. Any statement, block, or function with one of these flags will have their bounds checking turned on or off, depending on the flag provided. Valid uses of these flags include:
-```erlang
+```go
 proc_without_bounds_check :: proc() #no_bounds_check {
     #bounds_check {
         #no_bounds_check fmt.println(os.args[1]);
@@ -228,7 +228,7 @@ when #defined(nonexistent_proc) == false { fmt.println("proc was not defined"); 
 Return the current file path, line number, or procedure name, respectively. Used like a constant value. `file_name :: #file;`
 * **#location**  
 Returns a `runtime.Source_Code_Location` (see `core/runtime/core.odin`). Can be called with no parameters for current location, or with a parameter for the location of the variable/proc declaration
-```
+```go
 foo :: proc() {};
 
 main :: proc() {
