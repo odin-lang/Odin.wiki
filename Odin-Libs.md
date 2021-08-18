@@ -12,7 +12,8 @@ A list of Odin projects, libraries, wrappers and bindings.
 | [sublime-odin](https://github.com/odin-lang/sublime-odin) | Odin syntax definition for Sublime Text       | ![Missing](https://img.shields.io/github/license/odin-lang/sublime-odin.svg)
 | [odin-mode](https://github.com/mattt-b/odin-mode)       | Odin editing mode for GNU/Emacs                 | ![Missing](https://img.shields.io/github/license/mattt-b/odin-mode.svg)
 | [flycheck-odin](https://github.com/mattt-b/flycheck-odin) | GNU/Emacs flycheck support for Odin           | [![Unlicense](https://img.shields.io/github/license/mattt-b/flycheck-odin.svg)](https://github.com/mattt-b/flycheck-odin/blob/master/LICENSE)
-| [ols](https://github.com/DanielGavin/ols)               | Odin language server                            | [![MIT](https://img.shields.io/github/license/DanielGavin/ols.svg)](https://github.com/DanielGavin/ols/blob/master/LICENSE) 
+| [ols](https://github.com/DanielGavin/ols)               | Odin language server                            | [![MIT](https://img.shields.io/github/license/DanielGavin/ols.svg)](https://github.com/DanielGavin/ols/blob/master/LICENSE)
+| [4coder-odin](https://github.com/Skytrias/4coder_skytrias) | 4coder customization layer for odin 
 # Libraries
 | Name                                                    | Description                                     | License                    
 |---------------------------------------------------------|-------------------------------------------------|-----------------------
