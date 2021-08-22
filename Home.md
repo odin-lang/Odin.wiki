@@ -36,7 +36,7 @@ Homebrew will not add LLVM to the PATH, run `echo 'export PATH="/usr/local/opt/l
 
 On newer versions of macOS, some headers are not installed by default. Open `macOS_SDK_headers_for_macOS_*.pkg` in `/Library/Developer/CommandLineTools/Packages/`
 
-Now navigate to the Odin directory in your terminal, use `make` or `./build.sh`, and you should have a newly-built, fresh Odin compiler!
+Now navigate to the Odin directory in your terminal, use `make`, and you should have a newly-built, fresh Odin compiler!
 
 ### Updating the compiler
 
