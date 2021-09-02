@@ -51,6 +51,7 @@ A list of Odin projects, libraries, wrappers and bindings.
 | [odin-objc](https://github.com/Platin21/odin-objc) | Bindings for the objc 2.0 runtime | ![MIT](https://img.shields.io/badge/license-MIT-green)
 | [odin-tracy](https://github.com/oskarnp/odin-tracy) | Bindings for the Tracy profiler | [![BSD-2-Clause](https://img.shields.io/github/license/oskarnp/odin-tracy.svg)](https://github.com/oskarnp/odin-tracy/blob/master/LICENSE) 
 | [odinvk](https://github.com/atkurtul/odinvk)               | Vulkan Bindings| [![MIT](https://img.shields.io/github/license/thebirk/odin-al.svg)](https://github.com/atkurtul/odinvk/blob/master/LICENSE) 
+| [odin-nanovg](https://github.com/Skytrias/odin-nanovg) | Bindings for nanovg | |
 
 # Wrappers 
 | Name                                                      | Description                                                                                                      | License        
