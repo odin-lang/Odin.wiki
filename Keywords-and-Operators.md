@@ -1,47 +1,40 @@
 ## Keywords
-[`package`](package)
-[`import`](import)
-[`foreign`](Binding-to-C)  
-[`when`](when)
-[`if`](if)
-[`do`](do)
-[`else`](else)
-[`for`](for)
-[`defer`](defer)
-[`return`](return)
-[`switch`](Switch-Statements)
-[`case`](Switch-Statements)
-[`in`](in)
-[`not_in`](not_in)
-[`do`](do)
+[`asm`](asm)
+[`auto_cast`](auto_cast)
+[`bit_set`](bit_set)
 [`break`](break)
+[`case`](case)
+[`cast`](cast)
+[`context`](context)
 [`continue`](continue)
-[`fallthrough`](Switch-Statements)  
+[`defer`](defer)
+[`distinct`](distinct)
+[`do`](do)
+[`dynamic`](dynamic)
+[`else`](else)
+[`enum`](enum)
+[`fallthrough`](fallthrough)
+[`for`](for)
+[`foreign`](foreign)
+[`if`](if)
+[`import`](import)
+[`in`](in)
+[`map`](map)
+[`not_in`](not_in)
 [`or_else`](or_else)
 [`or_return`](or_return)
+[`package`](package)
 [`proc`](proc)
+[`return`](return)
 [`struct`](struct)
+[`switch`](switch)
+[`transmute`](transmute)
+[`typeid`](typeid)
 [`union`](union)
-[`enum`](enum)
-[`bit_field`](bit_field)
-[`bit_set`](bit_set)
-[`map`](map)
-[`dynamic`](dynamic)  
-[`cast`](cast)
-[`auto_cast`](auto_cast)
-[`transmute`](transmute)  
-[`using`](using)   
-[`context`](context)  
-[`size_of`](size_of)
-[`align_of`](align_of)
-[`offset_of`](offset_of)
-[`type_of`](type_of)
+[`using`](using)
+[`when`](when)
+[`where`](where)
 
-[`distinct`](distinct)
-[`opaque`](opaque)
-
-### Reserved keywords
-`macro` `const`
 
 ## Operators
 `=` `!`
@@ -64,7 +57,7 @@
 `[ ]`
 `{ }`  
 `:`
-`..` `..<`  
+`..` `..=` `..<`  
 `#`
 `@`
 `$`  
@@ -73,4 +66,5 @@
 `,`
 
 ### Reserved Operator
-`=>`
+`++`
+`--`
