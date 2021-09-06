@@ -24,20 +24,20 @@ cl -TC -c foo.c
 lib -nologo foo.obj -out:foo.lib
 ```
 And finally, to use it in Odin, you could do: 
-```nim
+```odin
 import "core:fmt"
 
-when ODIN_OS=="windows" do foreign import foo "foo.lib";
-when ODIN_OS=="linux" do foreign import foo "foo.a";
+when ODIN_OS=="windows" do foreign import foo "foo.lib"
+when ODIN_OS=="linux" do foreign import foo "foo.a"
 
 foreign foo {
-    foo_add_int    :: proc(a, b: i32) -> i32 ---;
-    foo_add_double :: proc(a, b: f64) -> f64 ---;
+    foo_add_int    :: proc(a, b: i32) -> i32 ---
+    foo_add_double :: proc(a, b: f64) -> f64 ---
 }
 
 main :: proc() {
-    fmt.println(foo_add_int(2, 2));
-    fmt.println(foo_add_double(2.71828, 3.14159));
+    fmt.println(foo_add_int(2, 2))
+    fmt.println(foo_add_double(2.71828, 3.14159))
 }
 ```
 
@@ -49,25 +49,25 @@ Odin supports multiple ways of making binding to C easier.
 
 By default, the foreign block links to a function of the same name as the name you specify inside the `foreign` block. This can be explicitly changed by using the `@(link_name=<string>)` and `@(link_prefix=<string>)` [attributes](Attributes-and-Tags). The following are all equivalent:
 
-```nim
+```odin
 foreign foo {
-    foo_add_int    :: proc(a, b: i32) -> i32 ---;
-    foo_add_double :: proc(a, b: f64) -> f64 ---;
+    foo_add_int    :: proc(a, b: i32) -> i32 ---
+    foo_add_double :: proc(a, b: f64) -> f64 ---
 }
 ```
-```nim
+```odin
 foreign foo {
     @(link_name="foo_add_int")
-    add_int :: proc(a, b: i32) -> i32 ---;
+    add_int :: proc(a, b: i32) -> i32 ---
     @(link_name="foo_add_double")
-    add_double :: proc(a, b: f64) -> f64 ---;
+    add_double :: proc(a, b: f64) -> f64 ---
 }
 ```
-```nim
+```odin
 @(link_prefix="foo_");
 foreign foo {
-    add_int    :: proc(a, b: i32) -> i32 ---;
-    add_double :: proc(a, b: f64) -> f64 ---;
+    add_int    :: proc(a, b: i32) -> i32 ---
+    add_double :: proc(a, b: f64) -> f64 ---
 }
 ```
 
@@ -95,12 +95,12 @@ foreign import foo "system:foo.lib" // system library (static or import) in wind
 
 C supports a plethora of calling conventions, most of them for Windows. Procedure calling conventions are added after the `proc` in the signature:
 
-```nim
+```odin
 foo :: proc "c" () {}
 bar :: proc "std" () {}
 ```
 Procedure declarations in `foreign` blocks default to the "c" calling convention, but this can be changed by adding the `@(default_calling_convention=<string>)` attribute prior to the `foreign` block. 
-```nim
+```nodin
 @(default_calling_convention="std")
 foreign lib {
     ...
@@ -147,4 +147,4 @@ You may still declare such a union however by using a struct with the `#raw_unio
 
 -----
 
-[1] See [this](https://github.com/gingerBill/Odin/wiki/Attributes-and-Tags#tags) section of the [Attributes and Tags page](https://github.com/gingerBill/Odin/wiki/Attributes-and-Tags) for more information.
+[1] See [this](https://github.com/gingerBill/Odin/wiki/Attributes-and-Directives#directives) section of the [Attributes and Directives page](https://github.com/gingerBill/Odin/wiki/Attributes-and-Directives) for more information.
