@@ -3,15 +3,15 @@ Odin's `switch` statements are very useful. Unlike C, an explicit `break` is not
 ```odin
 switch i {
 case 0:
-	r = 'A';
+	r = 'A'
 case 1:
-	r = 'B';
+	r = 'B'
 case 2:
-	r = 'X';
+	r = 'X'
 case 3:
-	r = 'Y';
+	r = 'Y'
 case: // default case
-	panic("Unknown code");
+	panic("Unknown code")
 }
 ```
 
@@ -38,13 +38,13 @@ TODO: omitted expression
 digit_to_value :: proc(r: rune) -> int {
 	switch {
 	case '0' <= r && r <= '9':
-		return int(c - '0');
+		return int(c - '0')
 	case 'a' <= r && r <= 'f':
-		return int(c - 'a' + 10);
+		return int(c - 'a' + 10)
 	case 'A' <= r && r <= 'F':
-		return int(c - 'A' + 10);
+		return int(c - 'A' + 10)
 	}
-	return 16;
+	return 16
 }
 ```
 
@@ -56,14 +56,14 @@ TODO: ranges
 ```odin
 digit_to_value :: proc(r: rune) -> int {
 	switch r {
-	case '0'..'9':
-		return int(c - '0');
-	case 'a'..'f':
-		return int(c - 'a' + 10);
-	case 'A'..'F':
-		return int(c - 'A' + 10);
+	case '0'..='9':
+		return int(c - '0')
+	case 'a'..='f':
+		return int(c - 'a' + 10)
+	case 'A'..='F':
+		return int(c - 'A' + 10)
 	}
-	return 16;
+	return 16
 }
 ```
 
@@ -88,13 +88,13 @@ TODO: Unions and value by pointer
 type_name :: proc(value: any) -> string {
 	switch in value {
 	case bool:
-		return "bool";
+		return "bool"
 	case int:
-		return "int";
+		return "int"
 	case string: 
-		return "string":
+		return "string"
 	}
-	return "unknown";
+	return "unknown"
 }
 ```
 
@@ -102,13 +102,13 @@ type_name :: proc(value: any) -> string {
 log_value :: proc(value: any) {
 	switch v in value {
 	case bool:
-		log_bool(v);
+		log_bool(v)
 	case int:
-		log_int(v);
+		log_int(v)
 	case string: 
-		log_string(v);
+		log_string(v)
 	}
-	log_unknown(v);
+	log_unknown(v)
 }
 ```
 
