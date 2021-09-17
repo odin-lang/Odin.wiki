@@ -192,6 +192,22 @@ foreign foo {
 }
 ```
 
+* **#optional_ok**
+Allows skipping the last return parameter, which needs to be a `bool`
+```go
+import "core:fmt"
+
+foo :: proc(x: int) -> (value: int, ok: bool) #optional_ok {
+    return x + 1, true
+}
+
+main :: proc() {
+    for x := 0; x < 11; x = foo(x) {
+        fmt.printf("v: %v\n", x)
+    }
+}
+```
+
 ### Expressions
 * **#type**  
 This tag doesn't serve a functional purpose in the compiler, this is for telling someone reading the code that the expression is a type. The main case is for showing that a procedure signature without a body is a type and not just missing its body, for example:
