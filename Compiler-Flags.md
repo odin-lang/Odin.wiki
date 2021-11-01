@@ -2,12 +2,19 @@ Running the `odin` executable without any arguments (or faulty input) will print
 ```
 odin is a tool for managing Odin source code
 Usage:
-        odin command [arguments]
+	odin command [arguments]
 Commands:
-        build     compile .odin file as executable
-        run       compile and run .odin file
-        doc       generate documentation for a .odin file
-        version   print version
+	build     compile .odin file, or directory of .odin files, as an executable.
+	          one must contain the program's entry point, all must be in the same package.
+	run       same as 'build', but also then runs the newly compiled executable.
+	check     parse and type check .odin file
+	query     parse, type check, and output a .json file containing information about the program
+	doc       generate documentation .odin file, or directory of .odin files
+	version   print version
+	report    print information useful to reporting a bug
+
+For more information of flags, apply the flag to see what is possible
+	-help
 ```
 As of right now, `docs` is disabled and reserved for generating docs in the future. 
 
