@@ -71,7 +71,7 @@ main :: proc() {
 ```
 * **@(thread_local)**  
 Can be applied to a variable at file scope
-```
+```odin
 @(thread_local) foo: int
 ```
 * **@(private)**  
@@ -129,7 +129,7 @@ Bar :: union #align 4 {
 ```
 * **#no_nil**  
 This tag can be applied to a union to not allow nil values.
-```c++
+```odin
 A :: union {int, bool}
 B :: union #no_nil {int, bool}
 ```
@@ -186,7 +186,7 @@ alloc :: proc(size: int, alignment: int = DEFAULT_ALIGNMENT, loc := #caller_loca
 `loc` is a variable of type `Source_Code_Location` (see `core/runtime/core.odin`) that is automatically filled with the location of the line of code calling the function (in this case, the line of code calling `alloc`).
 * **#c_vararg**  
 Used to interface with vararg functions in foreign procedures.
-```
+```odin
 foreign foo {
     bar :: proc(n: int, #c_vararg args: ..any) ---
 }
@@ -194,7 +194,7 @@ foreign foo {
 
 * **#optional_ok**
 Allows skipping the last return parameter, which needs to be a `bool`
-```go
+```odin
 import "core:fmt"
 
 foo :: proc(x: int) -> (value: int, ok: bool) #optional_ok {
@@ -234,7 +234,7 @@ proc_without_bounds_check :: proc() #no_bounds_check {
 Assert ran at compile time.
 * **#defined**  
 Checks if an identifier is defined.
-```
+```odin
 n: int
 when #defined(n) { fmt.println("true") }
 if #defined(int) { fmt.println("true") }
@@ -252,11 +252,17 @@ main :: proc() {
     fmt.println(#location())
     fmt.println(#location(foo))
     fmt.println(#location(n))
+}
 ```
 * **#load**  
 Returns a `[]u8` of file contents at compile time
-```
+```odin
 foo := #load("path/to/file")
-bar := #load(#file)
+fmt.println(string(foo))
+```
+* **#load_or**  
+Returns a `[]u8` of file contents at compile time, otherwhise default content when the file wasn't found
+```odin
+foo := #load_or("path/to/file", []u8 { 104, 105 })
 fmt.println(string(foo))
 ```
