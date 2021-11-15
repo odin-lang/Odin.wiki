@@ -4,7 +4,6 @@ Time of writing: March 2021 (previously February 2020)
 
 ### Similarities:
 
-
 * [Named-Focused Declaration Syntax](https://www.gingerbill.org/article/2018/03/12/on-the-aesthetics-of-the-syntax-of-declarations/)
 * [`using` statement](https://odin-lang.org/docs/overview/#using-statement)
 * [`defer` statement](https://odin-lang.org/docs/overview/#defer-statement)
@@ -57,3 +56,13 @@ Built-in complex and quaternion types | (User-level type)
 [`#partial switch`](https://github.com/odin-lang/Odin/blob/15f5c8537942e85d25819c7799991fab73b2564a/examples/demo/demo.odin#L1265) | [`#complete if cond == {`](https://www.youtube.com/watch?v=yJukJS81o-k)
 &mdash; | [Hygenic Macros](https://www.youtube.com/watch?v=QX46eLqq1ps)
 &mdash; | `#body_text`
+
+### Commentary
+
+[Jonathan Blow](https://en.wikipedia.org/wiki/Jonathan_Blow)'s [language talk](https://www.youtube.com/watch?v=TH9VCN6UkyQ) was a minor inspiration, and thus his language Jai, of which Ginger Bill is quite open about, He has have found that the main reason people compare the two languages is purely regarding the similarity of the declaration syntax. From a semantic standpoint, they are quite different (Jai being very C++ like, and Odin being more Pascal/Go like). It is regularly asked about it which is why the above minor table was produced for people to understand the differences at a glance.
+
+The declaration syntax is similar to Jai's but Blow didn't invented it, and in fact took it from Sean Barrett. And with a little research, you can find that it was Rob Pike who first invented that syntax back in the early '90s for [Newsqueak](https://swtch.com/~rsc/thread/newsqueak.pdf) and [Limbo](https://en.wikipedia.org/wiki/Limbo_(programming_language)). 
+
+Some of the similarities that Odin and Jai hold are not unique to either and can be found in earlier languages. `using` is a good example of this in that Ginger Bill was originally going to have [`with`](https://en.wikipedia.org/wiki/Pascal_(programming_language)#Pointer_types) from [Pascal](https://en.wikipedia.org/wiki/Pascal_(programming_language)) but seeing how Jon applied that idea to "live variables" was pretty clever. And the uninitialized value `---` syntax is copied from Jai but it turned out to be a life safer in that it saved the declaration syntax for (foreign) procedures literals without a body. The declaration syntax of Odin was changed for a week to a more conventional `proc main()` syntax because it was thought the problem was unsolvable until it was realized that it could reuse this token.
+
+Other than that, Odin and Jai are very different languages with very different philosophies behind them.
