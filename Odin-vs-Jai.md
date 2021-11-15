@@ -15,7 +15,7 @@ Time of writing: March 2021 (previously February 2020)
 * [Default procedure parameter values](https://odin-lang.org/docs/overview/#default-values)
 * [Named procedure results](https://odin-lang.org/docs/overview/#named-results)
 * Default initialization on variable declarations
-* Explicit uninitialization on variable declarations with `x: T = ---;`
+* Explicit uninitialization on variable declarations with `x: T = ---`
 
 ### Differences:
 
