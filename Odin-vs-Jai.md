@@ -1,6 +1,6 @@
 ## Odin vs Jai
 
-Time of writing: March 2021 (previously February 2020)
+Time of writing: November 2021 (previously February 2020)
 
 ### Similarities:
 
@@ -40,6 +40,7 @@ Extensive constant system which "just works" reducing the need for implicit conv
 `rune` type for Unicode Codepoints | `s32` (signed 32-bit integer) (No default character type)
 Unicode identifiers | ASCII identifiers (currently)
 [Array programming](https://en.wikipedia.org/wiki/Array_programming) | Available explicitly through [operator overloading](https://www.youtube.com/watch?v=cpPsfcxP4lg)
+[`matrix` type](https://odin-lang.org/docs/overview/#matrix-type) | Available explicitly through [operator overloading](https://www.youtube.com/watch?v=cpPsfcxP4lg)
 &mdash; | [Operator overloading](https://www.youtube.com/watch?v=cpPsfcxP4lg)
 [Explicit procedure overloading](https://odin-lang.org/docs/overview/#explicit-procedure-overloading) | Implicit procedure overloading ([Implicit Poylmorphism](https://www.youtube.com/watch?v=MXNkQ5L4pLo))
 Zero is initialized | [Default struct fields](https://www.youtube.com/watch?v=2IBr0XZOPsk)
@@ -48,7 +49,7 @@ Built-in complex and quaternion types | (User-level type)
 `ptr: ^int; i := ptr^; x := &i;` | `ptr: *int; i := <<ptr; x:= *i;` 
 `proc(T) -> U` | `(T) -> U`
 `proc(a, b: int, c: string)` | `(a: int, b: int, c: string)`
-[`#soa` arrays](https://github.com/odin-lang/Odin/blob/15f5c8537942e85d25819c7799991fab73b2564a/examples/demo/demo.odin#L1745) | (User-level type through metaprogramming and operator overloading) (Video: https://www.youtube.com/watch?v=zgoqZtu15kI)
+[`#soa` data types](https://github.com/odin-lang/Odin/blob/15f5c8537942e85d25819c7799991fab73b2564a/examples/demo/demo.odin#L1745) | (User-level type through metaprogramming and operator overloading) (Video: https://www.youtube.com/watch?v=zgoqZtu15kI)
 [Enumerated arrays](https://github.com/odin-lang/Odin/blob/15f5c8537942e85d25819c7799991fab73b2564a/examples/demo/demo.odin#L1878) | &mdash;
 [Iterators through procedures](https://github.com/odin-lang/Odin/blob/15f5c8537942e85d25819c7799991fab73b2564a/examples/demo/demo.odin#L1699) | [Iterators through macros](https://www.youtube.com/watch?v=QX46eLqq1ps)
 [Ranged Fields for array compounds literals](https://github.com/odin-lang/Odin/blob/15f5c8537942e85d25819c7799991fab73b2564a/examples/demo/demo.odin#L1641) | &mdash;
