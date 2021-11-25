@@ -53,6 +53,7 @@ A list of Odin projects, libraries, wrappers and bindings.
 | [odinvk](https://github.com/atkurtul/odinvk)               | Vulkan Bindings| [![MIT](https://img.shields.io/github/license/thebirk/odin-al.svg)](https://github.com/atkurtul/odinvk/blob/master/LICENSE) 
 | [odin-nanovg](https://github.com/Skytrias/odin-nanovg) | Bindings for nanovg | |
 | [odin-freetype](https://github.com/englerj/odin-freetype) | A binding for [FreeType](https://www.freetype.org/) | [![MIT](https://img.shields.io/github/license/thebirk/odin-al.svg)](https://github.com/englerj/odin-freetype/blob/main/LICENSE) | 
+| [odin-lua-bindings](https://github.com/mp768/odin-lua-bindings) | Bindings for the [lua](https://www.lua.org/) scripting language | [![MIT](https://github.com/mp768/odin-lua-bindings/blob/main/LICENSE) |
 
 # Wrappers 
 | Name                                                      | Description                                                                                                      | License        
