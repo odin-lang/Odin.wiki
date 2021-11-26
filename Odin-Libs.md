@@ -24,6 +24,7 @@ A list of Odin projects, libraries, wrappers and bindings.
 | [odin-unittest](https://github.com/zhibog/odin-unittest) | An Odin unit testing library. | [![MIT](https://img.shields.io/github/license/zhibog/odin-unittest.svg)](https://github.com/zhibog/odin-unittest/blob/master/license.txt)
 | [microui-odin](https://github.com/oskarnp/microui-odin) | A tiny immediate-mode UI library for Odin (based on [rxi/microui](https://github.com/rxi/microui)) | [MIT](https://github.com/oskarnp/microui-odin/blob/master/LICENSE) |
 | [simple-history](https://github.com/Skytrias/simple-history) | A simple undo / redo history | [![MIT](https://img.shields.io/github/license/Skytrias/simple-history)](https://github.com/Skytrias/simple-history/blob/master/LICENSE)  |
+| [odin_file_formats](https://github.com/Kelimion/odin_file_formats) | Odin implementations of various file formats | [![BSD-3](https://img.shields.io/github/license/Kelimion/odin_file_formats)](https://github.com/Kelimion/odin_file_formats/blob/master/LICENSE.md)  |
 
 # Bindings
 | Name                                                        | Description                                             | License                    
