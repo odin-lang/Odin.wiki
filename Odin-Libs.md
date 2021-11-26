@@ -54,6 +54,8 @@ A list of Odin projects, libraries, wrappers and bindings.
 | [odin-nanovg](https://github.com/Skytrias/odin-nanovg) | Bindings for nanovg | |
 | [odin-freetype](https://github.com/englerj/odin-freetype) | A binding for [FreeType](https://www.freetype.org/) | [![MIT](https://img.shields.io/github/license/thebirk/odin-al.svg)](https://github.com/englerj/odin-freetype/blob/main/LICENSE) | 
 | [odin-lua-bindings](https://github.com/mp768/odin-lua-bindings) | Bindings for the [lua](https://www.lua.org/) scripting language | [![MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/mp768/odin-lua-bindings/blob/main/LICENSE) |
+| [odin-cue-sdk](https://github.com/Kelimion/odin-cue-sdk) | Bindings for the [Corsair CUE SDK](https://github.com/CorsairOfficial/cue-sdk) | [![Unlicense](https://img.shields.io/badge/license-Unlicense-green)](https://github.com/Kelimion/odin-cue-sdk/blob/master/corsair-cue/bindings.odin) |
+
 
 # Wrappers 
 | Name                                                      | Description                                                                                                      | License        
