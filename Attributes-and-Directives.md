@@ -75,15 +75,20 @@ Can be applied to a variable at file scope
 @(thread_local) foo: int
 ```
 * **@(private)**  
-Prevents a top level element from being exported with the package. In Odin elements beginning with '\_' will not be exported. This attribute allows you to explicitly prevent something from being exported without naming it with an '\_'.
+Prevents a top level element from being exported with the package. 
 ```odin
-package foo
-
-_this_is_private :: 0
-this_is_not :: 1
-@private
-this_is_also_private :: 2
+@(private)
+my_variable: int; // cannot be accessed outside this package.
 ```
+
+You may also make an entity private to _the file_ instead of the package.
+```odin
+@(private="file")
+my_variable: int; // cannot be accessed outside this file.
+```
+`@(private)` is equivalent to `@(private="package")`.
+
+
 * **@(deprecated=\<string\>)**  
 Mark a procedure as deprecated. Running `odin build/run/check` will print out the message for each usage of the deprecated proc.
 ```odin
