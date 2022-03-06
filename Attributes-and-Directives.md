@@ -1,3 +1,4 @@
+
 ## Attributes
 * **@(link_name = \<string\>)**  
 This attribute can be attached to variable and procedure declarations inside a `foreign` block. This specifies what the variable/proc is called in the library.  
@@ -88,6 +89,11 @@ my_variable: int; // cannot be accessed outside this file.
 ```
 `@(private)` is equivalent to `@(private="package")`.
 
+Using `//+private` in a file at the package declaration will automatically add `@(private)` to everything in the file
+```odin
+//+private
+package foo
+```
 
 * **@(deprecated=\<string\>)**  
 Mark a procedure as deprecated. Running `odin build/run/check` will print out the message for each usage of the deprecated proc.
