@@ -1,5 +1,8 @@
 A list of Odin projects, libraries, wrappers and bindings.
 
+_Note: More libraries and bindings may be found in the official [Odin vendor collection](https://github.com/odin-lang/Odin/tree/master/vendor), including improved or updated versions of some listed here._
+
+
 ### Categories:
   - [Editor Support](#editor-support)
   - [Libraries](#libraries)
