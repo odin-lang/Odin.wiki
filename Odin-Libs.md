@@ -17,6 +17,7 @@ _Note: More libraries and bindings may be found in the official [Odin vendor col
 | [flycheck-odin](https://github.com/mattt-b/flycheck-odin) | GNU/Emacs flycheck support for Odin           | [![Unlicense](https://img.shields.io/github/license/mattt-b/flycheck-odin.svg)](https://github.com/mattt-b/flycheck-odin/blob/master/LICENSE)
 | [ols](https://github.com/DanielGavin/ols)               | Odin language server                            | [![MIT](https://img.shields.io/github/license/DanielGavin/ols.svg)](https://github.com/DanielGavin/ols/blob/master/LICENSE)
 | [4coder-odin](https://github.com/Skytrias/4coder_skytrias) | 4coder customization layer for odin 
+| [odin.vim](https://github.com/Tetralux/odin.vim) | Odin highlighting for Vim | [![MIT](https://img.shields.io/github/license/Tetralux/odin.vim.svg)](https://github.com/Tetralux/odin.vim/blob/master/LICENSE)
 # Libraries
 | Name                                                    | Description                                     | License                    
 |---------------------------------------------------------|-------------------------------------------------|-----------------------
