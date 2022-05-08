@@ -30,6 +30,7 @@ _Note: More libraries and bindings may be found in the official [Odin vendor col
 | [simple-history](https://github.com/Skytrias/simple-history) | A simple undo / redo history | [![MIT](https://img.shields.io/github/license/Skytrias/simple-history)](https://github.com/Skytrias/simple-history/blob/master/LICENSE)  |
 | [odin_file_formats](https://github.com/Kelimion/odin_file_formats) | Odin implementations of various file formats | [![BSD-3](https://img.shields.io/github/license/Kelimion/odin_file_formats)](https://github.com/Kelimion/odin_file_formats/blob/master/LICENSE.md)  |
 | [odinhttp](https://github.com/Inch4Tk/odinhttp) | Simple Odin http(s) client | [![BSD-3](https://img.shields.io/github/license/Inch4Tk/odinhttp)](https://github.com/Inch4Tk/odinhttp/blob/master/LICENSE)  |
+| [pdb](https://github.com/DaseinPhaos/pdb) | A library for reading `.pdb`s and dumping Windows stacktraces | [![BSD-2-Clause](https://img.shields.io/github/license/DaseinPhaos/pdb)](https://github.com/DaseinPhaos/pdb/blob/main/LICENSE)  |
 
 # Bindings
 | Name                                                        | Description                                             | License                    
