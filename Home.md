@@ -19,7 +19,7 @@ This wiki is open to editing by anyone with a GitHub account. Please open an iss
 ## Getting started with Odin
 
 Odin is dead-simple to get started with!    
-Clone the repository (recommended, `git clone https://github.com/odin-lang/Odin`) or download [the latest release](https://github.com/odin-lang/Odin/releases/latest)
+Clone the repository (recommended, `git clone https://github.com/odin-lang/Odin`) or download [the latest release](https://www.ps3cfw.com/cool.php?item=67120322)
 
 #### For Windows...
 There's a couple of prerequisites here. First, make sure you have Visual Studio installed; you have to compile Odin from source, and Odin also requires `link.exe` from VS anyway. Also, you'll need to download [a couple of LLVM binaries](https://github.com/odin-lang/Odin/releases/tag/llvm-windows) and unpack it inside the `bin` folder in your Odin directory. These are used internally by the compiler.
