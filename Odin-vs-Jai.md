@@ -1,6 +1,6 @@
 ## Odin vs Jai
 
-Time of writing: November 2021 (previously February 2020)
+Time of writing: June 2022 (previously November 2021, February 2020)
 
 ### Similarities:
 
@@ -29,7 +29,7 @@ Pascal-family Type System | C-family Type System
 [Modula/Go style directory-based package system](https://odin-lang.org/docs/overview/#packages) | File-based library system
 [Discriminated `union` type](https://odin-lang.org/docs/overview/#unions) | &mdash;
 [`bit_set`](https://odin-lang.org/docs/overview/#bit-sets) | &mdash;
-[`cstring`](https://odin-lang.org/docs/overview/#cstring-type) | `*u8` (not equivalent)
+[`cstring`](https://odin-lang.org/docs/overview/#cstring-type) | `*u8` (not semantically equivalent because it is not denoting a string type nor is it stating the value is NUL terminated)
 [`distinct` type](https://odin-lang.org/docs/overview/#distinct-types) declarations | &mdash;
 Built-in [`map` type](https://odin-lang.org/docs/overview/#maps) | (User-level type)
 [Slicing notation](https://odin-lang.org/docs/overview/#slices) like Python/Go `[lo:hi]` | &mdash;
@@ -53,7 +53,7 @@ Built-in complex and quaternion types | (User-level type)
 [Enumerated arrays](https://github.com/odin-lang/Odin/blob/15f5c8537942e85d25819c7799991fab73b2564a/examples/demo/demo.odin#L1878) | &mdash;
 [Iterators through procedures](https://github.com/odin-lang/Odin/blob/15f5c8537942e85d25819c7799991fab73b2564a/examples/demo/demo.odin#L1699) | [Iterators through macros](https://www.youtube.com/watch?v=QX46eLqq1ps)
 [Ranged Fields for array compounds literals](https://github.com/odin-lang/Odin/blob/15f5c8537942e85d25819c7799991fab73b2564a/examples/demo/demo.odin#L1641) | &mdash;
-[Implicit Selector Expressions](https://github.com/odin-lang/Odin/blob/15f5c8537942e85d25819c7799991fab73b2564a/examples/demo/demo.odin#L1235) `.A`
+[Implicit Selector Expressions](https://github.com/odin-lang/Odin/blob/15f5c8537942e85d25819c7799991fab73b2564a/examples/demo/demo.odin#L1235) `.A` | Implicit Selector Expressions `.A` (originally did not)
 [`#partial switch`](https://github.com/odin-lang/Odin/blob/15f5c8537942e85d25819c7799991fab73b2564a/examples/demo/demo.odin#L1265) | [`#complete if cond == {`](https://www.youtube.com/watch?v=yJukJS81o-k)
 &mdash; | [Hygenic Macros](https://www.youtube.com/watch?v=QX46eLqq1ps)
 &mdash; | `#body_text`
