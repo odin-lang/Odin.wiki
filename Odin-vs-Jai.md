@@ -32,7 +32,7 @@ Pascal-family Type System | C-family Type System
 [`cstring`](https://odin-lang.org/docs/overview/#cstring-type) | `*u8` (not semantically equivalent because it is not denoting a string type nor is it stating the value is NUL terminated)
 [`distinct` type](https://odin-lang.org/docs/overview/#distinct-types) declarations | &mdash;
 Built-in [`map` type](https://odin-lang.org/docs/overview/#maps) | (User-level type)
-[Slicing notation](https://odin-lang.org/docs/overview/#slices) like Python/Go `[lo:hi]` | &mdash;
+[Slicing notation](https://odin-lang.org/docs/overview/#slices) like Python/Go `[lo:hi]` | Use of pointer arithmetic and wrapper procedures
 [`where` clauses](https://odin-lang.org/docs/overview/#where-clauses) for procedure and record types | [`#modify` metaprogramming](https://www.youtube.com/watch?v=b5ATngfKQP4)
 [`switch` statements](https://odin-lang.org/docs/overview/#switch-statement) which allow for multiple cases, ranges, and `any`/`union` types | [`if cond=={ case x:`](https://www.youtube.com/watch?v=yJukJS81o-k)
 Explicit parameter declaration with `for val, idx in array{}` | Implicit parameter declaration with `for array { val, idx := it, it_index; }`,<br>as well as explicit `for val, index : array {}`
