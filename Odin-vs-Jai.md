@@ -47,7 +47,7 @@ Zero is initialized | [Default struct fields](https://www.youtube.com/watch?v=2I
 Built-in complex and quaternion types | (User-level type)
 `rawptr` | `*void`
 `ptr: ^int; i := ptr^; x := &i;` | `ptr: *int; i := <<ptr; x:= *i;` 
-`proc(T) -> U` | `(T) -> U`
+`proc(T) -> U` | `(T) -> U` (to see proof of the ambiguity: https://gist.github.com/gingerBill/27aec0cd434f2be58d024dccef6e8d13)
 `proc(a, b: int, c: string)` | `(a: int, b: int, c: string)`
 [`#soa` data types](https://github.com/odin-lang/Odin/blob/15f5c8537942e85d25819c7799991fab73b2564a/examples/demo/demo.odin#L1745) | (User-level type through metaprogramming and operator overloading) (Video: https://www.youtube.com/watch?v=zgoqZtu15kI)
 [Enumerated arrays](https://github.com/odin-lang/Odin/blob/15f5c8537942e85d25819c7799991fab73b2564a/examples/demo/demo.odin#L1878) | &mdash;
