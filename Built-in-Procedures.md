@@ -19,6 +19,7 @@ Compiler Defined
 * `clamp`
 * `#assert`
 * `#location`
+* `#simd`
 
 Library Defined
 * `init_global_temporary_allocator`
