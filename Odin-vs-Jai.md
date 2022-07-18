@@ -2,6 +2,16 @@
 
 Time of writing: June 2022 (previously November 2021, February 2020)
 
+### Commentary
+
+[Jonathan Blow](https://en.wikipedia.org/wiki/Jonathan_Blow)'s [language talk](https://www.youtube.com/watch?v=TH9VCN6UkyQ) was a minor inspiration, and thus his language Jai, of which Ginger Bill is quite open about. One of the main reasons people compare the two languages is purely regarding the similarity of the declaration syntax. From a semantic standpoint, the programming languages are quite different (Jai being very C++ like, and Odin being more Pascal/Go like). It is regularly asked about it which is why the above minor table was produced for people to understand the differences at a glance.
+
+The declaration syntax is similar to Jai's but Blow didn't invent it, and in fact took it from [Sean Barrett](https://nothings.org/). And with a little research, you can find that it was [Rob Pike](https://en.wikipedia.org/wiki/Rob_Pike) who first invented that syntax back in the early '90s for [Newsqueak](https://swtch.com/~rsc/thread/newsqueak.pdf) and [Limbo](https://en.wikipedia.org/wiki/Limbo_(programming_language)). 
+
+Some of the similarities that Odin and Jai hold are not unique to either and can be found in earlier languages. `using` is a good example of this in that Ginger Bill was originally going to have [`with`](https://en.wikipedia.org/wiki/Pascal_(programming_language)#Pointer_types) from [Pascal](https://en.wikipedia.org/wiki/Pascal_(programming_language)), but seeing how Jon applied that idea to "live variables" was pretty clever. And the uninitialized value `---` syntax is copied from Jai but it turned out to be a life saver because it was reused as the declaration syntax for (foreign) procedures without a body. The declaration syntax of Odin was changed for a week to a more conventional `proc main()` syntax because it was thought the problem was unsolvable until it was realized this token could be used for that purpose. Hypothetically if Odin was to change its declaration syntax to a more [qualifier-focused](https://www.gingerbill.org/article/2018/03/12/on-the-aesthetics-of-the-syntax-of-declarations/), it could be made to look more like Go or Rust in its declaration syntax without changing the AST layout whatsoever, and many of the comparisons to Jai would completely disappear.
+
+Other than that, Odin and Jai are very different languages with very different philosophies behind them.
+
 ### Similarities:
 
 * [Named-Focused Declaration Syntax](https://www.gingerbill.org/article/2018/03/12/on-the-aesthetics-of-the-syntax-of-declarations/)
@@ -47,6 +57,7 @@ Zero is initialized | [Default struct fields](https://www.youtube.com/watch?v=2I
 Built-in complex and quaternion types | (User-level type)
 `rawptr` | `*void`
 `ptr: ^int; i := ptr^; x := &i;` | `ptr: *int; i := <<ptr; x:= *i;` 
+`p: [^]int; q := p[i:]` ([multi-pointers](https://odin-lang.org/docs/overview/#multi-pointers)) | `p: *int; q := p + 1;` (pointer arithmetic)
 `proc(T) -> U` | `(T) -> U` (to see proof of the ambiguity: https://gist.github.com/gingerBill/27aec0cd434f2be58d024dccef6e8d13)
 `proc(a, b: int, c: string)` | `(a: int, b: int, c: string)`
 [`#soa` data types](https://github.com/odin-lang/Odin/blob/15f5c8537942e85d25819c7799991fab73b2564a/examples/demo/demo.odin#L1745) | (User-level type through metaprogramming and operator overloading) (Video: https://www.youtube.com/watch?v=zgoqZtu15kI)
@@ -57,13 +68,3 @@ Built-in complex and quaternion types | (User-level type)
 [`#partial switch`](https://github.com/odin-lang/Odin/blob/15f5c8537942e85d25819c7799991fab73b2564a/examples/demo/demo.odin#L1265) | [`#complete if cond == {`](https://www.youtube.com/watch?v=yJukJS81o-k)
 &mdash; | [Hygenic Macros](https://www.youtube.com/watch?v=QX46eLqq1ps)
 &mdash; | `#run_and_insert`
-
-### Commentary
-
-[Jonathan Blow](https://en.wikipedia.org/wiki/Jonathan_Blow)'s [language talk](https://www.youtube.com/watch?v=TH9VCN6UkyQ) was a minor inspiration, and thus his language Jai, of which Ginger Bill is quite open about. One of the main reasons people compare the two languages is purely regarding the similarity of the declaration syntax. From a semantic standpoint, the programming languages are quite different (Jai being very C++ like, and Odin being more Pascal/Go like). It is regularly asked about it which is why the above minor table was produced for people to understand the differences at a glance.
-
-The declaration syntax is similar to Jai's but Blow didn't invent it, and in fact took it from [Sean Barrett](https://nothings.org/). And with a little research, you can find that it was [Rob Pike](https://en.wikipedia.org/wiki/Rob_Pike) who first invented that syntax back in the early '90s for [Newsqueak](https://swtch.com/~rsc/thread/newsqueak.pdf) and [Limbo](https://en.wikipedia.org/wiki/Limbo_(programming_language)). 
-
-Some of the similarities that Odin and Jai hold are not unique to either and can be found in earlier languages. `using` is a good example of this in that Ginger Bill was originally going to have [`with`](https://en.wikipedia.org/wiki/Pascal_(programming_language)#Pointer_types) from [Pascal](https://en.wikipedia.org/wiki/Pascal_(programming_language)), but seeing how Jon applied that idea to "live variables" was pretty clever. And the uninitialized value `---` syntax is copied from Jai but it turned out to be a life saver because it was reused as the declaration syntax for (foreign) procedures without a body. The declaration syntax of Odin was changed for a week to a more conventional `proc main()` syntax because it was thought the problem was unsolvable until it was realized this token could be used for that purpose.
-
-Other than that, Odin and Jai are very different languages with very different philosophies behind them.
