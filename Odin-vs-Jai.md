@@ -4,7 +4,7 @@ Time of writing: June 2022 (previously November 2021, February 2020)
 
 ### Commentary
 
-[Jonathan Blow](https://en.wikipedia.org/wiki/Jonathan_Blow)'s [language talk](https://www.youtube.com/watch?v=TH9VCN6UkyQ) was a minor inspiration, and thus his language Jai, of which Ginger Bill is quite open about. One of the main reasons people compare the two languages is purely regarding the similarity of the declaration syntax. From a semantic standpoint, the programming languages are quite different (Jai being very C++ like, and Odin being more Pascal/Go like). It is regularly asked about it which is why the above minor table was produced for people to understand the differences at a glance.
+[Jonathan Blow](https://en.wikipedia.org/wiki/Jonathan_Blow)'s [language talk](https://www.youtube.com/watch?v=TH9VCN6UkyQ) was a minor inspiration, and thus his language Jai, of which Ginger Bill is quite open about. One of the main reasons people compare the two languages is purely regarding the similarity of the declaration syntax. From a semantic standpoint, the programming languages are quite different (Jai being very C++ like, and Odin being more Pascal/Go like). It is regularly asked about it which is why the minor table below was produced for people to understand the differences at a glance.
 
 The declaration syntax is similar to Jai's but Blow didn't invent it, and in fact took it from [Sean Barrett](https://nothings.org/). And with a little research, you can find that it was [Rob Pike](https://en.wikipedia.org/wiki/Rob_Pike) who first invented that syntax back in the early '90s for [Newsqueak](https://swtch.com/~rsc/thread/newsqueak.pdf) and [Limbo](https://en.wikipedia.org/wiki/Limbo_(programming_language)). 
 
