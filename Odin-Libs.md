@@ -26,11 +26,12 @@ _Note: More libraries and bindings may be found in the official [Odin vendor col
 | [odin-json](https://github.com/bpunsky/odin-json)       | An Odin-native parser for JSON with (un-)marshalling | [![Missing](https://img.shields.io/github/license/bpunsky/odin-json.svg)](https://github.com/bpunsky/odin-json/blob/master/LICENSE) 
 | [bindgen](https://github.com/Breush/odin-binding-generator) | An Odin library to convert a C header file into an Odin binding file. | [![MIT](https://img.shields.io/github/license/Breush/odin-binding-generator.svg)](https://github.com/Breush/odin-binding-generator/blob/master/license.txt)
 | [odin-unittest](https://github.com/zhibog/odin-unittest) | An Odin unit testing library. | [![MIT](https://img.shields.io/github/license/zhibog/odin-unittest.svg)](https://github.com/zhibog/odin-unittest/blob/master/license.txt)
-| [microui-odin](https://github.com/oskarnp/microui-odin) | A tiny immediate-mode UI library for Odin (based on [rxi/microui](https://github.com/rxi/microui)) | [MIT](https://github.com/oskarnp/microui-odin/blob/master/LICENSE) |
+| [microui-odin](https://github.com/oskarnp/microui-odin) | A tiny immediate-mode UI library for Odin (based on [rxi/microui](https://github.com/rxi/microui)) | [![MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/oskarnp/microui-odin/blob/master/LICENSE) |
 | [simple-history](https://github.com/Skytrias/simple-history) | A simple undo / redo history | [![MIT](https://img.shields.io/github/license/Skytrias/simple-history)](https://github.com/Skytrias/simple-history/blob/master/LICENSE)  |
 | [odin_file_formats](https://github.com/Kelimion/odin_file_formats) | Odin implementations of various file formats | [![BSD-3](https://img.shields.io/github/license/Kelimion/odin_file_formats)](https://github.com/Kelimion/odin_file_formats/blob/master/LICENSE.md)  |
 | [odinhttp](https://github.com/Inch4Tk/odinhttp) | Simple Odin http(s) client | [![BSD-3](https://img.shields.io/github/license/Inch4Tk/odinhttp)](https://github.com/Inch4Tk/odinhttp/blob/master/LICENSE)  |
 | [pdb](https://github.com/DaseinPhaos/pdb) | A library for reading `.pdb`s and dumping Windows stacktraces | [![BSD-2-Clause](https://img.shields.io/github/license/DaseinPhaos/pdb)](https://github.com/DaseinPhaos/pdb/blob/main/LICENSE)  |
+| [ads1256-odin](https://github.com/Platin21/ads1256-odin) | Driver for Ti ADS1256 | [![MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/Platin21/odin-bcm2835/blob/main/LICENSE) |
 
 # Bindings
 | Name                                                        | Description                                             | License                    
@@ -56,13 +57,14 @@ _Note: More libraries and bindings may be found in the official [Odin vendor col
 | [spirv.odin](https://github.com/Vironacorus/spirv.odin/blob/main/spirv.odin) | A binding for [spirv.h](https://github.com/KhronosGroup/SPIRV-Headers/blob/master/include/spirv/1.0/spirv.h) from [SPIRV Headers](https://github.com/KhronosGroup/SPIRV-Headers/)| ![Unlicense](https://img.shields.io/github/license/KhronosGroup/SPIRV-Headers)
 | [glslang.odin](https://github.com/Vironacorus/glslang.odin/blob/main/glslang.odin) | A binding for [glslang](https://github.com/KhronosGroup/glslang/)| ![Unlicense](https://img.shields.io/github/license/KhronosGroup/glslang)
 | [odin-objc](https://github.com/Platin21/odin-objc) | Bindings for the objc 2.0 runtime | ![MIT](https://img.shields.io/badge/license-MIT-green)
-| [odin-clang](https://github.com/Platin21/odin-clang) | Bindings for libClang for Odin | 
+| [odin-clang](https://github.com/Platin21/odin-clang) | Bindings for libClang for Odin | ![MIT](https://img.shields.io/badge/license-MIT-green) |
 | [odin-tracy](https://github.com/oskarnp/odin-tracy) | Bindings for the Tracy profiler | [![BSD-2-Clause](https://img.shields.io/github/license/oskarnp/odin-tracy.svg)](https://github.com/oskarnp/odin-tracy/blob/master/LICENSE) 
 | [odinvk](https://github.com/atkurtul/odinvk)               | Vulkan Bindings| [![MIT](https://img.shields.io/github/license/thebirk/odin-al.svg)](https://github.com/atkurtul/odinvk/blob/master/LICENSE) 
 | [odin-nanovg](https://github.com/Skytrias/odin-nanovg) | Bindings for nanovg | |
 | [odin-freetype](https://github.com/englerj/odin-freetype) | A binding for [FreeType](https://www.freetype.org/) | [![MIT](https://img.shields.io/github/license/thebirk/odin-al.svg)](https://github.com/englerj/odin-freetype/blob/main/LICENSE) | 
 | [odin-lua-bindings](https://github.com/mp768/odin-lua-bindings) | Bindings for the [lua](https://www.lua.org/) scripting language | [![MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/mp768/odin-lua-bindings/blob/main/LICENSE) |
 | [odin-cue-sdk](https://github.com/Kelimion/odin-cue-sdk) | Bindings for the [Corsair CUE SDK](https://github.com/CorsairOfficial/cue-sdk) | [![Unlicense](https://img.shields.io/badge/license-Unlicense-green)](https://github.com/Kelimion/odin-cue-sdk/blob/master/corsair-cue/bindings.odin) |
+| [odin-bcm2835](https://github.com/Platin21/odin-bcm2835/tree/main) | Bindings for BCM2835 Broadcom chip/raspberry pi1/2/3/4 | [![MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/Platin21/odin-bcm2835/blob/main/LICENSE) |
 
 
 # Wrappers 
