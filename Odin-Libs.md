@@ -32,6 +32,11 @@ _Note: More libraries and bindings may be found in the official [Odin vendor col
 | [odinhttp](https://github.com/Inch4Tk/odinhttp) | Simple Odin http(s) client | [![BSD-3](https://img.shields.io/github/license/Inch4Tk/odinhttp)](https://github.com/Inch4Tk/odinhttp/blob/master/LICENSE)  |
 | [pdb](https://github.com/DaseinPhaos/pdb) | A library for reading `.pdb`s and dumping Windows stacktraces | [![BSD-2-Clause](https://img.shields.io/github/license/DaseinPhaos/pdb)](https://github.com/DaseinPhaos/pdb/blob/main/LICENSE)  |
 | [ads1256-odin](https://github.com/Platin21/ads1256-odin) | Driver for Ti ADS1256 | [![MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/Platin21/odin-bcm2835/blob/main/LICENSE) |
+| [ads1256-odin](https://github.com/Platin21/ads1256-odin) | Driver for Ti ADS1256 | [![MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/Platin21/odin-bcm2835/blob/main/LICENSE) |
+| [mani](https://github.com/DragosPopse/mani) | Lua bidirectional bindings generator | 
+| [odin-build](https://github.com/DragosPopse/odin-build) | Build system for Odin | 
+| [glcache](https://github.com/DragosPopse/glcache) | Cached OpenGL calls | 
+| [marshmallow](https://github.com/DragosPopse/marshmallow) | WIP Game Engine written in pure Odin | 
 
 # Bindings
 | Name                                                        | Description                                             | License                    
