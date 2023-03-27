@@ -22,7 +22,7 @@ Odin is dead-simple to get started with!
 Clone the repository (recommended, `git clone https://github.com/odin-lang/Odin`) or download [the latest release](https://www.ps3cfw.com/cool.php?item=67120322)
 
 #### For Windows...
-There's a couple of prerequisites here. First, make sure you have Visual Studio installed; you have to compile Odin from source, and Odin also requires `link.exe` from VS anyway. Also, you'll need to download [a couple of LLVM binaries](https://github.com/odin-lang/Odin/releases/tag/llvm-windows) and unpack it inside the `bin` folder in your Odin directory. These are used internally by the compiler.
+There's a couple of prerequisites here. First, make sure you have Visual Studio installed; you have to compile Odin from source, and Odin also requires `link.exe` from VS anyway. Also, you'll need to download [a couple of LLVM binaries](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip) and unpack it inside the `bin` folder in your Odin directory. These are used internally by the compiler.
 
 Now, it's time to build Odin and get started! Open the X64 Visual Studio command prompt ([if you don't typically use it, here's how to find it](https://docs.microsoft.com/en-us/dotnet/framework/tools/developer-command-prompt-for-vs)) and navigate to the directory where you downloaded Odin. Run the `build.bat` file, and you should have a successfully built Odin compiler!
 
