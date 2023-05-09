@@ -29,7 +29,7 @@ Now, it's time to build Odin and get started! Open the X64 Visual Studio command
 To use Odin `link.exe` is required to be in the PATH of the callee as mentioned, this can either be achieved by calling Odin from the X64 Visual Studio command prompt or by calling the vcvarsall.bat (with x64 as an argument) script either in your shell or in your build script.
 
 #### For Mac and *Nix...
-For Linux, make sure you have `llvm` and `clang` installed through your package managers.    
+For Linux, make sure you have `llvm` and `clang` installed through your package managers. Note that your package manager might provide the LLVM headers in a separate package, which you'll need.   
 For macOS, make sure you've installed the Xcode command-line tools (`xcode-select --install`), then install LLVM. If you use [Homebrew](https://brew.sh/), you can run `brew install llvm@11` to do this.
 
 Homebrew will not add LLVM to the PATH, run `echo 'export PATH="/usr/local/opt/llvm@11/bin:$PATH"' >> ~/.bash_profile` to add LLVM to your PATH. Then run `source ~/.bash_profile` to update your PATH variable in the current terminal session.
