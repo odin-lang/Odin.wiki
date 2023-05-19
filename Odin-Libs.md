@@ -18,6 +18,8 @@ _Note: More libraries and bindings may be found in the official [Odin vendor col
 | [ols](https://github.com/DanielGavin/ols)               | Odin language server                            | [![MIT](https://img.shields.io/github/license/DanielGavin/ols.svg)](https://github.com/DanielGavin/ols/blob/master/LICENSE)
 | [4coder-odin](https://github.com/Skytrias/4coder_skytrias) | 4coder customization layer for odin 
 | [odin.vim](https://github.com/Tetralux/odin.vim) | Odin highlighting for Vim | [![MIT](https://img.shields.io/github/license/Tetralux/odin.vim.svg)](https://github.com/Tetralux/odin.vim/blob/master/LICENSE)
+| [tree-sitter-odin](https://github.com/amaanq/tree-sitter-odin) | Odin Tree-sitter grammar | [![MIT](https://img.shields.io/github/license/DanielGavin/ols.svg)](https://github.com/ap29600/tree-sitter-odin/blob/main/LICENSE)
+
 # Libraries
 | Name                                                    | Description                                     | License                    
 |---------------------------------------------------------|-------------------------------------------------|-----------------------
@@ -29,14 +31,16 @@ _Note: More libraries and bindings may be found in the official [Odin vendor col
 | [microui-odin](https://github.com/oskarnp/microui-odin) | A tiny immediate-mode UI library for Odin (based on [rxi/microui](https://github.com/rxi/microui)) | [![MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/oskarnp/microui-odin/blob/master/LICENSE) |
 | [simple-history](https://github.com/Skytrias/simple-history) | A simple undo / redo history | [![MIT](https://img.shields.io/github/license/Skytrias/simple-history)](https://github.com/Skytrias/simple-history/blob/master/LICENSE)  |
 | [odin_file_formats](https://github.com/Kelimion/odin_file_formats) | Odin implementations of various file formats | [![BSD-3](https://img.shields.io/github/license/Kelimion/odin_file_formats)](https://github.com/Kelimion/odin_file_formats/blob/master/LICENSE.md)  |
+| [odin-ini-parser](https://github.com/laytan/odin-ini-parser) | .INI file parser | [![MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/laytan/odin-ini-parser/blob/main/LICENSE) |
 | [odinhttp](https://github.com/Inch4Tk/odinhttp) | Simple Odin http(s) client | [![BSD-3](https://img.shields.io/github/license/Inch4Tk/odinhttp)](https://github.com/Inch4Tk/odinhttp/blob/master/LICENSE)  |
+| [odin-http](https://github.com/laytan/odin-http) | HTTP server & client | [![MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/laytan/odin-http) |
 | [pdb](https://github.com/DaseinPhaos/pdb) | A library for reading `.pdb`s and dumping Windows stacktraces | [![BSD-2-Clause](https://img.shields.io/github/license/DaseinPhaos/pdb)](https://github.com/DaseinPhaos/pdb/blob/main/LICENSE)  |
 | [ads1256-odin](https://github.com/Platin21/ads1256-odin) | Driver for Ti ADS1256 | [![MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/Platin21/odin-bcm2835/blob/main/LICENSE) |
 | [ads1256-odin](https://github.com/Platin21/ads1256-odin) | Driver for Ti ADS1256 | [![MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/Platin21/odin-bcm2835/blob/main/LICENSE) |
 | [mani](https://github.com/DragosPopse/mani) | Lua bidirectional bindings generator | 
 | [odin-build](https://github.com/DragosPopse/odin-build) | Build system for Odin | 
 | [glcache](https://github.com/DragosPopse/glcache) | Cached OpenGL calls | 
-| [marshmallow](https://github.com/DragosPopse/marshmallow) | WIP Game Engine written in pure Odin | 
+| [marshmallow](https://github.com/DragosPopse/marshmallow) | WIP Game Engine written in pure Odin |
 
 # Bindings
 | Name                                                        | Description                                             | License                    
