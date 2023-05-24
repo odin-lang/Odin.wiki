@@ -75,6 +75,7 @@ _Note: More libraries and bindings may be found in the official [Odin vendor col
 | [odin-cue-sdk](https://github.com/Kelimion/odin-cue-sdk) | Bindings for the [Corsair CUE SDK](https://github.com/CorsairOfficial/cue-sdk) | [![Unlicense](https://img.shields.io/badge/license-Unlicense-green)](https://github.com/Kelimion/odin-cue-sdk/blob/master/corsair-cue/bindings.odin) |
 | [odin-bcm2835](https://github.com/Platin21/odin-bcm2835/tree/main) | Bindings for BCM2835 Broadcom chip/raspberry pi1/2/3/4 | [![MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/Platin21/odin-bcm2835/blob/main/LICENSE) |
 | [odin-mimalloc](https://github.com/jakubtomsu/odin-mimalloc) | Bindings for [mimalloc](https://github.com/microsoft/mimalloc) | [![MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/jakubtomsu/odin-mimalloc/blob/main/LICENSE) |
+| [odin-mysql](https://github.com/laytan/odin-mysql) | Bindings for MySQL Client | [![MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/laytan/odin-mysql/blob/main/LICENSE) |
 
 
 # Wrappers 
