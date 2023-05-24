@@ -42,6 +42,7 @@ _Note: More libraries and bindings may be found in the official [Odin vendor col
 | [glcache](https://github.com/DragosPopse/glcache) | Cached OpenGL calls | 
 | [marshmallow](https://github.com/DragosPopse/marshmallow) | WIP Game Engine written in pure Odin |
 | [odin-snowflake](https://github.com/laytan/odin-snowflake) | Twitter Snowflake UID generation | [![MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/laytan/odin-snowflake/blob/main/LICENSE)
+| [odin-pattern](https://github.com/laytan/odin-pattern) | Odin implementation of Lua patterns (their regex alternative) | [![MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/laytan/odin-pattern/blob/main/LICENSE)
 
 # Bindings
 | Name                                                        | Description                                             | License                    
