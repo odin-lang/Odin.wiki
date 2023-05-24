@@ -41,6 +41,7 @@ _Note: More libraries and bindings may be found in the official [Odin vendor col
 | [odin-build](https://github.com/DragosPopse/odin-build) | Build system for Odin | 
 | [glcache](https://github.com/DragosPopse/glcache) | Cached OpenGL calls | 
 | [marshmallow](https://github.com/DragosPopse/marshmallow) | WIP Game Engine written in pure Odin |
+| [odin-snowflake](https://github.com/laytan/odin-snowflake) | Twitter Snowflake UID generation | [![MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/laytan/odin-snowflake/blob/main/LICENSE)
 
 # Bindings
 | Name                                                        | Description                                             | License                    
