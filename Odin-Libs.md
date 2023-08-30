@@ -48,6 +48,7 @@ _Note: More libraries and bindings may be found in the official [Odin vendor col
 # Bindings
 | Name                                                        | Description                                             | License                    
 |-------------------------------------------------------------|---------------------------------------------------------|-----------------
+| [odin-ufbx](https://github.com/cshenton/odin-ufbx)          | A binding for [ufbx](https://github.com/ufbx/ufbx)      | [![Unlicense](https://img.shields.io/github/license/cshenton/odin-ufbx.svg)](https://github.com/cshenton/odin-ufbx/blob/master/LICENSE)
 | [odin-al](https://github.com/thebirk/odin-al)               | A binding for [OpenAL](https://www.openal.org)          | [![MIT](https://img.shields.io/github/license/thebirk/odin-al.svg)](https://github.com/thebirk/odin-al/blob/master/LICENSE) 
 | [odin-termbox](https://github.com/thebirk/odin-termbox)     | A binding for [termbox](https://github.com/nsf/termbox) | [![MIT](https://img.shields.io/github/license/thebirk/odin-termbox.svg)](https://github.com/thebirk/odin-termbox/blob/master/LICENSE) 
 | [odin-glfw](https://github.com/vassvik/odin-glfw)           | A binding for [GLFW](https://www.glfw.org/)             | [![Unknown](https://img.shields.io/github/license/vassvik/odin-glfw.svg)](https://github.com/vassvik/odin-glfw/blob/master/LICENSE) 
