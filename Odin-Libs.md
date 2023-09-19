@@ -44,6 +44,7 @@ _Note: More libraries and bindings may be found in the official [Odin vendor col
 | [odin-snowflake](https://github.com/laytan/odin-snowflake) | Twitter Snowflake UID generation | [![MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/laytan/odin-snowflake/blob/main/LICENSE)
 | [odin-pattern](https://github.com/laytan/odin-pattern) | Odin implementation of Lua patterns (their regex alternative) | [![MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/laytan/odin-pattern/blob/main/LICENSE)
 | [odin-ldtk](https://github.com/jakubtomsu/odin-ldtk) | Odin [LDtk](https://ldtk.io/) loader | [![MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/jakubtomsu/odin-ldtk/blob/main/LICENSE)
+| [odin-lbp-serialization](https://github.com/jakubtomsu/odin-lbp-serialization) | Binary LBP serialization | [![MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/jakubtomsu/odin-lbp-serialization/blob/main/LICENSE)
 
 # Bindings
 | Name                                                        | Description                                             | License                    
