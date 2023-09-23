@@ -84,6 +84,7 @@ _Note: More libraries and bindings may be found in the official [Odin vendor col
 | [odin-lz4](https://github.com/jakubtomsu/odin-lz4) | Bindings for [LZ4](https://github.com/lz4/lz4) compression library | [![BSD-2-Clause](https://img.shields.io/github/license/jakubtomsu/odin-lz4.svg)](https://github.com/jakubtomsu/odin-lz4/blob/main/LICENSE) |
 | [odin-fmod](https://github.com/jakubtomsu/odin-fmod) | Bindings for [FMOD](https://www.fmod.com/) | [![MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/jakubtomsu/odin-fmod/blob/main/LICENSE) |
 | [odin-steamworks](https://github.com/jakubtomsu/odin-steamworks) | Bindings for [Steamworks SDK](https://partner.steamgames.com/doc/sdk) | [![MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/jakubtomsu/odin-steamworks/blob/main/LICENSE) |
+| [odin-bfd](https://github.com/wardjm/odin-bfd) | Bindings for [libbfd](https://github.com/CyberGrandChallenge/binutils/tree/master/bfd) | [![GPLv2](https://img.shields.io/badge/license-GPLv2-green)](https://github.com/wardjm/odin-bfd/blob/main/LICENSE) |
 
 
 # Wrappers 
