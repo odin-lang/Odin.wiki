@@ -45,6 +45,7 @@ _Note: More libraries and bindings may be found in the official [Odin vendor col
 | [odin-pattern](https://github.com/laytan/odin-pattern) | Odin implementation of Lua patterns (their regex alternative) | [![MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/laytan/odin-pattern/blob/main/LICENSE)
 | [odin-ldtk](https://github.com/jakubtomsu/odin-ldtk) | Odin [LDtk](https://ldtk.io/) loader | [![MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/jakubtomsu/odin-ldtk/blob/main/LICENSE)
 | [jobs](https://github.com/jakubtomsu/jobs) | Job system | [![MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/jakubtomsu/jobs/blob/main/LICENSE)
+| [odin-vox](https://github.com/jakubtomsu/odin-vox) | MagicaVoxel .vox file loader | [![MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/jakubtomsu/odin-vox/blob/main/LICENSE)
 
 # Bindings
 | Name                                                        | Description                                             | License                    
