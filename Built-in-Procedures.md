@@ -1,1 +1,1 @@
-https://pkg.odin-lang.org/core/builtin/
+https://pkg.odin-lang.org/base/builtin/
