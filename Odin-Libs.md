@@ -47,6 +47,7 @@ _Note: More libraries and bindings may be found in the official [Odin vendor col
 | [jobs](https://github.com/jakubtomsu/jobs) | Job system | [![MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/jakubtomsu/jobs/blob/main/LICENSE)
 | [odin-vox](https://github.com/jakubtomsu/odin-vox) | MagicaVoxel .vox file loader | [![MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/jakubtomsu/odin-vox/blob/main/LICENSE)
 | [graphql-parser](https://github.com/thetarnav/odin-graphql-parser) | GraphQL language parser | [![MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/thetarnav/odin-graphql-parser/blob/main/license)
+| [odin-uuid](https://github.com/Feoramund/odin-uuid) | RFC 4122 UUID library | [![BSD-3](https://img.shields.io/github/license/Feoramund/odin-uuid)](https://github.com/Feoramund/odin-uuid/blob/master/LICENSE)  |
 
 # Bindings
 | Name                                                        | Description                                             | License                    
