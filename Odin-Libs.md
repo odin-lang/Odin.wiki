@@ -89,6 +89,7 @@ _Note: More libraries and bindings may be found in the official [Odin vendor col
 | [odin-fmod](https://github.com/jakubtomsu/odin-fmod) | Bindings for [FMOD](https://www.fmod.com/) | [![MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/jakubtomsu/odin-fmod/blob/main/LICENSE) |
 | [odin-steamworks](https://github.com/jakubtomsu/odin-steamworks) | Bindings for [Steamworks SDK](https://partner.steamgames.com/doc/sdk) | [![MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/jakubtomsu/odin-steamworks/blob/main/LICENSE) |
 | [odin-bfd](https://github.com/wardjm/odin-bfd) | Bindings for [libbfd](https://github.com/CyberGrandChallenge/binutils/tree/master/bfd) | [![GPLv2](https://img.shields.io/badge/license-GPLv2-green)](https://github.com/wardjm/odin-bfd/blob/main/LICENSE) |
+| [odin-editline](https://github.com/Feoramund/odin-editline) | A binding for [editline](https://github.com/troglobit/editline), an alternative to GNU readline | [![BSD-3](https://img.shields.io/github/license/Feoramund/odin-editline)](https://github.com/Feoramund/odin-editline/blob/master/LICENSE)  |
 
 
 # Wrappers 
