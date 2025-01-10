@@ -37,7 +37,7 @@ Publicly Available | Private Beta Only (Currently)
 [Strong Typed with virtually no implicit conversions](https://odin-lang.org/docs/overview/#type-conversion) | Many implicit conversions similar to C++
 Pascal-family Type System | C-family Type System
 [Modula/Go style directory-based package system](https://odin-lang.org/docs/overview/#packages) | File-based library system
-[Discriminated `union` type](https://odin-lang.org/docs/overview/#unions) | &mdash;
+[Discriminated `union` type](https://odin-lang.org/docs/overview/#unions) | `Tagged_Union` (User-level type);
 [`bit_set`](https://odin-lang.org/docs/overview/#bit-sets) | &mdash;
 [`cstring`](https://odin-lang.org/docs/overview/#cstring-type) | `*u8` (not semantically equivalent because it is not denoting a string type nor is it stating the value is NUL terminated)
 [`distinct` type](https://odin-lang.org/docs/overview/#distinct-types) declarations | `#type,distinct` directive
