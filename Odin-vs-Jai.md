@@ -40,7 +40,7 @@ Pascal-family Type System | C-family Type System
 [Discriminated `union` type](https://odin-lang.org/docs/overview/#unions) | &mdash;
 [`bit_set`](https://odin-lang.org/docs/overview/#bit-sets) | &mdash;
 [`cstring`](https://odin-lang.org/docs/overview/#cstring-type) | `*u8` (not semantically equivalent because it is not denoting a string type nor is it stating the value is NUL terminated)
-[`distinct` type](https://odin-lang.org/docs/overview/#distinct-types) declarations | &mdash;
+[`distinct` type](https://odin-lang.org/docs/overview/#distinct-types) declarations | `#type,distinct` directive;
 Built-in [`map` type](https://odin-lang.org/docs/overview/#maps) | (User-level type)
 [Slicing notation](https://odin-lang.org/docs/overview/#slices) like Python/Go `[lo:hi]` | Use of pointer arithmetic and wrapper procedures
 [`where` clauses](https://odin-lang.org/docs/overview/#where-clauses) for procedure and record types | [`#modify` metaprogramming](https://www.youtube.com/watch?v=b5ATngfKQP4)
