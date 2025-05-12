@@ -1,6 +1,7 @@
 ## Keywords
 [`asm`](asm)
 [`auto_cast`](auto_cast)
+[`bit_field`](bit_field)
 [`bit_set`](bit_set)
 [`break`](break)
 [`case`](case)
