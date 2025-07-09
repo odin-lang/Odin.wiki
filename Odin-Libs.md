@@ -52,6 +52,7 @@ _Note: More libraries and bindings may be found in the official [Odin vendor col
 # Bindings
 | Name                                                        | Description                                             | License                    
 |-------------------------------------------------------------|---------------------------------------------------------|-----------------
+| [odin-gpiod](https://github.com/Platin21/odin-gpiod/tree/main) | A binding for [libgpiod](https://git.kernel.org/pub/scm/libs/libgpiod/libgpiod.git/) | ![LGPLv2](https://img.shields.io/github/license/Platin21/odin-gpiod) |
 | [odin-ufbx](https://github.com/cshenton/odin-ufbx)          | A binding for [ufbx](https://github.com/ufbx/ufbx)      | [![Unlicense](https://img.shields.io/github/license/cshenton/odin-ufbx.svg)](https://github.com/cshenton/odin-ufbx/blob/master/LICENSE)
 | [odin-al](https://github.com/thebirk/odin-al)               | A binding for [OpenAL](https://www.openal.org)          | [![MIT](https://img.shields.io/github/license/thebirk/odin-al.svg)](https://github.com/thebirk/odin-al/blob/master/LICENSE) 
 | [odin-termbox](https://github.com/thebirk/odin-termbox)     | A binding for [termbox](https://github.com/nsf/termbox) | [![MIT](https://img.shields.io/github/license/thebirk/odin-termbox.svg)](https://github.com/thebirk/odin-termbox/blob/master/LICENSE) 
@@ -86,7 +87,6 @@ _Note: More libraries and bindings may be found in the official [Odin vendor col
 | [odin-steamworks](https://github.com/jakubtomsu/odin-steamworks) | Bindings for [Steamworks SDK](https://partner.steamgames.com/doc/sdk) | [![MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/jakubtomsu/odin-steamworks/blob/main/LICENSE) |
 | [odin-bfd](https://github.com/wardjm/odin-bfd) | Bindings for [libbfd](https://github.com/CyberGrandChallenge/binutils/tree/master/bfd) | [![GPLv2](https://img.shields.io/badge/license-GPLv2-green)](https://github.com/wardjm/odin-bfd/blob/main/LICENSE) |
 | [odin-editline](https://github.com/Feoramund/odin-editline) | A binding for [editline](https://github.com/troglobit/editline), an alternative to GNU readline | [![BSD-3](https://img.shields.io/github/license/Feoramund/odin-editline)](https://github.com/Feoramund/odin-editline/blob/master/LICENSE)  |
-
 
 # Wrappers 
 | Name                                                      | Description                                                                                                      | License        
