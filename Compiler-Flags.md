@@ -137,7 +137,7 @@ Usage:
                 Adds extra linker specific flags in a string.
 
         -file
-                Tells `C:\Users\FColor04\scoop\apps\odin\current\odin.exe build` to treat the given file as a self-contained package.
+                Tells `odin build` to treat the given file as a self-contained package.
                 This means that `<dir>/a.odin` won't have access to `<dir>/b.odin`'s contents.
 
         -foreign-error-procedures
